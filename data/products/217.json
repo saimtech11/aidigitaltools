@@ -1,0 +1,165 @@
+{
+  "id": 217,
+  "name": "Udemy Personal Plan – 1 Month",
+  "brand": "Udemy",
+  "brand_owner": "Udemy, Inc",
+  "group": "udemy",
+  "category": "online-learning",
+  "hub_name": "Udemy",
+  "hub_slug": "udemy",
+  "price_pkr": 1600,
+  "availability": "InStock",
+  "sku": "UDEMY-PP-1M",
+  "slug": "udemy-personal-plan-28000-courses-1-month",
+  "seo_title": "Udemy Personal Plan 1 Month – Rs. 1,600 | 28,000+ Courses",
+  "meta_description": "A month of Udemy Personal Plan: 28,000+ top-rated courses in Python, AI, cloud, design and marketing, with certificates in your name. Rs. 1,600.",
+  "h1": "28,000 Courses, One Month, Certificates in Your Name",
+  "subheadline": "A dedicated account with mailbox access, where you can set your own profile name for certificates.",
+  "one_line_answer": "Udemy Personal Plan for 1 month costs Rs. 1,600 at AI Digital Tools. It's a dedicated account (email, email password and mailbox) delivered within 1–2 hours, with 28,000+ courses and a 1-month warranty. You can change the profile name for certificates, but not the email.",
+  "spec": {
+    "Price": "Rs. 1,600",
+    "Duration": "1 month",
+    "Warranty": "1 month",
+    "Type": "Dedicated account (email, email password + mailbox)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Buying Courses One by One Adds Up",
+      "paragraphs": [
+        "A single Udemy course can cost more than this whole month when it isn't on sale. The Personal Plan unlocks 28,000+ curated courses, and certificates carry the name you set."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Allowed vs Not",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Change",
+        "OK?"
+      ],
+      "rows": [
+        [
+          "Profile name and bio",
+          "Yes"
+        ],
+        [
+          "Account email",
+          "No (voids the warranty)"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Learning",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,600 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Wait 1–2 hours — Credentials and mailbox are sent.",
+          "what": ""
+        },
+        {
+          "when": "Set your name — Update the profile name for certificates.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Never change the account email."
+      ]
+    }
+  ],
+  "faq_heading": "Udemy FAQ",
+  "faqs": [
+    {
+      "q": "How much is Udemy Personal Plan?",
+      "a": "Rs. 1,600 a month at AI Digital Tools."
+    },
+    {
+      "q": "Will certificates show my name?",
+      "a": "Yes, update the profile name."
+    },
+    {
+      "q": "How fast is delivery?",
+      "a": "1–2 hours."
+    },
+    {
+      "q": "Can I change the email?",
+      "a": "No. That voids the warranty."
+    },
+    {
+      "q": "Udemy sasta kaise?",
+      "a": "Personal Plan Rs. 1,600 mahina, 28,000+ courses."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "udemy personal plan price pakistan",
+      "udemy subscription"
+    ],
+    "Compare": [
+      "udemy vs coursera",
+      "udemy personal plan vs buying courses"
+    ],
+    "How-to": [
+      "udemy certificate name",
+      "best udemy courses python"
+    ],
+    "Local / Roman Urdu": [
+      "udemy sasta",
+      "udemy courses free"
+    ]
+  },
+  "entities": [
+    "Udemy",
+    "online courses",
+    "certificates",
+    "Python"
+  ],
+  "images": [
+    {
+      "file": "udemy-personal-plan-28000-courses-1-month.webp",
+      "alt": "Udemy Personal Plan – 1 Month, Rs 1,600"
+    }
+  ],
+  "share": {
+    "title": "Udemy Personal Plan – Rs. 1,600",
+    "description": "28,000+ courses.",
+    "type": "product"
+  },
+  "schema_description": "One-month Udemy Personal Plan dedicated account with a 1-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Best Udemy Courses for Freelancers",
+    "Udemy vs Coursera",
+    "Finishing Courses Within a Month"
+  ],
+  "howto": {
+    "name": "Start Learning",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,600 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Wait 1–2 hours",
+        "text": "Credentials and mailbox are sent."
+      },
+      {
+        "name": "Set your name",
+        "text": "Update the profile name for certificates."
+      }
+    ]
+  }
+}

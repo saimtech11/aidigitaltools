@@ -1,0 +1,175 @@
+{
+  "id": 92,
+  "name": "FPT Play V.VIP1 – 6 Months (Premier League)",
+  "brand": "FPT Play",
+  "brand_owner": "",
+  "group": "fpt-play",
+  "category": "streaming-entertainment",
+  "hub_name": "FPT Play",
+  "hub_slug": "fpt-play",
+  "price_pkr": 3700,
+  "availability": "InStock",
+  "sku": "FPT-VVIP1-6M",
+  "slug": "fpt-play-vvip1-premier-league-6-months",
+  "seo_title": "FPT Play V.VIP1 6 Months – Rs. 3,700 | Live Premier League",
+  "meta_description": "Half a season of live English Premier League on FPT Play V.VIP1, plus about 120 TV channels. Phone-number activation, 6-month warranty. Rs. 3,700.",
+  "h1": "Half a Premier League Season for Rs. 3,700",
+  "subheadline": "Live EPL fixtures, highlights and nearly 120 channels on your own phone-registered FPT Play account.",
+  "one_line_answer": "FPT Play V.VIP1 for 6 months costs Rs. 3,700 at AI Digital Tools, about Rs. 617 a month. It is activated on your own FPT Play phone number and includes live English Premier League, around 120 TV channels and on-demand content, with a 6-month warranty. Live EPL streams on 1 device at a time.",
+  "spec": {
+    "Price": "Rs. 3,700 (≈ Rs. 617 a month)",
+    "Duration": "6 months",
+    "Warranty": "6 months",
+    "Type": "Activation on your own phone number (5 devices; live EPL on 1)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "For Football Fans Who Want Every Match",
+      "paragraphs": [
+        "Watching EPL legally from Pakistan is expensive or patchy. V.VIP1 on FPT Play carries live Premier League fixtures with highlights and replays. Six months covers a big part of the season in one payment."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Device Rules",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Use",
+        "Limit"
+      ],
+      "rows": [
+        [
+          "Devices on account",
+          "Up to 5"
+        ],
+        [
+          "Live Premier League",
+          "1 stream at a time"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Requirements",
+      "intro": "",
+      "items": [
+        "FPT Play is a Vietnam-based platform. You need a compatible FPT Play phone-number account, and usually a Vietnam VPN to stream geo-restricted content from Pakistan.",
+        "Send only the exact registered phone number."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Activation",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 3,700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Send number — Share your FPT Play registered phone number.",
+          "what": ""
+        },
+        {
+          "when": "Kick-off — V.VIP1 is applied within minutes.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "6-Month Warranty",
+      "paragraphs": [
+        "Covers V.VIP1 status for all 6 months. Activations on a mistyped number can't be transferred."
+      ]
+    }
+  ],
+  "faq_heading": "V.VIP1 FAQ",
+  "faqs": [
+    {
+      "q": "How much is FPT Play V.VIP1 for 6 months?",
+      "a": "Rs. 3,700 at AI Digital Tools with live Premier League and a 6-month warranty."
+    },
+    {
+      "q": "Can I watch EPL on two screens?",
+      "a": "No. Live Premier League streams on 1 device at a time."
+    },
+    {
+      "q": "Is a VPN needed from Pakistan?",
+      "a": "Usually yes, a Vietnam VPN."
+    },
+    {
+      "q": "Do you need my password?",
+      "a": "No. Only your registered phone number."
+    },
+    {
+      "q": "Premier League Pakistan mein kaise dekhein?",
+      "a": "FPT Play V.VIP1 Rs. 3,700 mein 6 mahine, Vietnam VPN ke saath."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "fpt play vvip1 price",
+      "watch premier league pakistan"
+    ],
+    "Compare": [
+      "fpt play vvip1 vs premium",
+      "epl streaming options pakistan"
+    ],
+    "How-to": [
+      "fpt play vietnam vpn setup",
+      "watch epl on smart tv"
+    ],
+    "Local / Roman Urdu": [
+      "premier league kaise dekhein",
+      "epl live pakistan"
+    ]
+  },
+  "entities": [
+    "FPT Play",
+    "V.VIP1",
+    "English Premier League",
+    "Vietnam",
+    "football"
+  ],
+  "images": [
+    {
+      "file": "fpt-play-vvip1-premier-league-6-months.webp",
+      "alt": "FPT Play V.VIP1 – 6 Months (Premier League), Rs 3,700"
+    }
+  ],
+  "share": {
+    "title": "FPT Play V.VIP1 6M – Rs. 3,700",
+    "description": "Live EPL + 120 channels, phone activation.",
+    "type": "product"
+  },
+  "schema_description": "Six-month FPT Play V.VIP1 with live English Premier League activated on the buyer's phone number, 6-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "How to Watch the Premier League From Pakistan",
+    "Setting Up a Vietnam VPN for Streaming",
+    "Football Streaming Services Compared"
+  ],
+  "howto": {
+    "name": "Activation",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 3,700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Send number",
+        "text": "Share your FPT Play registered phone number."
+      },
+      {
+        "name": "Kick-off",
+        "text": "V.VIP1 is applied within minutes."
+      }
+    ]
+  }
+}

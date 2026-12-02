@@ -1,0 +1,83 @@
+---
+import type { Section } from '../../content.config';
+import { inline } from '../../lib/inline';
+
+interface Props {
+  section: Section;
+}
+const { section } = Astro.props;
+---
+
+<h2>{section.heading}</h2>
+{section.intro && <p class="intro" set:html={inline(section.intro)} />}
+<ol class="timeline">
+  {
+    section.items?.map((item: { when: string; what: string }, index: number) => (
+      <li id={`step-${index + 1}`}>
+        {item.when ? <span class="timeline__when">{item.when}</span> : null}
+        <span class="timeline__what" set:html={inline(item.what)} />
+      </li>
+    ))
+  }
+</ol>
+
+<style>
+  .intro {
+    color: var(--muted);
+    max-width: var(--measure);
+  }
+
+  .timeline {
+    list-style: none;
+    margin: var(--s-4) 0 0;
+    padding: 0;
+    display: grid;
+    gap: var(--s-4);
+    max-width: var(--measure);
+    counter-reset: step;
+  }
+
+  .timeline li {
+    position: relative;
+    padding-left: var(--s-7);
+    counter-increment: step;
+  }
+
+  .timeline li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--brand);
+    color: #fff;
+    font-family: 'Sora', system-ui, sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  .timeline li::after {
+    content: '';
+    position: absolute;
+    left: 16px;
+    top: 38px;
+    bottom: calc(-1 * var(--s-4));
+    width: 2px;
+    background: var(--border);
+  }
+
+  .timeline li:last-child::after {
+    display: none;
+  }
+
+  .timeline__when {
+    display: block;
+    font-family: 'Sora', system-ui, sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+</style>

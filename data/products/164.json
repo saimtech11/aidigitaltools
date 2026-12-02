@@ -1,0 +1,185 @@
+{
+  "id": 164,
+  "name": "Notion Business + Full Notion AI – 3 Months (3-month warranty)",
+  "brand": "Notion",
+  "brand_owner": "",
+  "group": "notion",
+  "category": "ai-productivity",
+  "hub_name": "Notion",
+  "hub_slug": "notion",
+  "price_pkr": 3000,
+  "availability": "InStock",
+  "sku": "NOTION-BIZ-AI-3000",
+  "slug": "notion-business-ai-3-month-link-full-warranty",
+  "seo_title": "Notion Business + AI – Rs. 3,000 | Full 3-Month Warranty",
+  "meta_description": "The same Notion Business + full AI promo link, covered for all 90 days. Notion Agent, AI Meeting Notes and enterprise search on your own workspace.",
+  "h1": "Notion Business + AI, Protected for All Three Months",
+  "subheadline": "A self-activation promo link for your own never-upgraded workspace, 1 member, with your own card for the $0 check.",
+  "one_line_answer": "Notion Business with full Notion AI for 3 months costs Rs. 3,000 at AI Digital Tools. It's a self-activation promo link for your own never-upgraded Notion workspace (1 member), with no password shared. You attach your own online card for a $0 check, and the warranty is 3-month.",
+  "spec": {
+    "Price": "Rs. 3,000",
+    "Duration": "3 months",
+    "Warranty": "3 month",
+    "Type": "Promo link for your own workspace (1 member, own card for $0 check)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why This Link",
+      "paragraphs": [
+        "Identical features to the budget link, with a warranty for the full 90 days. If Notion AI is going to run your meeting notes and docs, the extra cover is worth it."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Notion AI Suite",
+      "intro": "",
+      "items": [
+        {
+          "label": "Notion Agent",
+          "text": "Multi-step drafting, research and database autofill."
+        },
+        {
+          "label": "AI Meeting Notes",
+          "text": "Automatic notes without a bot joining."
+        },
+        {
+          "label": "Enterprise search",
+          "text": "Across Notion and connected apps."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Eligibility",
+      "intro": "**Works if**",
+      "items": [
+        "✅ Your workspace has never been upgraded",
+        "✅ You're the only member",
+        "✅ You have an online card (SadaPay, NayaPay, Payoneer or bank card)",
+        "❌ Your workspace was upgraded before",
+        "❌ You plan to add members (normal per-seat billing applies)"
+      ],
+      "note": "**Won't work if**"
+    },
+    {
+      "type": "timeline",
+      "heading": "Redeem",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 3,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Open link — Open it signed in to your workspace.",
+          "what": ""
+        },
+        {
+          "when": "$0 check — Attach your card.",
+          "what": ""
+        },
+        {
+          "when": "Cancel renewal — Turn off auto-renewal before month 3 ends.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "3-month warranty. Card declines and previously upgraded workspaces aren't covered."
+      ]
+    }
+  ],
+  "faq_heading": "Notion Business FAQ",
+  "faqs": [
+    {
+      "q": "How much is Notion Business + AI for 3 months?",
+      "a": "Rs. 3,000 at AI Digital Tools with a 3-month warranty."
+    },
+    {
+      "q": "Do I need a card?",
+      "a": "Yes, for Notion's $0 verification."
+    },
+    {
+      "q": "Can I add teammates?",
+      "a": "Adding members triggers Notion's normal per-seat billing."
+    },
+    {
+      "q": "Which is better, Rs. 1,600 or Rs. 3,000?",
+      "a": "Same features. Rs. 3,000 adds a warranty for all 3 months."
+    },
+    {
+      "q": "Notion AI sasta?",
+      "a": "Rs. 3,000 ka link apne workspace par, card lagana hoga."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "notion plus price pakistan",
+      "notion premium"
+    ],
+    "Compare": [
+      "notion plus vs business",
+      "notion vs obsidian"
+    ],
+    "How-to": [
+      "notion file upload limit",
+      "notion ai agent"
+    ],
+    "Local / Roman Urdu": [
+      "notion sasta",
+      "notion plus kaise lein"
+    ]
+  },
+  "entities": [
+    "Notion",
+    "Notion AI",
+    "Notion Agent",
+    "AI Meeting Notes",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "notion-business-ai-3-month-link-full-warranty.webp",
+      "alt": "Notion Business + Full Notion AI – 3 Months (3-month warranty), Rs 3,000"
+    }
+  ],
+  "share": {
+    "title": "Notion Business + AI – Rs. 3,000",
+    "description": "Full AI suite, your workspace.",
+    "type": "product"
+  },
+  "schema_description": "Three-month Notion Business with full Notion AI via promo link on the buyer's own workspace, 3-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Notion Agent: What It Can Automate",
+    "AI Meeting Notes Without a Bot",
+    "Cancelling Auto-Renewal on Promo Plans"
+  ],
+  "howto": {
+    "name": "Redeem",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 3,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Open link",
+        "text": "Open it signed in to your workspace."
+      },
+      {
+        "name": "$0 check",
+        "text": "Attach your card."
+      },
+      {
+        "name": "Cancel renewal",
+        "text": "Turn off auto-renewal before month 3 ends."
+      }
+    ]
+  }
+}

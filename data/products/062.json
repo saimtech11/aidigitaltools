@@ -1,0 +1,209 @@
+{
+  "id": 62,
+  "name": "DEEPSEEK MULTI-MODEL API – $10 CREDIT, 1 MONTH",
+  "brand": "DeepSeek",
+  "brand_owner": "",
+  "group": "deepseek-api",
+  "category": "ai-api-credits",
+  "hub_name": "DeepSeek API",
+  "hub_slug": "deepseek-api",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-062",
+  "slug": "deepseek-multi-model-api-10-dollar-credit",
+  "seo_title": "DeepSeek Multi-Model API $10 Credit – 1 Month | Starter",
+  "meta_description": "A $10 wallet credit for a month (about 10M–20M tokens) to try DeepSeek, Claude, GPT and image models on one gateway with your own keys. Quote on WhatsApp.",
+  "h1": "Ten Dollars of Credit, Dozens of Models to Try",
+  "subheadline": "A starter wallet for exploring DeepSeek, Claude, GPT and image models from one gateway.",
+  "one_line_answer": "The DeepSeek Multi-Model API $10 credit from AI Digital Tools is a single-use wallet code that loads $10 of credit for 1 month (about 10M–20M tokens depending on models) on a gateway with DeepSeek, Qwen, GLM, Claude, GPT and image models. You create your own API keys, the price is quoted on WhatsApp, and there's a 1-month warranty.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "1 month · $10 credit (≈ 10M–20M tokens)",
+    "Warranty": "1 month (wallet balance and endpoint)",
+    "Type": "Single-use wallet code · create your own API keys",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The Cheapest Way to Try Everything",
+      "paragraphs": [
+        "Curious about how DeepSeek Flash compares with Claude Opus or GPT on your prompts? A $10 credit balance on a multi-model gateway lets you find out without opening accounts everywhere. Flash models stretch it to around 20 million tokens, while heavy models use it faster."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Models on the Gateway",
+      "intro": "",
+      "items": [
+        {
+          "label": "Fast and low-cost",
+          "text": "DeepSeek V4.1 Flash, Qwen 3.8 Flash and GLM 5.3 Flash."
+        },
+        {
+          "label": "Frontier text",
+          "text": "Claude Opus, Sonnet, Fable and Haiku, plus the GPT models listed in your onboarding pack."
+        },
+        {
+          "label": "Images",
+          "text": "Image generation endpoints, which use more credit per call."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "How Far $10 Goes",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Usage style",
+        "Approx. tokens"
+      ],
+      "rows": [
+        [
+          "Mostly Flash models",
+          "Up to ~20M"
+        ],
+        [
+          "Mixed usage",
+          "~10M–20M"
+        ],
+        [
+          "Heavy Opus/GPT/image calls",
+          "Fewer"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Wallet Setup",
+      "intro": "",
+      "items": [
+        {
+          "when": "Quote — Ask on WhatsApp for today's PKR price.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Redeem — Log into the portal account you want to fund, then redeem the single-use wallet code.",
+          "what": ""
+        },
+        {
+          "when": "Create keys — Generate your own API keys and store them in .env files.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "Active wallet credit and endpoint operation are covered for the full month. Token mileage depends on the models you call, so heavier models and image calls use credit faster. That's normal usage, not a fault."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Spend the $10 within 1 month, because unused balance expires.",
+        "The wallet code is single-use, so check which portal account you're logged into first.",
+        "Keep generated keys private."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Wallet Credit FAQ",
+  "faqs": [
+    {
+      "q": "How much is the $10 DeepSeek multi-model API credit?",
+      "a": "AI Digital Tools quotes the PKR price live on WhatsApp. It loads $10 of credit valid for 1 month."
+    },
+    {
+      "q": "How many tokens is $10?",
+      "a": "Roughly 10M–20M tokens with mixed or Flash usage. Heavy models and image calls use credit faster."
+    },
+    {
+      "q": "Can I create several API keys?",
+      "a": "Yes. After redeeming the wallet code you generate your own keys."
+    },
+    {
+      "q": "What does the warranty cover?",
+      "a": "Active wallet credit and endpoint operation for the full month."
+    },
+    {
+      "q": "AI models try karne ka sasta tareeqa?",
+      "a": "$10 credit, 1 mahina, DeepSeek, Claude, GPT ek jagah. Price WhatsApp par."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "deepseek api credit pakistan",
+      "ai api 10 dollar credit"
+    ],
+    "Compare": [
+      "deepseek vs claude api cost",
+      "multi model api gateway"
+    ],
+    "How-to": [
+      "redeem api wallet code",
+      "route requests between llms"
+    ],
+    "Local / Roman Urdu": [
+      "deepseek api kaise lein",
+      "ai api credit pakistan"
+    ]
+  },
+  "entities": [
+    "DeepSeek",
+    "Qwen",
+    "GLM",
+    "Claude",
+    "GPT",
+    "API gateway",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "deepseek-multi-model-api-10-dollar-credit.webp",
+      "alt": "DeepSeek multi-model API $10 credit for 1 month"
+    }
+  ],
+  "share": {
+    "title": "Ten Dollars of Credit, Dozens of Models to Try",
+    "description": "$10 credit, 1 month, many models. Quote on WhatsApp.",
+    "type": "product"
+  },
+  "schema_description": "Single-use wallet code loading $10 of API credit for 1 month on a multi-model gateway with DeepSeek, Claude, GPT and image models, 1-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Multi-Model Routing on a Budget",
+    "How Many Tokens Does a Dollar Buy?",
+    "Creating Per-Client API Keys for Agencies"
+  ],
+  "howto": {
+    "name": "Wallet Setup",
+    "steps": [
+      {
+        "name": "Quote",
+        "text": "Ask on WhatsApp for today's PKR price."
+      },
+      {
+        "name": "Pay",
+        "text": "Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Redeem",
+        "text": "Log into the portal account you want to fund, then redeem the single-use wallet code."
+      },
+      {
+        "name": "Create keys",
+        "text": "Generate your own API keys and store them in .env files."
+      }
+    ]
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "id": 41,
+  "name": "CLAUDE API 100M TOKENS (VIP 2) – 1 DAY",
+  "brand": "Claude",
+  "brand_owner": "",
+  "group": "claude-api",
+  "category": "ai-api-credits",
+  "hub_name": "Claude API",
+  "hub_slug": "claude-api",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-041",
+  "slug": "claude-api-vip2-100m-tokens-24-hours",
+  "seo_title": "Claude API VIP 2 – 100M Tokens, 24 Hours | Top-Up Key",
+  "meta_description": "One hundred million Claude tokens on a VIP 2 key for a single day, about 4.17M an hour, with top-up support on the same key. Pro-rated refund if it fails.",
+  "h1": "A 24-Hour Power Day on the VIP 2 Network",
+  "subheadline": "100 million tokens for one intensive day, on a key you can recharge if the job runs long.",
+  "one_line_answer": "Claude API 100M tokens for 24 hours (VIP 2) from AI Digital Tools is a third-party relay API key with 100M tokens (≈ 100.00M a day) across listed Claude Opus, Sonnet, Haiku and Fable models, and you can top up the same key. Price is quoted live on WhatsApp, and a 1 day warranty gives a pro-rated refund for unused tokens if the key fails.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "24 hours",
+    "Warranty": "1 day · pro-rated refund for unused tokens",
+    "Type": "VIP 2 relay API key · 100M tokens · top-ups on the same key",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "When the Job Might Overrun",
+      "paragraphs": [
+        "Big one-day jobs rarely go exactly to plan. Maybe your dataset is bigger than you estimated, or the eval needs a second pass. On VIP 2 you can top up the same key, so you don't have to stop, re-key and redeploy mid-run. You start with 100 million tokens for 24 hours."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What It's Sized For",
+      "intro": "",
+      "items": [
+        {
+          "label": "One-day data processing",
+          "text": "with room to extend."
+        },
+        {
+          "label": "Evaluation reruns",
+          "text": "after fixing prompts."
+        },
+        {
+          "label": "Deadline-day agent runs",
+          "text": "for large repos."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Pace",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Window",
+        "Tokens"
+      ],
+      "rows": [
+        [
+          "Per hour",
+          "≈ 4.17M"
+        ],
+        [
+          "Per minute",
+          "≈ 69K"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Models on the VIP 2 Key",
+      "intro": "",
+      "items": [
+        "**Model families:** Claude Fable, Opus, Sonnet and Haiku series, as listed in your onboarding pack."
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Quote, Pay, Build",
+      "intro": "",
+      "items": [
+        {
+          "when": "Quote — Ask on WhatsApp for today's PKR price.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Set up — Receive your key, endpoint details and top-up portal instructions, then set the base URL.",
+          "what": ""
+        },
+        {
+          "when": "Monitor — Track your balance with the live key checker.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Refund Warranty",
+      "paragraphs": [
+        "If the key stops working within 1 day because of a provider error, you get a PKR refund calculated from your remaining unused tokens. Used tokens and any balance left after 24 hours aren't refundable."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Key Rules",
+      "intro": "",
+      "items": [
+        "Use the 100M tokens within 24 hours. Leftovers expire.",
+        "Keep the key server-side, never in browser code, screenshots or public repos.",
+        "It's a self-setup developer item, so follow the private documentation."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "VIP 2 Day Pass FAQ",
+  "faqs": [
+    {
+      "q": "How much is the Claude API 100M 24 hours pack?",
+      "a": "AI Digital Tools quotes the price live in PKR on WhatsApp. You get 100M tokens for 24 hours on the VIP 2 relay tier, with a 1 day warranty."
+    },
+    {
+      "q": "How much can I use per day?",
+      "a": "Spread evenly, that's about 100.00M a day."
+    },
+    {
+      "q": "Is this Anthropic's official API?",
+      "a": "No. It's a third-party relay endpoint that serves the listed Claude models through its own base URL."
+    },
+    {
+      "q": "What does the warranty cover?",
+      "a": "If the key stops working within 1 day because of a provider error, you get a PKR refund calculated from your remaining unused tokens. Used tokens and any balance left after 24 hours aren't refundable."
+    },
+    {
+      "q": "Ek din ke liye bara Claude API key?",
+      "a": "100M tokens, 24 ghante, VIP 2. Zaroorat ho to isi key par top-up. Price WhatsApp par."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "claude api 100m tokens",
+      "claude api vip 2 24 hours"
+    ],
+    "Compare": [
+      "claude api vip 2 vs vip 3",
+      "claude api 100m vs larger pack"
+    ],
+    "How-to": [
+      "set claude api base url",
+      "monitor api token usage"
+    ],
+    "Local / Roman Urdu": [
+      "claude api price pakistan",
+      "claude api kaise lein"
+    ]
+  },
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Claude Opus",
+    "Claude Sonnet",
+    "Claude Haiku",
+    "API key",
+    "tokens",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "claude-api-vip2-100m-tokens-24-hours.webp",
+      "alt": "Claude API 100M tokens for 24 hours on VIP 2"
+    }
+  ],
+  "share": {
+    "title": "A 24-Hour Power Day on the VIP 2 Network",
+    "description": "100M Claude tokens, 24 hours, VIP 2. Pro-rated refund warranty. Quote on WhatsApp.",
+    "type": "product"
+  },
+  "schema_description": "Third-party relay API key with 100M Claude tokens valid for 24 hours on the VIP 2 tier, 1 day warranty with pro-rated refund for unused tokens.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Planning a One-Day AI Processing Job",
+    "Recovering from Overruns Without Re-Keying",
+    "Prompt Fixes Between Evaluation Runs"
+  ],
+  "howto": {
+    "name": "Quote, Pay, Build",
+    "steps": [
+      {
+        "name": "Quote",
+        "text": "Ask on WhatsApp for today's PKR price."
+      },
+      {
+        "name": "Pay",
+        "text": "Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Set up",
+        "text": "Receive your key, endpoint details and top-up portal instructions, then set the base URL."
+      },
+      {
+        "name": "Monitor",
+        "text": "Track your balance with the live key checker."
+      }
+    ]
+  }
+}

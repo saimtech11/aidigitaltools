@@ -1,0 +1,198 @@
+{
+  "id": 89,
+  "name": "Figma Pro – 1 Year (Own-Account Upgrade)",
+  "brand": "Figma",
+  "brand_owner": "Figma, Inc",
+  "group": "figma",
+  "category": "design-editing",
+  "hub_name": "Figma",
+  "hub_slug": "figma",
+  "price_pkr": 1800,
+  "availability": "InStock",
+  "sku": "FIGMA-PRO-1Y-OWN",
+  "slug": "figma-professional-upgrade-your-existing-account",
+  "seo_title": "Figma Pro Upgrade on Your Account – Rs. 1,800 | 1 Year",
+  "meta_description": "Keep your files and email. Figma Professional for 12 months applied to your existing Figma account. Eligibility check first. Rs. 1,800, 30-day warranty.",
+  "h1": "Upgrade the Figma Account Your Work Already Lives In",
+  "subheadline": "No migration and no new email. Your existing files simply get Pro.",
+  "one_line_answer": "The Figma Pro own-account upgrade costs Rs. 1,800 at AI Digital Tools. It applies 12 months of Figma Professional to your existing eligible Figma account, keeping all your files, with a 30-day warranty. Bulk team pricing is available on WhatsApp.",
+  "spec": {
+    "Price": "Rs. 1,800",
+    "Duration": "12 months",
+    "Warranty": "30 days",
+    "Type": "Upgrade on your own eligible Figma account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Moving Files Is the Hidden Cost",
+      "paragraphs": [
+        "Years of client files, comments and shared links live on your current account. Moving them to a new account means broken links and confused clients. Upgrading in place avoids all of that."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Figma Professional Unlocks",
+      "intro": "",
+      "items": [
+        {
+          "label": "Unlimited files and pages",
+          "text": "No Starter limit of 3 files."
+        },
+        {
+          "label": "Advanced prototyping",
+          "text": "Variables and interactive flows."
+        },
+        {
+          "label": "Team libraries",
+          "text": "Shared components and design systems."
+        },
+        {
+          "label": "Dev Mode and Figma AI",
+          "text": "Handoff tools and AI credits as included in the plan."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Before You Pay",
+      "intro": "",
+      "items": [
+        "Confirm eligibility with WhatsApp support. Accounts blocked from plan verification can't be upgraded.",
+        "Using Google login? Set a Figma password first with 'Forgot Password'.",
+        "Export backups of important files."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Upgrade Steps",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,800 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Check — Support confirms your account is eligible (before payment).",
+          "what": ""
+        },
+        {
+          "when": "Share privately — Send your email and password on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your password after activation.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "30-Day Warranty",
+      "paragraphs": [
+        "Covers Pro status for 30 days after the upgrade. Changing the account email after the upgrade voids it."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Eligibility is checked before payment.",
+        "Don't change the email after the upgrade.",
+        "Back up your .fig files."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Own-Account FAQ",
+  "faqs": [
+    {
+      "q": "How much is a Figma Pro upgrade on my own account?",
+      "a": "Rs. 1,800 at AI Digital Tools for 12 months, with a 30-day warranty."
+    },
+    {
+      "q": "Will I keep my files?",
+      "a": "Yes. The upgrade is applied to your existing account."
+    },
+    {
+      "q": "I log in with Google. Can I still upgrade?",
+      "a": "Yes. Set a direct Figma password with 'Forgot Password' first."
+    },
+    {
+      "q": "What if my account isn't eligible?",
+      "a": "We check eligibility before you pay."
+    },
+    {
+      "q": "Apne Figma account par Pro?",
+      "a": "Haan, Rs. 1,800 saal ka. Pehle eligibility check hogi, phir upgrade."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "figma pro upgrade own account",
+      "figma pro 1 year pakistan"
+    ],
+    "Compare": [
+      "figma pro own vs ready account",
+      "figma professional vs organization"
+    ],
+    "How-to": [
+      "figma google login set password",
+      "figma backup files"
+    ],
+    "Local / Roman Urdu": [
+      "figma upgrade apne account",
+      "figma pro price"
+    ]
+  },
+  "entities": [
+    "Figma",
+    "Figma Professional",
+    "Dev Mode",
+    "UI/UX",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "figma-professional-upgrade-your-existing-account.webp",
+      "alt": "Figma Pro – 1 Year (Own-Account Upgrade), Rs 1,800"
+    }
+  ],
+  "share": {
+    "title": "Figma Pro on your account – Rs. 1,800",
+    "description": "Keep your files, 1 year, 30-day warranty.",
+    "type": "product"
+  },
+  "schema_description": "Twelve-month Figma Professional upgrade on the buyer's existing eligible account with a 30-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Why Upgrade Instead of Migrating Figma Files",
+    "Figma Dev Mode for Developer Handoff",
+    "Setting a Password on a Google-Login Figma Account"
+  ],
+  "howto": {
+    "name": "Upgrade Steps",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,800 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Check",
+        "text": "Support confirms your account is eligible (before payment)."
+      },
+      {
+        "name": "Share privately",
+        "text": "Send your email and password on WhatsApp."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your password after activation."
+      }
+    ]
+  }
+}

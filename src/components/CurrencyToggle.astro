@@ -1,0 +1,44 @@
+---
+---
+
+<button type="button" class="icon-btn currency-toggle" id="currency-toggle" aria-label="Switch currency between PKR and USD" title="Switch to USD">
+  <span id="currency-label">PKR</span>
+</button>
+
+<script>
+  const btn = document.getElementById('currency-toggle');
+  const label = document.getElementById('currency-label');
+  const root = document.documentElement;
+
+  const apply = (currency: 'PKR' | 'USD') => {
+    root.dataset.currency = currency;
+    if (label) label.textContent = currency;
+    if (btn) btn.title = currency === 'PKR' ? 'Switch to USD' : 'Switch to PKR';
+  };
+
+  if (btn) {
+    const stored = root.dataset.currency === 'USD' ? 'USD' : 'PKR';
+    apply(stored);
+    btn.addEventListener('click', () => {
+      const next = root.dataset.currency === 'USD' ? 'PKR' : 'USD';
+      apply(next);
+      try {
+        localStorage.setItem('currency', next);
+      } catch {
+        /* ignore */
+      }
+    });
+  }
+</script>
+
+<style>
+  .currency-toggle {
+    width: auto;
+    min-width: 46px;
+    padding-inline: var(--s-3);
+    font-family: 'Sora', system-ui, sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+</style>

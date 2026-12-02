@@ -1,0 +1,187 @@
+{
+  "id": 135,
+  "name": "Kling AI Standard – 1,000 Credits",
+  "brand": "Kling AI",
+  "brand_owner": "",
+  "group": "kling-ai",
+  "category": "ai-video-image",
+  "hub_name": "Kling AI",
+  "hub_slug": "kling-ai",
+  "price_pkr": 2300,
+  "availability": "InStock",
+  "sku": "KLING-STD-1000",
+  "slug": "kling-ai-standard-1000-credits-direct-login",
+  "seo_title": "Kling Standard 1,000 Credits – Rs. 2,300 | Direct Login",
+  "meta_description": "1,000 Kling Standard credits with normal direct login on PC, Mac, mobile browser or the Kling app. No extension. 1080p, no watermark. Rs. 2,300.",
+  "h1": "1,000 Credits, Sign In From Anywhere",
+  "subheadline": "1,000 Standard credits on a dedicated account, with 1080p and no watermark.",
+  "one_line_answer": "Kling AI Standard with 1,000 credits costs Rs. 2,300 at AI Digital Tools. It's a dedicated account valid for 1 month with 1080p output, no watermark and a fast queue. The warranty is 1-day, and spent credits aren't refundable.",
+  "spec": {
+    "Price": "Rs. 2,300",
+    "Duration": "1 month (1,000 credits)",
+    "Warranty": "1-day (spent credits non-refundable)",
+    "Type": "Dedicated Standard account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why This Pack",
+      "paragraphs": [
+        "Edit on your phone during the commute and finish on a laptop at home. Direct login works on any device or the Kling app, with no browser extension."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Extension vs Direct",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "Extension (Rs. 2,100)",
+        "Direct (Rs. 2,300)"
+      ],
+      "rows": [
+        [
+          "Credits",
+          "1,000–1,100",
+          "1,000"
+        ],
+        [
+          "Devices",
+          "PC browser",
+          "Any, plus app"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Standard Perks",
+      "intro": "",
+      "items": [
+        {
+          "label": "1080p HD",
+          "text": "exports."
+        },
+        {
+          "label": "No watermark",
+          "text": "on your clips."
+        },
+        {
+          "label": "Fast-track queue",
+          "text": "instead of free-tier waits."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Creating",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 2,300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Verify — Check login and credits as soon as it arrives.",
+          "what": ""
+        },
+        {
+          "when": "Render — Generate and download each clip.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the email, password or security settings.",
+        "Download finished videos right away.",
+        "Follow Kling's content policies."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Kling Standard FAQ",
+  "faqs": [
+    {
+      "q": "How much is Kling Standard 1,000 credits?",
+      "a": "Rs. 2,300 at AI Digital Tools with a 1-day warranty."
+    },
+    {
+      "q": "Are spent credits refundable?",
+      "a": "No. Credits used on renders can't be refunded."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No. Credential changes void the warranty."
+    },
+    {
+      "q": "How fast should I verify?",
+      "a": "Within 24 hours of delivery, because the warranty is 1 day."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "kling ai price pakistan",
+      "kling credits"
+    ],
+    "Compare": [
+      "kling vs runway",
+      "kling vs higgsfield"
+    ],
+    "How-to": [
+      "kling text to video prompts",
+      "kling image to video"
+    ],
+    "Local / Roman Urdu": [
+      "kling ai sasta",
+      "kling kaise use karein"
+    ]
+  },
+  "entities": [
+    "Kling AI",
+    "Kuaishou",
+    "text-to-video",
+    "image-to-video",
+    "AI video"
+  ],
+  "images": [
+    {
+      "file": "kling-ai-standard-1000-credits-direct-login.webp",
+      "alt": "Kling AI Standard – 1,000 Credits, Rs 2,300"
+    }
+  ],
+  "share": {
+    "title": "Kling 1,000 credits – Rs. 2,300",
+    "description": "1080p, no watermark.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated Kling AI Standard account with 1,000 credits for 1 month, 1-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Batch-Rendering Reels With Kling",
+    "Kling Prompt Formulas for Product Ads",
+    "Getting Clean 1080p From AI Video"
+  ],
+  "howto": {
+    "name": "Start Creating",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 2,300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Verify",
+        "text": "Check login and credits as soon as it arrives."
+      },
+      {
+        "name": "Render",
+        "text": "Generate and download each clip."
+      }
+    ]
+  }
+}

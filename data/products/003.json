@@ -1,0 +1,226 @@
+{
+  "id": 3,
+  "name": "Adobe Creative Cloud Pro + 100GB – 1 Year",
+  "brand": "Adobe",
+  "brand_owner": "Adobe Inc",
+  "group": "adobe",
+  "category": "design-editing",
+  "hub_name": "Adobe",
+  "hub_slug": "adobe",
+  "price_pkr": 35000,
+  "availability": "MadeToOrder",
+  "sku": "ADB-PRO-12M",
+  "slug": "adobe-cc-pro-100gb-annual-plan-warranty",
+  "seo_title": "Adobe CC Pro + 100GB 1 Year – Rs. 35,000 | Full Warranty",
+  "meta_description": "A year of Adobe Creative Cloud Pro with 100GB storage, a dedicated account and a 12-month warranty: replacement or a pro-rated refund. Rs. 35,000 in PKR.",
+  "h1": "A Full Year of Adobe, With a Safety Net for All 12 Months",
+  "subheadline": "For studios and full-time creatives who can't afford to lose their tools in the middle of a client year.",
+  "one_line_answer": "Adobe Creative Cloud Pro with 100GB for 1 year costs Rs. 35,000 at AI Digital Tools. It is a dedicated, made-to-order account for 2 devices that renews monthly behind the scenes, and a 12-month warranty gives you a replacement account or a pro-rated refund if the plan drops.",
+  "spec": {
+    "Price": "Rs. 35,000 (about Rs. 96 a day)",
+    "Duration": "12 months (plan renews monthly)",
+    "Warranty": "Full year: replacement, or pro-rated refund for unused days",
+    "Type": "Dedicated made-to-order account · up to 2 devices",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "When Adobe Is Your Livelihood",
+      "paragraphs": [
+        "If Photoshop and Premiere pay your rent, the cheapest plan isn't the one with the smallest price. It's the one that never leaves you stuck halfway through a project. This annual plan is built around that. You get a dedicated Creative Cloud Pro account with 100GB of storage, and the warranty runs for the whole year. If the plan drops, you get a new account; if no replacement is available, you get rupees back for the days you didn't use."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Read This Before You Pay",
+      "intro": "",
+      "items": [
+        {
+          "myth": "My dashboard will show a date 365 days away.",
+          "fact": "It won't. The plan renews monthly, so Adobe shows a monthly date. Your 12 months are guaranteed by the warranty, not by that date."
+        },
+        {
+          "myth": "It's in stock and ships instantly.",
+          "fact": "It's prepared to order. Message WhatsApp before paying to confirm."
+        },
+        {
+          "myth": "If something fails in month nine, I'm on my own.",
+          "fact": "Warranty covers all 12 months with a replacement or a pro-rated refund."
+        }
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Your Year Includes",
+      "intro": "",
+      "items": [
+        {
+          "label": "Apps",
+          "text": "Photoshop, Illustrator, Premiere Pro, After Effects, Lightroom, InDesign, Audition, Media Encoder and Acrobat Pro."
+        },
+        {
+          "label": "Storage",
+          "text": "100GB of Creative Cloud space for libraries, presets and active drafts."
+        },
+        {
+          "label": "Account",
+          "text": "A dedicated login with email, email password and Adobe password, on up to 2 devices."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "How an Annual Order Runs",
+      "intro": "",
+      "items": [
+        {
+          "when": "Before paying — Message WhatsApp to confirm a made-to-order slot.",
+          "what": ""
+        },
+        {
+          "when": "Payment — Send Rs. 35,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Preparation — Your dedicated account is set up and the credentials are sent privately.",
+          "what": ""
+        },
+        {
+          "when": "All year — If the plan ever drops, message WhatsApp for a replacement or a pro-rated refund.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "The Year in Numbers",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Measure",
+        "Figure"
+      ],
+      "rows": [
+        [
+          "Monthly equivalent",
+          "≈ Rs. 2,917"
+        ],
+        [
+          "Daily equivalent",
+          "≈ Rs. 96"
+        ],
+        [
+          "Warranty length",
+          "12 months"
+        ],
+        [
+          "Devices",
+          "2"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Keep the Warranty Valid",
+      "intro": "",
+      "items": [
+        "Use the account on 2 devices at most.",
+        "Never change the account email.",
+        "Keep local backups of key client projects in case you're ever moved to a replacement account."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Annual Plan, Explained",
+  "faqs": [
+    {
+      "q": "What does a year of Adobe Creative Cloud Pro cost in Pakistan?",
+      "a": "Rs. 35,000 at AI Digital Tools for a dedicated Creative Cloud Pro account with 100GB of storage on 2 devices, with a full 12-month warranty."
+    },
+    {
+      "q": "Why does my Adobe account show a monthly renewal date?",
+      "a": "The underlying plan renews every month, so Adobe shows a monthly date rather than a yearly one. The 1-year term is backed by the warranty."
+    },
+    {
+      "q": "What if no replacement account is available?",
+      "a": "You receive a pro-rated refund in PKR for the days you haven't used."
+    },
+    {
+      "q": "Is the annual plan available immediately?",
+      "a": "It is made to order, so message WhatsApp before paying to confirm processing."
+    },
+    {
+      "q": "Adobe ka saal bhar ka plan safe hai?",
+      "a": "Is mein poore 12 mahine ki warranty hai. Plan drop ho to naya account ya bache hue dino ka refund milta hai. Pehle WhatsApp par confirm karein, phir Rs. 35,000 bhejein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "adobe creative cloud 1 year price pakistan",
+      "adobe cc pro annual buy"
+    ],
+    "Compare": [
+      "adobe yearly vs 4 month plan",
+      "adobe annual plan vs monthly pakistan"
+    ],
+    "How-to": [
+      "how to buy adobe yearly without credit card",
+      "adobe plan refund pakistan"
+    ],
+    "Local / Roman Urdu": [
+      "adobe saal ka package",
+      "adobe 1 saal price"
+    ]
+  },
+  "entities": [
+    "Adobe Inc.",
+    "Adobe Creative Cloud Pro",
+    "Photoshop",
+    "Illustrator",
+    "Premiere Pro",
+    "100GB cloud storage",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "adobe-cc-pro-100gb-annual-plan-warranty.webp",
+      "alt": "Adobe Creative Cloud Pro 1-year plan with 100GB storage, Rs 35,000"
+    }
+  ],
+  "share": {
+    "title": "Adobe CC Pro for a full year – warranty all 12 months",
+    "description": "Dedicated account, 100GB storage, replacement or refund if it drops. Rs. 35,000.",
+    "type": "product"
+  },
+  "schema_description": "Made-to-order dedicated Adobe Creative Cloud Pro account with 100GB storage for 12 months on 2 devices, with full-year warranty via replacement or pro-rated refund.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "What a Full-Year Warranty Really Protects for Working Designers",
+    "Annual Software Budgeting for Pakistani Creative Studios",
+    "Why Adobe Shows a Monthly Date on a Yearly Plan"
+  ],
+  "howto": {
+    "name": "How an Annual Order Runs",
+    "steps": [
+      {
+        "name": "Before paying",
+        "text": "Message WhatsApp to confirm a made-to-order slot."
+      },
+      {
+        "name": "Payment",
+        "text": "Send Rs. 35,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Preparation",
+        "text": "Your dedicated account is set up and the credentials are sent privately."
+      },
+      {
+        "name": "All year",
+        "text": "If the plan ever drops, message WhatsApp for a replacement or a pro-rated refund."
+      }
+    ]
+  }
+}

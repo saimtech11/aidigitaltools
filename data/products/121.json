@@ -1,0 +1,191 @@
+{
+  "id": 121,
+  "name": "iCloud+ 2TB Family Organizer Plan – 3 Months (6 Members)",
+  "brand": "iCloud+",
+  "brand_owner": "Apple Inc",
+  "group": "apple-icloud",
+  "category": "software-cloud",
+  "hub_name": "iCloud+",
+  "hub_slug": "apple-icloud",
+  "price_pkr": 12000,
+  "availability": "InStock",
+  "sku": "ICLOUD-2TB-ORG-3M",
+  "slug": "icloud-plus-2tb-family-organizer-6-members",
+  "seo_title": "iCloud+ 2TB Family Organizer – Rs. 12,000 | 6 Apple IDs",
+  "meta_description": "Become the Family Organizer: your iCloud upgraded to 2TB for 3 months, so you can invite 5 family members (6 Apple IDs). Rs. 12,000, 3-month warranty.",
+  "h1": "Run Your Own Family's iCloud: 2TB for Six People",
+  "subheadline": "You become the organizer, and you choose who joins.",
+  "one_line_answer": "The iCloud+ 2TB Family Organizer plan costs Rs. 12,000 at AI Digital Tools for 3 months. Your own iCloud account is upgraded to 2TB as Family Organizer, letting you invite up to 5 members (6 Apple IDs), with a 3-month warranty.",
+  "spec": {
+    "Price": "Rs. 12,000 (Rs. 2,000 per member)",
+    "Duration": "3 months",
+    "Warranty": "3 months",
+    "Type": "Organizer upgrade on your own iCloud (up to 6 Apple IDs)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "You Hold the Keys",
+      "paragraphs": [
+        "With a slot, you join someone else's group. Here, you're the organizer: you invite parents, siblings or a spouse and control membership. Shared across six people, it costs Rs. 2,000 each for three months."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Slot vs Organizer",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "Slot",
+        "Organizer"
+      ],
+      "rows": [
+        [
+          "Who controls the group",
+          "Us",
+          "You"
+        ],
+        [
+          "Apple IDs",
+          "1 (you)",
+          "Up to 6"
+        ],
+        [
+          "Password needed",
+          "No",
+          "Yes (change after)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Is My Data Private?",
+      "paragraphs": [
+        "Yes. In Apple Family Sharing, each member's photos, files and backups stay in their own Apple ID. Others in the group share the storage pool, not your content."
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Setup",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 12,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Share privately — Send required iCloud details on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your Apple ID password once activation is confirmed.",
+          "what": ""
+        },
+        {
+          "when": "Invite — Add up to 5 family members.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Invitees mustn't be in another family group.",
+        "Back up critical files before plan changes."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Family Organizer FAQ",
+  "faqs": [
+    {
+      "q": "How much is the iCloud+ 2TB family plan?",
+      "a": "Rs. 12,000 at AI Digital Tools for 3 months, up to 6 Apple IDs."
+    },
+    {
+      "q": "How many people can I add?",
+      "a": "Up to 5 others, 6 Apple IDs in total."
+    },
+    {
+      "q": "Can family members see my files?",
+      "a": "No. Each member's data stays private."
+    },
+    {
+      "q": "Do I need to share my password?",
+      "a": "Yes, for the organizer upgrade. Change it immediately afterwards."
+    },
+    {
+      "q": "Poori family ke liye iCloud?",
+      "a": "Organizer plan Rs. 12,000 mein 3 mahine, 6 log tak."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "icloud family plan price pakistan",
+      "icloud 2tb family organizer"
+    ],
+    "Compare": [
+      "icloud family slot vs organizer",
+      "icloud vs google one family"
+    ],
+    "How-to": [
+      "icloud family sharing setup",
+      "invite family to icloud"
+    ],
+    "Local / Roman Urdu": [
+      "family icloud plan",
+      "icloud 6 log"
+    ]
+  },
+  "entities": [
+    "iCloud+",
+    "Apple",
+    "Family Sharing",
+    "Family Organizer",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "icloud-plus-2tb-family-organizer-6-members.webp",
+      "alt": "iCloud+ 2TB Family Organizer Plan – 3 Months (6 Members), Rs 12,000"
+    }
+  ],
+  "share": {
+    "title": "iCloud+ Family Organizer – Rs. 12,000",
+    "description": "2TB for up to 6 Apple IDs.",
+    "type": "product"
+  },
+  "schema_description": "Three-month iCloud+ 2TB Family Organizer upgrade on the buyer's own iCloud, inviting up to 5 members.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Setting Up Apple Family Sharing",
+    "Splitting iCloud Costs With Family",
+    "What iCloud+ Private Relay Does"
+  ],
+  "howto": {
+    "name": "Setup",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 12,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Share privately",
+        "text": "Send required iCloud details on WhatsApp."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your Apple ID password once activation is confirmed."
+      },
+      {
+        "name": "Invite",
+        "text": "Add up to 5 family members."
+      }
+    ]
+  }
+}

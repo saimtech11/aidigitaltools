@@ -1,0 +1,168 @@
+{
+  "id": 227,
+  "name": "WhatsApp Channel Followers – 500 (Link-Only)",
+  "brand": "WhatsApp Channel",
+  "brand_owner": "",
+  "group": "whatsapp-channel-followers",
+  "category": "social-growth",
+  "hub_name": "WhatsApp Channel Followers",
+  "hub_slug": "whatsapp-channel-followers",
+  "price_pkr": 300,
+  "availability": "InStock",
+  "sku": "WA-CHANNEL-500",
+  "slug": "whatsapp-channel-500-followers-starter",
+  "seo_title": "WhatsApp Channel 500 Followers – Rs. 300 | Link Only",
+  "meta_description": "500 followers for a new public WhatsApp Channel, delivered using only the invite link. No phone login or OTP. Rs. 300. Refill terms confirmed before payment.",
+  "h1": "A Starting Number for a Brand-New Channel",
+  "subheadline": "Link-only delivery to your public WhatsApp Channel. No password, no admin access.",
+  "one_line_answer": "The 500 WhatsApp Channel followers pack costs Rs. 300 at AI Digital Tools (about Rs. 0.60 each). It's delivered to your public WhatsApp Channel using only its link, with no password or admin access. Refill and drop terms are confirmed on WhatsApp before payment. Platforms may remove engagement they consider inauthentic.",
+  "spec": {
+    "Price": "Rs. 300",
+    "Duration": "One-time delivery (500 followers)",
+    "Warranty": "Refill/drop terms confirmed on WhatsApp before payment",
+    "Type": "Link-only delivery to your public WhatsApp Channel",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "What This Pack Is For",
+      "paragraphs": [
+        "A channel showing '3 followers' can put off the first real visitors. A small starting count gives a new channel a less empty first impression while you build real content."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Honest Expectations",
+      "intro": "",
+      "items": [
+        {
+          "myth": "These are guaranteed real, active people.",
+          "fact": "We can't guarantee who is behind each account or how active they are."
+        },
+        {
+          "myth": "More numbers mean the algorithm will push you.",
+          "fact": "Counts don't control recommendations. Content and genuine engagement do."
+        },
+        {
+          "myth": "They'll stay forever.",
+          "fact": "WhatsApp Channel can remove engagement it considers inauthentic, and drops can happen. Ask about refill terms first."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Order",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Confirm terms — Agree refill/drop terms on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Send link — Share your public WhatsApp Channel link only.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Keep your WhatsApp Channel public until delivery finishes.",
+        "Don't change the link or handle while the order runs.",
+        "Don't run overlapping orders from other providers.",
+        "Orders can't be redirected once processing starts, so check the link."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "WhatsApp Channel Followers FAQ",
+  "faqs": [
+    {
+      "q": "How much are 500 WhatsApp Channel followers?",
+      "a": "Rs. 300 at AI Digital Tools."
+    },
+    {
+      "q": "Do you need my password?",
+      "a": "No. Only the public link."
+    },
+    {
+      "q": "Will they drop?",
+      "a": "Drops can happen. Refill terms are confirmed before you pay."
+    },
+    {
+      "q": "Will this boost my reach?",
+      "a": "No guarantee. Reach depends on your content and real engagement."
+    },
+    {
+      "q": "WhatsApp channel followers kaise?",
+      "a": "Rs. 300 mein 500, sirf link chahiye. Terms pehle WhatsApp par confirm karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "whatsapp channel followers pakistan",
+      "buy whatsapp channel followers"
+    ],
+    "Compare": [
+      "whatsapp channel vs group",
+      "grow whatsapp channel organically"
+    ],
+    "How-to": [
+      "share whatsapp channel link",
+      "whatsapp channel tips"
+    ],
+    "Local / Roman Urdu": [
+      "whatsapp channel followers kaise barhayein",
+      "whatsapp channel sasta"
+    ]
+  },
+  "entities": [
+    "WhatsApp Channel",
+    "followers",
+    "social proof",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "whatsapp-channel-500-followers-starter.webp",
+      "alt": "WhatsApp Channel Followers – 500 (Link-Only), Rs 300"
+    }
+  ],
+  "share": {
+    "title": "500 WhatsApp Channel followers – Rs. 300",
+    "description": "Link-only, terms confirmed first.",
+    "type": "product"
+  },
+  "schema_description": "Link-only delivery of 500 WhatsApp Channel followers to a public WhatsApp Channel, refill terms confirmed before purchase.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Growing a WhatsApp Channel Organically",
+    "What to Post on a WhatsApp Channel",
+    "WhatsApp Channels for Small Businesses"
+  ],
+  "howto": {
+    "name": "Order",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Confirm terms",
+        "text": "Agree refill/drop terms on WhatsApp."
+      },
+      {
+        "name": "Send link",
+        "text": "Share your public WhatsApp Channel link only."
+      }
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+---
+import { SITE } from '../../config/site';
+import { CATEGORIES } from '../../config/categories';
+import { allProducts, getHubs, minPriceOf, categoryPath, hubPath } from '../../lib/catalog';
+import { categoryCrumbs } from '../../lib/crumbs';
+import { serialise, organizationNode, websiteNode, webPageNode, collectionPageNode, breadcrumbNode, faqNode } from '../../lib/schema';
+import { formatPKR, fitTitle, truncate, shortDate } from '../../lib/format';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import Faq from '../../components/Faq.astro';
+import PriceBlock from '../../components/PriceBlock.astro';
+
+const products = await allProducts();
+const hubs = await getHubs();
+
+export function getStaticPaths() {
+  return CATEGORIES.map((category) => ({
+    params: { category: category.slug },
+    props: { category },
+  }));
+}
+
+const { category } = Astro.props;
+const items = products.filter((p) => p.category === category.slug);
+const categoryHubs = hubs
+  .filter((h) => h.category === category.slug)
+  .sort((a, b) => b.products.length - a.products.length || a.name.localeCompare(b.name));
+const min = minPriceOf(items);
+const path = categoryPath(category.slug);
+const url = `${SITE.url}${path}`;
+const crumbs = categoryCrumbs(category.slug, category.label);
+const checked = items.map((p) => p.last_updated).sort().at(-1) ?? '';
+const title = fitTitle([category.title, `${category.short} | AI Digital Tools`, category.short]);
+
+const description = truncate(
+  min === null
+    ? `${category.short} in Pakistan with live PKR quotes. Pay with JazzCash or EasyPaisa and get delivery on WhatsApp.`
+    : `${category.short} in Pakistan from ${formatPKR(min)}. Compare ${items.length} plans, pay with JazzCash or EasyPaisa, delivered on WhatsApp.`,
+  155,
+);
+
+const faqs = [
+  {
+    q: `How much do ${category.label.toLowerCase()} cost in Pakistan?`,
+    a:
+      min === null
+        ? `Plans in this category are quote-priced in PKR. Message on WhatsApp with the tool you need and we will confirm today's price.`
+        : `Prices in this category start at ${formatPKR(min)} across ${items.length} plans. USD figures are approximate; the amount you pay is always in PKR.`,
+  },
+  {
+    q: `Which brands are available in this category?`,
+    a: `${categoryHubs.slice(0, 6).map((h) => h.name).join(', ')} and more. Every brand page lists its plans, durations, warranty and current PKR prices.`,
+  },
+  {
+    q: `Can I pay with JazzCash or EasyPaisa?`,
+    a: `Yes. ${SITE.payments.join(', ')} are accepted. No international card is needed to order any plan in this category.`,
+  },
+  {
+    q: `How is the order delivered?`,
+    a: `After payment is confirmed, delivery is handled on WhatsApp. You receive the account details, activation key or access instructions for the plan you ordered.`,
+  },
+];
+
+const schema = serialise([
+  organizationNode(),
+  websiteNode(),
+  webPageNode({ url, name: category.title, description, dateModified: checked }),
+  collectionPageNode({
+    url,
+    name: category.title,
+    description,
+    dateModified: checked,
+    items: items.map((p) => ({ name: p.name, url: `${SITE.url}/${p.hub_slug}/${p.slug}/` })),
+  }),
+  breadcrumbNode(crumbs, url),
+  faqNode(faqs, url),
+]);
+
+const related = CATEGORIES.filter((c) => c.slug !== category.slug).slice(0, 3);
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  path={path}
+  ogImage={`/og/category-${category.slug}.png`}
+  schema={schema}
+>
+  <div class="wrap category">
+    <Breadcrumbs items={crumbs} />
+
+    <header class="category__head">
+      <h1>{category.h1}</h1>
+      <p class="lede">{category.blurb}</p>
+      <p class="small muted">
+        {items.length} plans across {categoryHubs.length} brands
+        {min !== null && ` · From ${formatPKR(min)}`} · Prices checked {shortDate(checked)}
+      </p>
+    </header>
+
+    <section aria-labelledby="brands">
+      <h2 id="brands">Brands in {category.label}</h2>
+      <div class="grid grid--hubs">
+        {
+          categoryHubs.map((hub) => (
+            <a class="hub-tile" href={hubPath(hub.slug)}>
+              <span class="hub-tile__name">{hub.name}</span>
+              <span class="small muted">{hub.products.length} plans</span>
+              <PriceBlock price={hub.minPrice} compact />
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="all" aria-labelledby="all-products">
+      <h2 id="all-products">All {category.label.toLowerCase()} plans</h2>
+      <div class="grid grid--cards">
+        {items.map((product) => <ProductCard product={product} />)}
+      </div>
+    </section>
+
+    <Faq heading={`${category.label} buying questions`} faqs={faqs} id="category-faq" />
+
+    <section aria-labelledby="related-cats">
+      <h2 id="related-cats">Related categories</h2>
+      <ul class="chip-row">
+        {
+          related.map((cat) => (
+            <li>
+              <a class="chip" href={categoryPath(cat.slug)}>
+                {cat.label}
+              </a>
+            </li>
+          ))
+        }
+        <li><a class="chip" href="/tools/">All tools A–Z</a></li>
+      </ul>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .category {
+    padding-block: var(--s-5) var(--s-8);
+  }
+
+  .category__head {
+    margin-bottom: var(--s-7);
+  }
+
+  .category__head .lede {
+    margin-bottom: var(--s-3);
+  }
+
+  section {
+    margin-block: var(--s-7);
+  }
+
+  h2 {
+    margin-bottom: var(--s-4);
+  }
+
+  .hub-tile {
+    display: grid;
+    gap: var(--s-1);
+    padding: var(--s-4);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    text-decoration: none;
+    background: var(--bg);
+  }
+
+  .hub-tile:hover {
+    border-color: var(--brand);
+  }
+
+  .hub-tile__name {
+    font-family: 'Sora', system-ui, sans-serif;
+    font-weight: 600;
+  }
+
+  .all {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 800px;
+  }
+</style>

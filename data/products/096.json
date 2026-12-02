@@ -1,0 +1,175 @@
+{
+  "id": 96,
+  "name": "Gamma Plus – 1 Month (Own Account)",
+  "brand": "Gamma",
+  "brand_owner": "",
+  "group": "gamma-app",
+  "category": "ai-productivity",
+  "hub_name": "Gamma",
+  "hub_slug": "gamma-app",
+  "price_pkr": 2500,
+  "availability": "InStock",
+  "sku": "GAMMA-PLUS-1M",
+  "slug": "gamma-plus-no-watermark-own-account",
+  "seo_title": "Gamma Plus 1 Month – Rs. 2,500 | Remove 'Made with Gamma'",
+  "meta_description": "Gamma Plus on your own account: no 'Made with Gamma' badge on links, PDF or PPTX exports, plus 1,500 AI credits a month. Rs. 2,500, 1-month warranty.",
+  "h1": "Lose the Badge, Keep Your Decks",
+  "subheadline": "Gamma Plus on your existing account removes the watermark from every share and export.",
+  "one_line_answer": "Gamma Plus for 1 month costs Rs. 2,500 at AI Digital Tools. It is applied to your own Gamma account, removing the 'Made with Gamma' badge from links, PDF and PPTX exports, with 1,500 AI credits a month and a 1-month package warranty that excludes policy violations.",
+  "spec": {
+    "Price": "Rs. 2,500",
+    "Duration": "1 month",
+    "Warranty": "1 month (excludes policy violations)",
+    "Type": "Upgrade on your own Gamma account (email login preferred)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "A Watermark Says 'Free Plan' to Clients",
+      "paragraphs": [
+        "You built a sharp pitch deck in minutes, and then the corner reads 'Made with Gamma'. For a client proposal or investor deck, that badge undercuts the work. Plus removes it from every format."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Plus Gives You",
+      "intro": "",
+      "items": [
+        {
+          "label": "No badge",
+          "text": "On live links, PDF and editable PPTX."
+        },
+        {
+          "label": "1,500 AI credits a month",
+          "text": "For decks, docs and one-page sites."
+        },
+        {
+          "label": "Your own workspace",
+          "text": "Every existing deck stays put."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Activation Tips",
+      "intro": "",
+      "items": [
+        "Accounts with a Gamma email and password process fastest.",
+        "On Google sign-in, turn on 2-step verification first.",
+        "Export copies of important decks before upgrading."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Upgrade",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 2,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Share privately — Send your login on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your password right after activation.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "Covers Gamma Plus status for the full month. Restrictions from platform policy violations aren't covered."
+      ]
+    }
+  ],
+  "faq_heading": "Gamma Plus FAQ",
+  "faqs": [
+    {
+      "q": "How much is Gamma Plus in Pakistan?",
+      "a": "Rs. 2,500 a month at AI Digital Tools on your own account."
+    },
+    {
+      "q": "Does Plus remove the watermark from PPTX too?",
+      "a": "Yes, from live links, PDF and PPTX exports."
+    },
+    {
+      "q": "Can I use Google login?",
+      "a": "Yes. An email-and-password login is faster, and with Google turn on 2-step verification first."
+    },
+    {
+      "q": "How many AI credits do I get?",
+      "a": "1,500 a month."
+    },
+    {
+      "q": "Gamma watermark kaise hatayein?",
+      "a": "Gamma Plus Rs. 2,500 mahina apne account par. Badge har export se hat jata hai."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "gamma plus price pakistan",
+      "gamma app subscription"
+    ],
+    "Compare": [
+      "gamma plus vs pro",
+      "gamma vs canva presentation"
+    ],
+    "How-to": [
+      "remove made with gamma",
+      "gamma export pptx"
+    ],
+    "Local / Roman Urdu": [
+      "gamma watermark hatana",
+      "ai presentation sasta"
+    ]
+  },
+  "entities": [
+    "Gamma",
+    "Gamma Plus",
+    "AI presentations",
+    "PPTX",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "gamma-plus-no-watermark-own-account.webp",
+      "alt": "Gamma Plus – 1 Month (Own Account), Rs 2,500"
+    }
+  ],
+  "share": {
+    "title": "Gamma Plus – Rs. 2,500",
+    "description": "No badge, 1,500 AI credits, your own account.",
+    "type": "product"
+  },
+  "schema_description": "One-month Gamma Plus on the buyer's own account removing the watermark, with 1,500 monthly AI credits.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Making Investor Decks with Gamma",
+    "Gamma vs PowerPoint Copilot",
+    "Exporting Gamma Decks to PowerPoint Cleanly"
+  ],
+  "howto": {
+    "name": "Upgrade",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 2,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Share privately",
+        "text": "Send your login on WhatsApp."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your password right after activation."
+      }
+    ]
+  }
+}

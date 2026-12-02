@@ -1,0 +1,179 @@
+{
+  "id": 170,
+  "name": "Proton Unlimited (5-in-1 Privacy Suite) – 1 Month",
+  "brand": "Proton",
+  "brand_owner": "",
+  "group": "proton",
+  "category": "vpn-security",
+  "hub_name": "Proton",
+  "hub_slug": "proton",
+  "price_pkr": 1000,
+  "availability": "InStock",
+  "sku": "PROTON-UNL-1M",
+  "slug": "proton-unlimited-vpn-mail-drive-pass-1-month",
+  "seo_title": "Proton Unlimited 1 Month – Rs. 1,000 | VPN, Mail, Drive, Pass",
+  "meta_description": "Proton's whole privacy suite for a month: VPN Plus on 10 devices, encrypted Mail, 500 GB Drive, Pass and more. Ready account. Rs. 1,000, 30-day warranty.",
+  "h1": "Five Privacy Apps for the Price of One VPN",
+  "subheadline": "Proton VPN Plus, Mail, Drive, Pass and Calendar on one ready Unlimited account.",
+  "one_line_answer": "Proton Unlimited for 1 month costs Rs. 1,000 at AI Digital Tools. It's a dedicated ready account, issued after you send your order code, covering all five Proton apps: VPN Plus on 10 devices with Secure Core and Stealth, encrypted Mail, 500 GB Drive, Pass and Calendar. It has a 30-day warranty.",
+  "spec": {
+    "Price": "Rs. 1,000",
+    "Duration": "1 month",
+    "Warranty": "30 days",
+    "Type": "Dedicated ready account (issued by order code), all 5 Proton apps",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Privacy Is More Than a VPN",
+      "paragraphs": [
+        "A VPN hides your traffic, but your files, passwords and email still live on services that scan them. Proton Unlimited bundles encrypted alternatives for all of them. A month lets you test the whole suite."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "The Five Apps",
+      "intro": "",
+      "items": [
+        {
+          "label": "Proton VPN Plus",
+          "text": "10 devices, Secure Core multi-hop, NetShield and the Stealth protocol."
+        },
+        {
+          "label": "Proton Mail",
+          "text": "End-to-end encrypted email."
+        },
+        {
+          "label": "Proton Drive",
+          "text": "500 GB encrypted storage."
+        },
+        {
+          "label": "Proton Pass and Calendar",
+          "text": "Encrypted passwords and scheduling."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ It's a One-Month Account",
+      "intro": "",
+      "items": [
+        "Back up everything you save to Drive, Mail or Pass before the month ends.",
+        "Don't store long-term passwords you can't export."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Get Your Account",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Send order code — Message your order code on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Sign in — Use the email and password on any Proton app.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change billing or core recovery details."
+      ]
+    }
+  ],
+  "faq_heading": "Proton Unlimited FAQ",
+  "faqs": [
+    {
+      "q": "How much is Proton Unlimited for a month?",
+      "a": "Rs. 1,000 at AI Digital Tools with a 30-day warranty."
+    },
+    {
+      "q": "What's included?",
+      "a": "VPN Plus, Mail, Drive (500 GB), Pass and Calendar."
+    },
+    {
+      "q": "Is Stealth good for Pakistan?",
+      "a": "Stealth is Proton's anti-censorship protocol, useful where VPNs are blocked or throttled."
+    },
+    {
+      "q": "Will my files stay after a month?",
+      "a": "Back them up. It's a one-month account."
+    },
+    {
+      "q": "Proton VPN aur Mail ek saath?",
+      "a": "Rs. 1,000 mein paanch apps, ek mahina."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "proton unlimited price pakistan",
+      "proton vpn plus"
+    ],
+    "Compare": [
+      "proton vs nordvpn",
+      "proton mail vs gmail"
+    ],
+    "How-to": [
+      "proton stealth protocol",
+      "proton drive encryption"
+    ],
+    "Local / Roman Urdu": [
+      "proton vpn sasta",
+      "private email"
+    ]
+  },
+  "entities": [
+    "Proton",
+    "Proton VPN",
+    "Proton Mail",
+    "Proton Drive",
+    "Proton Pass"
+  ],
+  "images": [
+    {
+      "file": "proton-unlimited-vpn-mail-drive-pass-1-month.webp",
+      "alt": "Proton Unlimited (5-in-1 Privacy Suite) – 1 Month, Rs 1,000"
+    }
+  ],
+  "share": {
+    "title": "Proton Unlimited – Rs. 1,000",
+    "description": "5 privacy apps, one month.",
+    "type": "product"
+  },
+  "schema_description": "One-month Proton Unlimited ready account with VPN Plus, Mail, Drive, Pass and Calendar, 30-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Building a Private Digital Setup",
+    "Proton Stealth vs Obfuscated Servers",
+    "Encrypted Email for Freelancers"
+  ],
+  "howto": {
+    "name": "Get Your Account",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Send order code",
+        "text": "Message your order code on WhatsApp."
+      },
+      {
+        "name": "Sign in",
+        "text": "Use the email and password on any Proton app."
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": 199,
+  "name": "VieON VIP – 12 Months (2 Logins, 1 Stream)",
+  "brand": "VieON",
+  "brand_owner": "",
+  "group": "vieon",
+  "category": "streaming-entertainment",
+  "hub_name": "VieON",
+  "hub_slug": "vieon",
+  "price_pkr": 3000,
+  "availability": "InStock",
+  "sku": "VIEON-VIP-12M",
+  "slug": "vieon-vip-12-months-rs-250-a-month",
+  "seo_title": "VieON VIP 12 Months – Rs. 3,000 | Rs. 250 a Month",
+  "meta_description": "A year of VieON VIP for Rs. 250 a month on a ready login: 100,000+ hours of Asian dramas and films in 4K, ad-free. 2 logins, 1 stream. 12-month warranty.",
+  "h1": "A Year of Asian Dramas for Rs. 250 a Month",
+  "subheadline": "A pre-configured VieON VIP login: two devices signed in, one watching at a time.",
+  "one_line_answer": "VieON VIP for 12 months costs Rs. 3,000 at AI Digital Tools, Rs. 250 a month. It's a pre-configured ready login you can sign into on up to 2 devices and stream on 1 at a time, with 100,000+ hours of ad-free Asian content and a 12-month warranty.",
+  "spec": {
+    "Price": "Rs. 3,000 (Rs. 250 a month)",
+    "Duration": "12 months",
+    "Warranty": "12 months",
+    "Type": "Ready login (2 devices signed in, 1 stream)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Binge Season Never Ends",
+      "paragraphs": [
+        "A drama fan finishes one series and starts the next the same night. Paying monthly adds up. The yearly login brings VieON VIP to Rs. 250 a month."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "VieON Options",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "30 days",
+        "12 months"
+      ],
+      "rows": [
+        [
+          "Price",
+          "Rs. 750",
+          "Rs. 3,000"
+        ],
+        [
+          "Per month",
+          "Rs. 750",
+          "Rs. 250"
+        ],
+        [
+          "Account",
+          "Your own",
+          "Ready login"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Watching",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 3,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get the login.",
+          "what": ""
+        },
+        {
+          "when": "Sign in — On up to 2 devices, with a Vietnam VPN if needed.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Up to 2 devices signed in, 1 stream at a time.",
+        "Don't share, and don't change the email, password or security settings."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "VieON Yearly FAQ",
+  "faqs": [
+    {
+      "q": "How much is VieON VIP for a year?",
+      "a": "Rs. 3,000 at AI Digital Tools, Rs. 250 a month."
+    },
+    {
+      "q": "How many devices?",
+      "a": "Sign in on 2, watch on 1 at a time."
+    },
+    {
+      "q": "Is it my own account?",
+      "a": "No, it's a pre-configured ready login."
+    },
+    {
+      "q": "Do I need a VPN?",
+      "a": "A Vietnam VPN for geo-restricted titles."
+    },
+    {
+      "q": "VieON saal ka?",
+      "a": "Rs. 3,000, do device par login, ek par stream."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "vieon vip 1 year",
+      "vieon yearly price"
+    ],
+    "Compare": [
+      "vieon yearly vs monthly",
+      "cheapest asian drama app"
+    ],
+    "How-to": [
+      "vieon 4k",
+      "vieon vietnam vpn"
+    ],
+    "Local / Roman Urdu": [
+      "vieon saal ka",
+      "drama app sasta"
+    ]
+  },
+  "entities": [
+    "VieON",
+    "Asian drama",
+    "4K streaming",
+    "Vietnam"
+  ],
+  "images": [
+    {
+      "file": "vieon-vip-12-months-rs-250-a-month.webp",
+      "alt": "VieON VIP – 12 Months (2 Logins, 1 Stream), Rs 3,000"
+    }
+  ],
+  "share": {
+    "title": "VieON VIP 1 year – Rs. 3,000",
+    "description": "Rs. 250 a month.",
+    "type": "product"
+  },
+  "schema_description": "Twelve-month VieON VIP ready login for 2 devices and 1 stream with a 12-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Building a Drama Watchlist for the Year",
+    "Cheapest Ways to Stream Asian Dramas",
+    "VieON Monthly vs Yearly"
+  ],
+  "howto": {
+    "name": "Start Watching",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 3,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get the login."
+      },
+      {
+        "name": "Sign in",
+        "text": "On up to 2 devices, with a Vietnam VPN if needed."
+      }
+    ]
+  }
+}

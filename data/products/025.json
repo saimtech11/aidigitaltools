@@ -1,0 +1,213 @@
+{
+  "id": 25,
+  "name": "CLAUDE API UNLIMITED TOKENS (20 RPM) – 1 DAY",
+  "brand": "Claude",
+  "brand_owner": "",
+  "group": "claude-api",
+  "category": "ai-api-credits",
+  "hub_name": "Claude API",
+  "hub_slug": "claude-api",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-025",
+  "slug": "claude-api-unlimited-24h-20rpm",
+  "seo_title": "Claude API Unlimited Tokens for 24 Hours – 20 RPM Key",
+  "meta_description": "A 24-hour Claude API key with no token cap, paced at 20 requests per minute. Opus, Sonnet, Haiku and Fable models. Only 10 spots a day. Quote on WhatsApp.",
+  "h1": "24 Hours, No Token Meter, 20 Requests a Minute",
+  "subheadline": "For the day you plan to run your agent, batch job or test suite flat out without counting tokens.",
+  "one_line_answer": "The Claude API Unlimited 1-day pass from AI Digital Tools is a third-party relay API key with no token cap for 24 hours, rate-limited to 20 requests per minute, covering Claude Opus, Sonnet, Haiku and Fable models. Pricing is quoted live on WhatsApp, only 10 spots are available daily, and there is no warranty.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "24 hours",
+    "Warranty": "None (unlimited package)",
+    "Type": "Dedicated relay API key · unlimited tokens · 20 RPM · 10 spots/day",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "When Counting Tokens Slows You Down",
+      "paragraphs": [
+        "Some days you want to throw everything at a model: re-run an evaluation set a few hundred times, let a coding agent refactor a whole repo, or batch-process a backlog of documents. Watching a credit balance drain while you do that is stressful. This pass removes the meter for 24 hours. The only limit is pace: 20 requests per minute."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Is 20 RPM Enough for Your Job?",
+      "intro": "",
+      "note": "If your workload fits under that ceiling, token size doesn't matter.",
+      "head": [
+        "Rate",
+        "Requests"
+      ],
+      "rows": [
+        [
+          "Per minute",
+          "20"
+        ],
+        [
+          "Per hour (max)",
+          "1,200"
+        ],
+        [
+          "Per 24 hours (max)",
+          "28,800"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What You Receive",
+      "intro": "",
+      "items": [
+        {
+          "label": "Your API key",
+          "text": "plus the endpoint details for the relay."
+        },
+        {
+          "label": "Model identifiers",
+          "text": "for the Claude Opus, Sonnet, Haiku and Fable families."
+        },
+        {
+          "label": "A key status checker",
+          "text": "for monitoring."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Booking a Spot",
+      "intro": "",
+      "items": [
+        {
+          "when": "Ask first — Message WhatsApp to confirm one of today's 10 spots and get your PKR quote.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Go — Receive the key and start your 24-hour run straight away.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Know This Up Front",
+      "intro": "",
+      "items": [
+        {
+          "myth": "Unlimited means no limits at all.",
+          "fact": "Tokens are unlimited, but requests are capped at 20 per minute. Add pacing or retry back-off in your code."
+        },
+        {
+          "myth": "If something goes wrong I can get a refund.",
+          "fact": "There's no warranty or refund on unlimited packages once the key is delivered. For refund protection, choose a fixed-credit Claude API package."
+        },
+        {
+          "myth": "This is Anthropic's own API.",
+          "fact": "It's a third-party relay endpoint, not an Anthropic console key."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Before You Pay",
+      "intro": "",
+      "items": [
+        "Have your code and environment ready so you use all 24 hours.",
+        "Configure rate pacing for 20 RPM.",
+        "Never commit the key to a public GitHub repo."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Unlimited Pass FAQ",
+  "faqs": [
+    {
+      "q": "How much is the Claude API unlimited 1-day pass?",
+      "a": "AI Digital Tools quotes the price live on WhatsApp because there are only 10 spots a day. Confirm availability before paying."
+    },
+    {
+      "q": "What does 20 RPM mean?",
+      "a": "You can send up to 20 requests per minute. Tokens per request are unlimited for the 24 hours."
+    },
+    {
+      "q": "Which models can I use?",
+      "a": "The Claude Opus, Sonnet, Haiku and Fable model families listed in your onboarding details."
+    },
+    {
+      "q": "Is there a warranty?",
+      "a": "No. Unlimited passes have no warranty or refund once delivered. Fixed-credit packages offer pro-rated refunds for unused tokens."
+    },
+    {
+      "q": "Claude API unlimited 1 din ka kaise milega?",
+      "a": "Pehle WhatsApp par spot aur price confirm karein, phir payment karein. 24 ghante unlimited tokens, 20 requests per minute. Warranty nahi hai."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "claude api unlimited tokens pakistan",
+      "claude api key 24 hours"
+    ],
+    "Compare": [
+      "unlimited vs credit claude api",
+      "claude api rpm limits"
+    ],
+    "How-to": [
+      "how to rate limit api requests 20 rpm",
+      "claude api key setup relay endpoint"
+    ],
+    "Local / Roman Urdu": [
+      "claude api kaise lein",
+      "claude api unlimited pakistan"
+    ]
+  },
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Claude Opus",
+    "Claude Sonnet",
+    "Claude Haiku",
+    "API rate limit",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "claude-api-unlimited-24h-20rpm.webp",
+      "alt": "Claude API unlimited-token 24-hour key at 20 requests per minute"
+    }
+  ],
+  "share": {
+    "title": "Claude API with no token cap for 24 hours",
+    "description": "20 RPM, Opus/Sonnet/Haiku/Fable. 10 spots a day, quote on WhatsApp.",
+    "type": "product"
+  },
+  "schema_description": "Twenty-four-hour third-party relay API key for Claude models with unlimited tokens at 20 requests per minute, limited daily availability, no warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Rate Limits Explained: Designing Code Around 20 Requests per Minute",
+    "Unlimited vs Credit-Based AI API Plans",
+    "Keeping API Keys Out of GitHub: A Checklist"
+  ],
+  "howto": {
+    "name": "Booking a Spot",
+    "steps": [
+      {
+        "name": "Ask first",
+        "text": "Message WhatsApp to confirm one of today's 10 spots and get your PKR quote."
+      },
+      {
+        "name": "Pay",
+        "text": "Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Go",
+        "text": "Receive the key and start your 24-hour run straight away."
+      }
+    ]
+  }
+}

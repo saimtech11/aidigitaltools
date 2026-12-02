@@ -1,0 +1,196 @@
+{
+  "id": 166,
+  "name": "OpenArt Plus – 12,000 Credits (Hotmail login)",
+  "brand": "OpenArt",
+  "brand_owner": "",
+  "group": "openart",
+  "category": "ai-video-image",
+  "hub_name": "OpenArt",
+  "hub_slug": "openart",
+  "price_pkr": 4200,
+  "availability": "InStock",
+  "sku": "OPENART-166",
+  "slug": "openart-plus-12000-credits-hotmail",
+  "seo_title": "OpenArt Plus 12,000 Credits – Rs. 4,200 | Commercial Rights",
+  "meta_description": "OpenArt Plus with 12,000 credits and commercial rights on a dedicated Hotmail-login account: about 12,000 images or 150 videos. Rs. 4,200, 24-hour warranty.",
+  "h1": "Commercial-Grade OpenArt at the Lowest Plus Price",
+  "subheadline": "12,000 monthly credits across 100+ image and video models on a dedicated account.",
+  "one_line_answer": "OpenArt Plus with 12,000 credits costs Rs. 4,200 at AI Digital Tools for 30 days. It's a dedicated account (Hotmail email + password) with access to 100+ image and video models and a 24-hour warranty from delivery.",
+  "spec": {
+    "Price": "Rs. 4,200",
+    "Duration": "30 days (12,000 credits)",
+    "Warranty": "24-hour from delivery",
+    "Type": "Dedicated account (Hotmail email + password)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why This Plan",
+      "paragraphs": [
+        "Client thumbnails, ad creatives and product visuals need commercial rights. Plus includes them, with three times Starter's credits, on a Hotmail-login account that keeps the price down."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Plus Options",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "Hotmail login",
+        "Direct email"
+      ],
+      "rows": [
+        [
+          "Price",
+          "Rs. 4,200",
+          "Rs. 5,500"
+        ],
+        [
+          "Credits",
+          "12,000",
+          "12,000"
+        ],
+        [
+          "Warranty",
+          "24 hours",
+          "1 day"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "100+ Models in One Place",
+      "intro": "",
+      "items": [
+        {
+          "label": "Video",
+          "text": "Seedance 2.0, Kling 4.0, Wan 3.0 and more."
+        },
+        {
+          "label": "Image",
+          "text": "Grok Imagine and other frontier models."
+        },
+        {
+          "label": "One credit pool",
+          "text": "Switch models freely."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Creating",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 4,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Verify — Check login and 12,000 credits immediately.",
+          "what": ""
+        },
+        {
+          "when": "Create — Generate and download your assets.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the email, recovery, billing or security settings.",
+        "Spent credits aren't refundable.",
+        "Download everything locally."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "OpenArt Plus FAQ",
+  "faqs": [
+    {
+      "q": "How much is OpenArt Plus?",
+      "a": "Rs. 4,200 at AI Digital Tools for 12,000 credits."
+    },
+    {
+      "q": "Does it include commercial rights?",
+      "a": "Plus does. Starter is personal and learning use only."
+    },
+    {
+      "q": "Which models are included?",
+      "a": "100+ image and video models, including Seedance, Kling and Wan."
+    },
+    {
+      "q": "How long is the warranty?",
+      "a": "24-hour from delivery, so verify straight away."
+    },
+    {
+      "q": "OpenArt kya hai?",
+      "a": "Ek jagah 100+ AI models. Plus Rs. 4,200 mein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "openart price pakistan",
+      "openart credits"
+    ],
+    "Compare": [
+      "openart vs leonardo",
+      "openart vs higgsfield"
+    ],
+    "How-to": [
+      "openart seedance video",
+      "openart commercial use"
+    ],
+    "Local / Roman Urdu": [
+      "openart sasta",
+      "ai image tool"
+    ]
+  },
+  "entities": [
+    "OpenArt",
+    "Seedance",
+    "Kling",
+    "Wan",
+    "AI image generation"
+  ],
+  "images": [
+    {
+      "file": "openart-plus-12000-credits-hotmail.webp",
+      "alt": "OpenArt Plus – 12,000 Credits (Hotmail login), Rs 4,200"
+    }
+  ],
+  "share": {
+    "title": "OpenArt Plus – Rs. 4,200",
+    "description": "12,000 credits, 100+ models.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated OpenArt Plus account with 12,000 credits for 30 days, 24-hour warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "OpenArt vs Paying for Each AI Model",
+    "Commercial Rights in AI Image Tools",
+    "Seedance vs Kling vs Wan"
+  ],
+  "howto": {
+    "name": "Start Creating",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 4,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Verify",
+        "text": "Check login and 12,000 credits immediately."
+      },
+      {
+        "name": "Create",
+        "text": "Generate and download your assets."
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": 145,
+  "name": "Meitu VIP – 1-Year Own-Account Upgrade (2 Devices)",
+  "brand": "Meitu",
+  "brand_owner": "Meitu, Inc",
+  "group": "meitu",
+  "category": "design-editing",
+  "hub_name": "Meitu",
+  "hub_slug": "meitu",
+  "price_pkr": 8000,
+  "availability": "InStock",
+  "sku": "MEITU-VIP-OWN-1Y",
+  "slug": "meitu-vip-1-year-own-account-2-devices",
+  "seo_title": "Meitu VIP 1 Year Own Account – Rs. 8,000 | 2 Devices",
+  "meta_description": "A year of Meitu VIP on your own account, on up to 2 devices with no strict lockouts: about Rs. 667 a month. Change your password after activation.",
+  "h1": "Your Own Meitu Account, VIP for a Year",
+  "subheadline": "No shared login rules: your account, two devices, twelve months.",
+  "one_line_answer": "The Meitu VIP 1-year own-account upgrade costs Rs. 8,000 at AI Digital Tools, about Rs. 667 a month. It's applied to your own Meitu account (phone number and password) for up to 2 devices, with a 1-year warranty.",
+  "spec": {
+    "Price": "Rs. 8,000 (≈ Rs. 667 a month)",
+    "Duration": "12 months",
+    "Warranty": "12 months",
+    "Type": "Upgrade on your own account (phone + password), up to 2 devices",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Tired of 'Never Log Out' Rules?",
+      "paragraphs": [
+        "Shared logins come with strict one-device rules. Upgrading your own account removes that stress: log in and out freely, use your phone and an iPad, and keep your saved edits."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Shared Login vs Own Account",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "Shared VIP+",
+        "Own account"
+      ],
+      "rows": [
+        [
+          "Devices",
+          "1 fixed",
+          "Up to 2"
+        ],
+        [
+          "Log out allowed",
+          "No",
+          "Yes"
+        ],
+        [
+          "Monthly cost",
+          "Rs. 900–1,000",
+          "≈ Rs. 667"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Upgrade",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 8,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Share privately — Send your Meitu phone number and password.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your password once VIP is confirmed.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Double-check the phone number and password you send.",
+        "Stay within 2 devices.",
+        "Back up favourite edits."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Own-Account FAQ",
+  "faqs": [
+    {
+      "q": "How much is Meitu VIP for a year?",
+      "a": "Rs. 8,000 at AI Digital Tools on your own account."
+    },
+    {
+      "q": "How many devices?",
+      "a": "Up to 2."
+    },
+    {
+      "q": "What if I send the wrong password?",
+      "a": "Message support promptly and they'll help correct it and complete activation."
+    },
+    {
+      "q": "Do I keep control of my account?",
+      "a": "Yes. Change your password straight after activation."
+    },
+    {
+      "q": "Meitu apne account par saal bhar?",
+      "a": "Rs. 8,000, do device, log out ki pabandi nahi."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "meitu vip price pakistan",
+      "meitu premium"
+    ],
+    "Compare": [
+      "meitu vs picsart",
+      "meitu vip vs svip"
+    ],
+    "How-to": [
+      "meitu ai eraser",
+      "meitu retro filter"
+    ],
+    "Local / Roman Urdu": [
+      "meitu vip sasta",
+      "photo editing app premium"
+    ]
+  },
+  "entities": [
+    "Meitu",
+    "photo editing",
+    "AI retouching",
+    "beauty filters",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "meitu-vip-1-year-own-account-2-devices.webp",
+      "alt": "Meitu VIP – 1-Year Own-Account Upgrade (2 Devices), Rs 8,000"
+    }
+  ],
+  "share": {
+    "title": "Meitu VIP 1 year – Rs. 8,000",
+    "description": "Your account, 2 devices.",
+    "type": "product"
+  },
+  "schema_description": "Twelve-month Meitu VIP upgrade on the buyer's own account for up to 2 devices with a 1-year warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Why Own-Account Upgrades Are Less Stressful",
+    "Editing on iPad With Meitu",
+    "Annual App Plans: Are They Worth It?"
+  ],
+  "howto": {
+    "name": "Upgrade",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 8,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Share privately",
+        "text": "Send your Meitu phone number and password."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your password once VIP is confirmed."
+      }
+    ]
+  }
+}

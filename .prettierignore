@@ -1,0 +1,8 @@
+dist
+.astro
+node_modules
+public/images
+public/og
+public/logo-source.webp
+package-lock.json
+data

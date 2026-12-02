@@ -1,0 +1,222 @@
+{
+  "id": 14,
+  "name": "CapCut Pro VIP – 12 Months (1 Device)",
+  "brand": "CapCut",
+  "brand_owner": "",
+  "group": "capcut",
+  "category": "design-editing",
+  "hub_name": "CapCut",
+  "hub_slug": "capcut",
+  "price_pkr": 5500,
+  "availability": "InStock",
+  "sku": "CPC-VIP-12M",
+  "slug": "capcut-pro-vip-annual-single-device",
+  "seo_title": "CapCut Pro 1 Year – Rs. 5,500 | Lowest Monthly Rate",
+  "meta_description": "A whole year of CapCut Pro for about Rs. 458 a month, the lowest rate in the CapCut range. Pre-activated, one device, 12-month warranty. Pay in PKR.",
+  "h1": "CapCut Pro for the Whole Year, at the Lowest Price per Month",
+  "subheadline": "Pay once in January, still editing in December, on your one trusted device.",
+  "one_line_answer": "CapCut Pro VIP for 12 months costs Rs. 5,500 at AI Digital Tools, about Rs. 458 a month and the lowest monthly rate in the CapCut range. It is a dedicated pre-activated account for strictly one device, with a 12-month warranty against loss of Pro status.",
+  "spec": {
+    "Price": "Rs. 5,500 (≈ Rs. 458 a month)",
+    "Duration": "12 months",
+    "Warranty": "12 months (loss of Pro status)",
+    "Type": "Dedicated pre-activated account · strictly 1 device",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Every CapCut Plan, Ranked by Monthly Cost",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Plan",
+        "Per month"
+      ],
+      "rows": [
+        [
+          "Team 1 month",
+          "Rs. 1,200"
+        ],
+        [
+          "Team 3 months",
+          "≈ Rs. 767"
+        ],
+        [
+          "Personal 30 days",
+          "Rs. 700"
+        ],
+        [
+          "VIP 6 months",
+          "≈ Rs. 633"
+        ],
+        [
+          "VIP 12 months (this)",
+          "≈ Rs. 458"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "For People Who Know CapCut Is Staying",
+      "paragraphs": [
+        "If CapCut is already part of your weekly routine for your shop's ads, your channel or your clients, monthly plans quietly cost you more and add twelve reminders a year. Annual is the grown-up choice: one payment, one account, one device, and done."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "A Year's Worth of Tools",
+      "intro": "",
+      "items": [
+        {
+          "label": "Commercial effects and templates",
+          "text": "for ads and promos."
+        },
+        {
+          "label": "Auto-captions and voice enhancement",
+          "text": "for talking videos."
+        },
+        {
+          "label": "Smooth slow motion",
+          "text": "for product and travel shots."
+        },
+        {
+          "label": "Watermark-free exports",
+          "text": "all year."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Getting Your Annual Account",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 5,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Pick your one device — One phone or one PC. This choice is for the year.",
+          "what": ""
+        },
+        {
+          "when": "Log in — Use the email and password. The account is pre-activated.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Annual-Plan Myths",
+      "intro": "",
+      "items": [
+        {
+          "myth": "A year means I can move between devices over time.",
+          "fact": "Logging in on a 2nd device disables the account and permanently voids the warranty."
+        },
+        {
+          "myth": "If something breaks in month ten, there's no help.",
+          "fact": "Loss of Pro status is covered for all 12 months, and WhatsApp support is there all year."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "The Year-Long Rules",
+      "intro": "",
+      "items": [
+        "One device only: one phone OR one PC.",
+        "Never change the email, password or security info.",
+        "Avoid repeated logging in and out.",
+        "Back up raw footage and exports locally throughout the year."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Annual CapCut Questions",
+  "faqs": [
+    {
+      "q": "What is the cheapest way to get CapCut Pro for a year in Pakistan?",
+      "a": "The CapCut Pro VIP 12-month plan at AI Digital Tools is Rs. 5,500, about Rs. 458 a month, with a 12-month warranty on one device."
+    },
+    {
+      "q": "Why only one device?",
+      "a": "This tier is monitored strictly, and a login from a second device disables the account. That's the trade-off for the lowest price."
+    },
+    {
+      "q": "Do I need to activate anything?",
+      "a": "No. The account is pre-activated, so just log in."
+    },
+    {
+      "q": "Is support available all year?",
+      "a": "Yes. WhatsApp support helps with login or Pro-status checks for all 12 months."
+    },
+    {
+      "q": "CapCut Pro saal bhar ka sabse sasta kaunsa hai?",
+      "a": "12 mahine wala VIP, Rs. 5,500, yani takreeban Rs. 458 mahina. Sirf ek device par chalayein, password na badlein, saal bhar warranty."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "capcut pro 1 year price pakistan",
+      "capcut pro yearly account"
+    ],
+    "Compare": [
+      "capcut yearly vs monthly cost",
+      "capcut 6 month vs 12 month"
+    ],
+    "How-to": [
+      "cheapest capcut pro plan",
+      "capcut annual one device rule"
+    ],
+    "Local / Roman Urdu": [
+      "capcut saal ka package",
+      "capcut pro sasta saal"
+    ]
+  },
+  "entities": [
+    "CapCut",
+    "ByteDance",
+    "CapCut Pro",
+    "watermark-free export",
+    "voice enhancement",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "capcut-pro-vip-annual-single-device.webp",
+      "alt": "CapCut Pro 12-month single-device plan, Rs 5,500"
+    }
+  ],
+  "share": {
+    "title": "CapCut Pro for a year – about Rs. 458/month",
+    "description": "Pre-activated, one device, 12-month warranty. Rs. 5,500 once.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated pre-activated CapCut Pro VIP account for 12 months on strictly one device, with a 12-month warranty against loss of Pro status.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Monthly vs Annual Software Plans: The Real Cost for Pakistani Creators",
+    "A 12-Month Reels Calendar for Online Shops",
+    "Organising a Year of Raw Footage on Your Phone"
+  ],
+  "howto": {
+    "name": "Getting Your Annual Account",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 5,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Pick your one device",
+        "text": "One phone or one PC. This choice is for the year."
+      },
+      {
+        "name": "Log in",
+        "text": "Use the email and password. The account is pre-activated."
+      }
+    ]
+  }
+}

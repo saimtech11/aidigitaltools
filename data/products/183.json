@@ -1,0 +1,176 @@
+{
+  "id": 183,
+  "name": "Runway Standard – 1 Month (Own Account)",
+  "brand": "Runway",
+  "brand_owner": "",
+  "group": "runway",
+  "category": "ai-video-image",
+  "hub_name": "Runway",
+  "hub_slug": "runway",
+  "price_pkr": 4000,
+  "availability": "InStock",
+  "sku": "RUNWAY-STD-1M",
+  "slug": "runway-standard-gen-4-5-own-account",
+  "seo_title": "Runway Standard 1 Month – Rs. 4,000 | Gen-4.5, 4K Export",
+  "meta_description": "Runway Standard on your own account: 625 credits, Gen-4.5, Gen-4 Turbo and Aleph, no watermark and 4K upscaled exports. Or a dedicated account. Rs. 4,000.",
+  "h1": "Runway's Cinema Tools on Your Own Account",
+  "subheadline": "625 credits with Gen-4.5 and Aleph video-to-video, watermark-free 4K.",
+  "one_line_answer": "Runway Standard for 1 month costs Rs. 4,000 at AI Digital Tools, with 625 credits for Gen-4.5, Gen-4 Turbo, Aleph and Gen-4 Image, no watermark and 4K upscaled exports. It's upgraded on your own account via iOS in-app billing during working hours (or a dedicated account on request), with a 15-day package warranty.",
+  "spec": {
+    "Price": "Rs. 4,000",
+    "Duration": "1 month (625 credits)",
+    "Warranty": "15 days (package only)",
+    "Type": "Own-account iOS upgrade or dedicated account on request",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Filmmakers' AI, Not a Toy",
+      "paragraphs": [
+        "Runway is built for editors and filmmakers: Aleph re-styles existing footage, Gen-4.5 generates cinematic shots, and 4K upscaling makes them usable in real projects. Standard removes the watermark that free tiers stamp on everything."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Standard Includes",
+      "intro": "",
+      "items": [
+        {
+          "label": "Gen-4.5 and Gen-4 Turbo",
+          "text": "text- and image-to-video."
+        },
+        {
+          "label": "Aleph",
+          "text": "video-to-video editing."
+        },
+        {
+          "label": "5 parallel generations",
+          "text": "and 20 GB storage."
+        },
+        {
+          "label": "4K upscaled exports",
+          "text": "with no watermark."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Upgrade",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 4,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Order in working hours — Say if you want a dedicated account instead.",
+          "what": ""
+        },
+        {
+          "when": "Share privately — Send email, password and 2FA if enabled.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your password and regenerate 2FA.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "Covers the subscription package for 15 days. The account itself isn't covered against policy-violation locks."
+      ]
+    }
+  ],
+  "faq_heading": "Runway FAQ",
+  "faqs": [
+    {
+      "q": "How much is Runway Standard in Pakistan?",
+      "a": "Rs. 4,000 a month at AI Digital Tools with 625 credits."
+    },
+    {
+      "q": "Does it remove the watermark?",
+      "a": "Yes, with 4K upscaled exports."
+    },
+    {
+      "q": "Can I get a separate account?",
+      "a": "Yes, ask for a dedicated account at checkout."
+    },
+    {
+      "q": "What's Aleph?",
+      "a": "Runway's video-to-video model for editing existing footage."
+    },
+    {
+      "q": "Runway kitne ka?",
+      "a": "Rs. 4,000 mahina apne account par, 625 credits."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "runway price pakistan",
+      "runway standard plan"
+    ],
+    "Compare": [
+      "runway vs kling",
+      "runway gen 4.5 vs veo"
+    ],
+    "How-to": [
+      "runway aleph tutorial",
+      "runway 4k upscale"
+    ],
+    "Local / Roman Urdu": [
+      "runway sasta",
+      "ai video editing"
+    ]
+  },
+  "entities": [
+    "Runway",
+    "Gen-4.5",
+    "Aleph",
+    "AI video",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "runway-standard-gen-4-5-own-account.webp",
+      "alt": "Runway Standard – 1 Month (Own Account), Rs 4,000"
+    }
+  ],
+  "share": {
+    "title": "Runway Standard – Rs. 4,000",
+    "description": "Gen-4.5, Aleph, 4K export.",
+    "type": "product"
+  },
+  "schema_description": "One-month Runway Standard with 625 credits on the buyer's own or a dedicated account, 15-day package warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Runway Aleph for Video Editors",
+    "Runway vs Kling for Cinematic Shots",
+    "Upscaling AI Video to 4K"
+  ],
+  "howto": {
+    "name": "Upgrade",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 4,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Order in working hours",
+        "text": "Say if you want a dedicated account instead."
+      },
+      {
+        "name": "Share privately",
+        "text": "Send email, password and 2FA if enabled."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your password and regenerate 2FA."
+      }
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "id": 97,
+  "name": "Gamma Pro – 1 Month (Invite or Own Account)",
+  "brand": "Gamma",
+  "brand_owner": "",
+  "group": "gamma-app",
+  "category": "ai-productivity",
+  "hub_name": "Gamma",
+  "hub_slug": "gamma-app",
+  "price_pkr": 4500,
+  "availability": "InStock",
+  "sku": "GAMMA-PRO-1M",
+  "slug": "gamma-pro-4000-credits-brand-theming",
+  "seo_title": "Gamma Pro 1 Month – Rs. 4,500 | 4,000 AI Credits + Branding",
+  "meta_description": "Gamma Pro for teams and agencies: 4,000 AI credits, custom fonts and branding, analytics, custom domains and API. Rs. 4,500.",
+  "h1": "Gamma for Agencies That Ship Decks Daily",
+  "subheadline": "Pro adds brand theming, viewer analytics, custom domains and 4,000 credits a month.",
+  "one_line_answer": "Gamma Pro for 1 month costs Rs. 4,500 at AI Digital Tools, with 4,000 AI credits, custom brand theming, analytics, custom-domain publishing and API access. Choose a fast workspace invite (email only) or a direct upgrade on your own Gamma email-and-password account (10–24 hours). Both include a 1-month warranty.",
+  "spec": {
+    "Price": "Rs. 4,500",
+    "Duration": "1 month",
+    "Warranty": "1 month",
+    "Type": "Workspace invite (email only) or own-account upgrade (email + password)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Plus Removes the Badge. Pro Adds Your Brand.",
+      "paragraphs": [
+        "Agencies and in-house teams need decks in their own fonts and colours, published on their own domain, with analytics showing who opened the proposal. That's where Pro goes beyond Plus."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Choose Your Route",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "Option 1: Invite",
+        "Option 2: Own account"
+      ],
+      "rows": [
+        [
+          "You share",
+          "Email only",
+          "Gamma email + password"
+        ],
+        [
+          "Speed",
+          "Fast",
+          "10–24 hours"
+        ],
+        [
+          "Google login",
+          "Fine",
+          "Not supported"
+        ],
+        [
+          "Note",
+          "Workspace admins may see decks",
+          "Fully your account"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Pro Tools",
+      "intro": "",
+      "items": [
+        {
+          "label": "4,000 AI credits",
+          "text": "every month."
+        },
+        {
+          "label": "Brand theming",
+          "text": "with custom fonts."
+        },
+        {
+          "label": "Analytics",
+          "text": "on viewer engagement."
+        },
+        {
+          "label": "Custom domain and API",
+          "text": "for publishing and automation."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Activation",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 4,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Choose — Tell support Option 1 or Option 2.",
+          "what": ""
+        },
+        {
+          "when": "Activate — Accept the invite, or wait 10–24 hours for the upgrade.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "Covers Pro status for 30 days. On the invite option, don't leave the workspace during your month."
+      ]
+    }
+  ],
+  "faq_heading": "Gamma Pro FAQ",
+  "faqs": [
+    {
+      "q": "How much is Gamma Pro?",
+      "a": "Rs. 4,500 a month at AI Digital Tools with 4,000 AI credits."
+    },
+    {
+      "q": "Which option is more private?",
+      "a": "Option 2 (own account). On the invite route, workspace admins may see decks."
+    },
+    {
+      "q": "Does Option 2 work with Google login?",
+      "a": "No. It needs a direct Gamma email and password."
+    },
+    {
+      "q": "What does Pro add over Plus?",
+      "a": "More credits, brand theming, analytics, custom domains and API access."
+    },
+    {
+      "q": "Gamma Pro kis ke liye?",
+      "a": "Agencies aur teams ke liye jinhe apni branding aur analytics chahiye. Rs. 4,500 mahina."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "gamma pro price pakistan",
+      "gamma pro subscription"
+    ],
+    "Compare": [
+      "gamma pro vs plus",
+      "gamma pro vs pitch"
+    ],
+    "How-to": [
+      "gamma custom domain setup",
+      "gamma brand theme"
+    ],
+    "Local / Roman Urdu": [
+      "gamma pro kitne ka",
+      "agency presentation tool"
+    ]
+  },
+  "entities": [
+    "Gamma",
+    "Gamma Pro",
+    "brand theming",
+    "custom domain",
+    "API"
+  ],
+  "images": [
+    {
+      "file": "gamma-pro-4000-credits-brand-theming.webp",
+      "alt": "Gamma Pro – 1 Month (Invite or Own Account), Rs 4,500"
+    }
+  ],
+  "share": {
+    "title": "Gamma Pro – Rs. 4,500",
+    "description": "4,000 credits, branding, analytics.",
+    "type": "product"
+  },
+  "schema_description": "One-month Gamma Pro via workspace invite or own-account upgrade with 4,000 AI credits, branding and analytics.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Using Gamma Analytics to Follow Up Proposals",
+    "Publishing Gamma Pages on Your Own Domain",
+    "Brand Kits in AI Presentation Tools"
+  ],
+  "howto": {
+    "name": "Activation",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 4,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Choose",
+        "text": "Tell support Option 1 or Option 2."
+      },
+      {
+        "name": "Activate",
+        "text": "Accept the invite, or wait 10–24 hours for the upgrade."
+      }
+    ]
+  }
+}

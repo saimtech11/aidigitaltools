@@ -1,0 +1,174 @@
+{
+  "id": 209,
+  "name": "Zoom Workplace Pro – 14 Days",
+  "brand": "Zoom",
+  "brand_owner": "",
+  "group": "zoom",
+  "category": "ai-productivity",
+  "hub_name": "Zoom",
+  "hub_slug": "zoom",
+  "price_pkr": 700,
+  "availability": "InStock",
+  "sku": "ZOOM-PRO-14D",
+  "slug": "zoom-pro-14-days-no-40-minute-limit",
+  "seo_title": "Zoom Pro 14 Days – Rs. 700 | No 40-Minute Limit",
+  "meta_description": "Two weeks of Zoom Workplace Pro: 30-hour meetings for up to 100 people, no 40-minute cutoff. For a workshop, course week or interviews. Rs. 700.",
+  "h1": "Two Weeks Without the 40-Minute Cutoff",
+  "subheadline": "30-hour meetings for up to 100 participants, with no 40-minute limit.",
+  "one_line_answer": "Zoom Workplace Pro for 14 days costs Rs. 700 at AI Digital Tools. It gives 30-hour meetings for up to 100 participants. A settings guide is sent after checkout, and the 14-day warranty requires OTP/two-step verification off and an unchanged password.",
+  "spec": {
+    "Price": "Rs. 700",
+    "Duration": "14 days",
+    "Warranty": "14 days (OTP off, password unchanged)",
+    "Type": "Active Zoom Workplace Pro package",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why This Plan",
+      "paragraphs": [
+        "Running a two-week course, a batch of interviews or a short workshop series? You don't need a month of Zoom. Fourteen days of Pro removes the 40-minute cutoff that ends free group calls."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Mandatory Setup",
+      "intro": "",
+      "items": [
+        "Turn OFF OTP and Two-Step Verification in Zoom settings right after activation.",
+        "Don't change the password."
+      ],
+      "note": ""
+    },
+    {
+      "type": "labeled",
+      "heading": "Pro Gives You",
+      "intro": "",
+      "items": [
+        {
+          "label": "30-hour meetings",
+          "text": "with no 40-minute cutoff."
+        },
+        {
+          "label": "100 participants",
+          "text": "per meeting."
+        },
+        {
+          "label": "Cloud features",
+          "text": "included with Pro."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Get Started",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get the package and settings guide.",
+          "what": ""
+        },
+        {
+          "when": "Adjust settings — Follow the guide straight away.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "Covers Pro status for 14 days if OTP stays off and the password stays unchanged."
+      ]
+    }
+  ],
+  "faq_heading": "Zoom Pro FAQ",
+  "faqs": [
+    {
+      "q": "How much is Zoom Pro for 14 days?",
+      "a": "Rs. 700 at AI Digital Tools."
+    },
+    {
+      "q": "Does it remove the 40-minute limit?",
+      "a": "Yes. Meetings can run up to 30 hours."
+    },
+    {
+      "q": "Why turn off OTP?",
+      "a": "The warranty requires it, as the guide explains."
+    },
+    {
+      "q": "How many participants?",
+      "a": "Up to 100."
+    },
+    {
+      "q": "Zoom 40 minute limit kaise khatam?",
+      "a": "Zoom Pro Rs. 700 mein 14 din."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "zoom pro price pakistan",
+      "zoom pro monthly"
+    ],
+    "Compare": [
+      "zoom pro vs google meet",
+      "zoom basic vs pro"
+    ],
+    "How-to": [
+      "zoom 40 minute limit",
+      "zoom for online teaching"
+    ],
+    "Local / Roman Urdu": [
+      "zoom pro sasta",
+      "zoom limit khatam"
+    ]
+  },
+  "entities": [
+    "Zoom",
+    "Zoom Workplace Pro",
+    "online classes",
+    "meetings",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "zoom-pro-14-days-no-40-minute-limit.webp",
+      "alt": "Zoom Workplace Pro – 14 Days, Rs 700"
+    }
+  ],
+  "share": {
+    "title": "Zoom Pro 14 days – Rs. 700",
+    "description": "No 40-minute limit.",
+    "type": "product"
+  },
+  "schema_description": "Zoom Workplace Pro for 14 days with 30-hour meetings for 100 participants.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Running Online Classes on Zoom",
+    "Zoom vs Google Meet for Tutors",
+    "Avoiding the Zoom 40-Minute Limit"
+  ],
+  "howto": {
+    "name": "Get Started",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get the package and settings guide."
+      },
+      {
+        "name": "Adjust settings",
+        "text": "Follow the guide straight away."
+      }
+    ]
+  }
+}

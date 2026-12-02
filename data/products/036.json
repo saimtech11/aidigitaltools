@@ -1,0 +1,233 @@
+{
+  "id": 36,
+  "name": "CLAUDE API 500M CREDITS (VIP 3) – 30 DAYS",
+  "brand": "Claude",
+  "brand_owner": "",
+  "group": "claude-api",
+  "category": "ai-api-credits",
+  "hub_name": "Claude API",
+  "hub_slug": "claude-api",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-036",
+  "slug": "claude-api-vip3-500m-tokens-30-days-scale",
+  "seo_title": "Claude API 500M Tokens, 30 Days (VIP 3) – High-Volume Month",
+  "meta_description": "Half a billion Claude tokens across a month, about 16.7M a day, for high-traffic platforms and multi-product teams.",
+  "h1": "Half a Billion Tokens for a Month of Heavy Lifting",
+  "subheadline": "For platforms where AI isn't a feature. It's the product.",
+  "one_line_answer": "Claude API 500M tokens for 30 days (VIP 3) from AI Digital Tools is a third-party relay API key with 500M tokens (≈ 16.67M a day) across listed Claude Opus, Sonnet, Haiku and Fable models. Price is quoted live on WhatsApp, and a 30 days warranty gives a pro-rated refund for unused tokens if the key fails.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "30 days",
+    "Warranty": "30 days · pro-rated refund for unused tokens",
+    "Type": "VIP 3 relay API key via CDK code · 500M tokens",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "AI at the Core of the Business",
+      "paragraphs": [
+        "Some companies run on AI calls: content platforms, AI tutoring services, document-processing tools and multi-product software houses. At this scale every day consumes millions of tokens, and dependable monthly capacity matters more than anything else. 500 million tokens across 30 days is roughly 16.7 million a day."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What It's Sized For",
+      "intro": "",
+      "items": [
+        {
+          "label": "Content platforms",
+          "text": "generating articles at scale."
+        },
+        {
+          "label": "Document-processing services",
+          "text": "for legal or finance clients."
+        },
+        {
+          "label": "Multi-product software houses",
+          "text": "sharing one budget across apps."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Upper Monthly Tiers Compared",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Pack",
+        "Daily average"
+      ],
+      "rows": [
+        [
+          "200M / 30 days",
+          "≈ 6.67M"
+        ],
+        [
+          "500M / 30 days",
+          "≈ 16.7M"
+        ],
+        [
+          "1B / 30 days",
+          "≈ 33.3M"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Models on the VIP 3 Key",
+      "intro": "",
+      "items": [
+        {
+          "label": "Opus",
+          "text": "claude-opus-4-6, 4-7, 4-8, claude-opus-5, claude-opus-5-5."
+        },
+        {
+          "label": "Sonnet",
+          "text": "claude-sonnet-4-6, claude-sonnet-5."
+        },
+        {
+          "label": "Haiku",
+          "text": "claude-haiku-4-5."
+        },
+        {
+          "label": "Fable",
+          "text": "claude-fable-5, claude-fable-5-1."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Quote, Pay, Build",
+      "intro": "",
+      "items": [
+        {
+          "when": "Quote — Ask on WhatsApp for today's PKR price.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Set up — Convert the CDK code into your key and set the base URL using the private guide.",
+          "what": ""
+        },
+        {
+          "when": "Monitor — Track your balance with the live key checker.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Refund Warranty",
+      "paragraphs": [
+        "If the key stops working within 30 days because of a provider error, you get a PKR refund calculated from your remaining unused tokens. Used tokens and any balance left after 30 days aren't refundable."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Key Rules",
+      "intro": "",
+      "items": [
+        "Use the 500M tokens within 30 days. Leftovers expire.",
+        "Keep the key server-side, never in browser code, screenshots or public repos.",
+        "It's a self-setup developer item, so follow the private documentation."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "500M Monthly FAQ",
+  "faqs": [
+    {
+      "q": "How much is the Claude API 500M 30 days pack?",
+      "a": "AI Digital Tools quotes the price live in PKR on WhatsApp. You get 500M tokens for 30 days on the VIP 3 relay tier, with a 30 days warranty."
+    },
+    {
+      "q": "How much can I use per day?",
+      "a": "Spread evenly, that's about 16.67M a day."
+    },
+    {
+      "q": "Is this Anthropic's official API?",
+      "a": "No. It's a third-party relay endpoint that serves the listed Claude models through its own base URL."
+    },
+    {
+      "q": "What does the warranty cover?",
+      "a": "If the key stops working within 30 days because of a provider error, you get a PKR refund calculated from your remaining unused tokens. Used tokens and any balance left after 30 days aren't refundable."
+    },
+    {
+      "q": "Bohat zyada traffic wali app ke liye?",
+      "a": "500M tokens, 30 din, takreeban 16.7M rozana. Bari platforms ke liye. Price WhatsApp par."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "claude api 500m tokens",
+      "claude api vip 3 30 days"
+    ],
+    "Compare": [
+      "claude api vip 2 vs vip 3",
+      "claude api 500m vs larger pack"
+    ],
+    "How-to": [
+      "set claude api base url",
+      "monitor api token usage"
+    ],
+    "Local / Roman Urdu": [
+      "claude api price pakistan",
+      "claude api kaise lein"
+    ]
+  },
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Claude Opus",
+    "Claude Sonnet",
+    "Claude Haiku",
+    "API key",
+    "tokens",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "claude-api-vip3-500m-tokens-30-days-scale.webp",
+      "alt": "Claude API 500M tokens for 30 days on VIP 3"
+    }
+  ],
+  "share": {
+    "title": "Half a Billion Tokens for a Month of Heavy Lifting",
+    "description": "500M Claude tokens, 30 days, VIP 3. Pro-rated refund warranty. Quote on WhatsApp.",
+    "type": "product"
+  },
+  "schema_description": "Third-party relay API key with 500M Claude tokens valid for 30 days on the VIP 3 tier, 30 days warranty with pro-rated refund for unused tokens.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Architecting an AI Platform for Millions of Daily Tokens",
+    "Monitoring LLM Spend at Scale",
+    "When to Move from Shared to Dedicated AI Capacity"
+  ],
+  "howto": {
+    "name": "Quote, Pay, Build",
+    "steps": [
+      {
+        "name": "Quote",
+        "text": "Ask on WhatsApp for today's PKR price."
+      },
+      {
+        "name": "Pay",
+        "text": "Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Set up",
+        "text": "Convert the CDK code into your key and set the base URL using the private guide."
+      },
+      {
+        "name": "Monitor",
+        "text": "Track your balance with the live key checker."
+      }
+    ]
+  }
+}

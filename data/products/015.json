@@ -1,0 +1,189 @@
+{
+  "id": 15,
+  "name": "Amazon Prime Video – 1 Month Private Account",
+  "brand": "Amazon Prime Video",
+  "brand_owner": "",
+  "group": "prime-video",
+  "category": "streaming-entertainment",
+  "hub_name": "Amazon Prime Video",
+  "hub_slug": "prime-video",
+  "price_pkr": 450,
+  "availability": "InStock",
+  "sku": "APV-PRIV-1M",
+  "slug": "prime-video-private-account-monthly",
+  "seo_title": "Amazon Prime Video 1 Month – Rs. 450 | Private Account",
+  "meta_description": "Your own Amazon Prime Video account, not a crowded shared profile, for 25–30 days at Rs. 450. Originals, Bollywood, anime on any screen. 25-day warranty.",
+  "h1": "Prime Video on an Account That's Yours Alone",
+  "subheadline": "Amazon Originals, Bollywood releases and anime for about Rs. 15 a night, without fighting strangers for a profile.",
+  "one_line_answer": "Amazon Prime Video for 1 month costs Rs. 450 at AI Digital Tools. You get a dedicated private account for 25–30 days on phones, laptops, tablets and Smart TVs, with a 25-day warranty from purchase.",
+  "spec": {
+    "Price": "Rs. 450 (about Rs. 15 a day)",
+    "Duration": "25–30 days (follows the account cycle)",
+    "Warranty": "25 days from purchase",
+    "Type": "Dedicated private account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Rs. 450 and No Stranger's Watch History",
+      "paragraphs": [
+        "Shared streaming profiles come with someone else's half-watched dramas cluttering your home screen. This one doesn't. You get a whole Prime Video account set up for you, private by default. Spend the month on Amazon Originals, the latest Bollywood digital premieres, Hollywood films, thrillers and anime on your phone, laptop, tablet or Smart TV."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Before You Press Play",
+      "intro": "",
+      "items": [
+        {
+          "myth": "It's exactly 30 days.",
+          "fact": "Active use runs 25–30 days because account cycles shift slightly. The warranty covers the first 25 days from purchase."
+        },
+        {
+          "myth": "If login fails, keep trying.",
+          "fact": "Amazon's security reacts to rapid logins. Wait 5 minutes, reload or restart the app, then sign in once, cleanly."
+        },
+        {
+          "myth": "I can switch the region for different titles.",
+          "fact": "Changing the region or payment method voids the warranty immediately."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "From Payment to Popcorn",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 450 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your login details, plus inbox-verification instructions in case Amazon asks for a code.",
+          "what": ""
+        },
+        {
+          "when": "Sign in once — Log in on the Prime Video app or website and start watching.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "The 25-Day Warranty",
+      "paragraphs": [
+        "Support and replacement cover the first 25 days from your purchase date. After day 25, no replacement or support applies, even if your account still has a few days left. Changing the region, payment method, email or password ends the warranty immediately."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Account Rules",
+      "intro": "",
+      "items": [
+        "Don't change the region or payment method.",
+        "Don't change the email or password.",
+        "Avoid rapid repeated logins. Wait 5 minutes after a failed attempt."
+      ],
+      "note": ""
+    },
+    {
+      "type": "fit",
+      "heading": "Who'll Enjoy It Most",
+      "intro": "",
+      "yes": [
+        "Bollywood fans waiting for a film's digital release",
+        "Anyone who wants a clean, private profile",
+        "Smart TV viewers who want a cheap monthly option"
+      ],
+      "no": [
+        "You need exactly 30 guaranteed days"
+      ]
+    }
+  ],
+  "faq_heading": "Prime Video FAQ",
+  "faqs": [
+    {
+      "q": "How much is Amazon Prime Video for a month in Pakistan?",
+      "a": "Rs. 450 at AI Digital Tools for a private account lasting 25–30 days, with a 25-day warranty from purchase."
+    },
+    {
+      "q": "Is the account shared with others?",
+      "a": "No. It's a dedicated account set up for you and private by default."
+    },
+    {
+      "q": "Prime says my password is wrong. What do I do?",
+      "a": "Don't keep retrying. Wait 5 minutes, reload the page or restart the app, then sign in once."
+    },
+    {
+      "q": "Why does the warranty end at day 25?",
+      "a": "Account cycles vary between 25 and 30 days, so warranty is fixed at 25 days from purchase to keep it clear."
+    },
+    {
+      "q": "Prime Video ek mahine ke liye kaise lein?",
+      "a": "Rs. 450 bhejein, receipt WhatsApp karein, login le lein. Region ya password na badlein. Login fail ho to 5 minute ruk kar dobara try karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "amazon prime video price pakistan",
+      "prime video 1 month buy"
+    ],
+    "Compare": [
+      "prime video vs netflix pakistan",
+      "prime video private vs shared"
+    ],
+    "How-to": [
+      "how to watch prime video in pakistan",
+      "prime video login error fix"
+    ],
+    "Local / Roman Urdu": [
+      "prime video kitne ka hai",
+      "amazon prime kaise lein"
+    ]
+  },
+  "entities": [
+    "Amazon",
+    "Amazon Prime Video",
+    "Amazon Originals",
+    "Smart TV",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "prime-video-private-account-monthly.webp",
+      "alt": "Amazon Prime Video private account for 1 month, Rs 450"
+    }
+  ],
+  "share": {
+    "title": "Your own Prime Video account – Rs. 450",
+    "description": "Private, 25–30 days, any screen. 25-day warranty.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated private Amazon Prime Video account for 25–30 days on phones, computers and Smart TVs, with a 25-day warranty from purchase.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Prime Video vs Netflix in Pakistan: Which Library Suits You?",
+    "Fixing Prime Video Login Errors Without Getting Locked Out",
+    "New Bollywood Films on Prime Video This Month"
+  ],
+  "howto": {
+    "name": "From Payment to Popcorn",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 450 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your login details, plus inbox-verification instructions in case Amazon asks for a code."
+      },
+      {
+        "name": "Sign in once",
+        "text": "Log in on the Prime Video app or website and start watching."
+      }
+    ]
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "id": 80,
+  "name": "ElevenLabs Creator Pre-Paid – 3 Months (1 month Warranty)",
+  "brand": "ElevenLabs",
+  "brand_owner": "",
+  "group": "elevenlabs",
+  "category": "ai-voice-music",
+  "hub_name": "ElevenLabs",
+  "hub_slug": "elevenlabs",
+  "price_pkr": 3800,
+  "availability": "InStock",
+  "sku": "11L-PREPAID-3800",
+  "slug": "elevenlabs-creator-prepaid-3-months-no-card",
+  "seo_title": "ElevenLabs Creator Pre-Paid 3 Months – Rs. 3,800 | No Card",
+  "meta_description": "Already paid and active: three months of ElevenLabs Creator with 131K credits a month, no card needed. Dedicated account, 1-month warranty. Rs. 3,800.",
+  "h1": "ElevenLabs Creator, Already Paid, Ready When You Log In",
+  "subheadline": "131,000 native ElevenLabs credits a month for 3 months. No card, no setup.",
+  "one_line_answer": "ElevenLabs Creator Pre-Paid for 3 months costs Rs. 3,800 at AI Digital Tools. It is a dedicated account with Creator already paid and active, giving 131,000 credits a month (393,000 in total) with no card needed, and a 1 month warranty.",
+  "spec": {
+    "Price": "Rs. 3,800 (≈ Rs. 1,266 a month)",
+    "Duration": "3 months · 131K credits/month",
+    "Warranty": "1 month",
+    "Type": "Ready pre-paid dedicated account (email, password + 2FA)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "No Card? No Problem.",
+      "paragraphs": [
+        "No international card, no billing setup, no activation step. This dedicated account already has three months of ElevenLabs Creator running. Sign in and you have 131,000 credits a month for 90 days."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Four Ways Onto ElevenLabs Creator",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Option",
+        "Card needed",
+        "Warranty",
+        "Price"
+      ],
+      "rows": [
+        [
+          "Offer account",
+          "Yes",
+          "5 days",
+          "Rs. 2,400"
+        ],
+        [
+          "Offer account+",
+          "Yes",
+          "3 months",
+          "Rs. 5,500"
+        ],
+        [
+          "Pre-paid",
+          "No",
+          "1 month",
+          "Rs. 3,800"
+        ],
+        [
+          "Pre-paid+",
+          "No",
+          "3 months",
+          "Rs. 6,500"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Native Creator Tools",
+      "intro": "",
+      "items": [
+        {
+          "label": "Professional voice cloning",
+          "text": "of your own voice."
+        },
+        {
+          "label": "Multilingual TTS",
+          "text": "for any script."
+        },
+        {
+          "label": "AI dubbing and sound effects",
+          "text": "for video work."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Getting Started",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 3,800 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Log in — Use the email, password and 2FA.",
+          "what": ""
+        },
+        {
+          "when": "Verify — Confirm Creator status and credits immediately.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Update your password and 2FA, and save them safely.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "The 1-month warranty covers login and Creator plan status for the first 30 days from purchase. Lockouts from your own security changes aren't covered."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Save every new password and 2FA secret.",
+        "Back up audio renders locally.",
+        "Follow ElevenLabs' usage terms."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Pre-Paid Creator FAQ",
+  "faqs": [
+    {
+      "q": "How much is ElevenLabs Creator pre-paid for 3 months?",
+      "a": "Rs. 3,800 at AI Digital Tools, already active, no card needed, with a 1 month warranty."
+    },
+    {
+      "q": "Do I need to add a card?",
+      "a": "No. The plan is already paid."
+    },
+    {
+      "q": "How many credits do I get?",
+      "a": "131,000 native ElevenLabs credits every month for 3 months."
+    },
+    {
+      "q": "What's excluded from the warranty?",
+      "a": "Lockouts or errors caused by your own security or credential changes."
+    },
+    {
+      "q": "Bina card ElevenLabs Creator?",
+      "a": "Rs. 3,800, card ki zaroorat nahi, account pehle se active. Warranty 1 month."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "elevenlabs creator prepaid pakistan",
+      "elevenlabs without card"
+    ],
+    "Compare": [
+      "elevenlabs prepaid vs offer",
+      "elevenlabs creator worth it"
+    ],
+    "How-to": [
+      "elevenlabs voice cloning guide",
+      "elevenlabs dubbing tutorial"
+    ],
+    "Local / Roman Urdu": [
+      "elevenlabs bina card",
+      "elevenlabs creator price"
+    ]
+  },
+  "entities": [
+    "ElevenLabs",
+    "ElevenLabs Creator",
+    "voice cloning",
+    "AI dubbing",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "elevenlabs-creator-prepaid-3-months-no-card.webp",
+      "alt": "ElevenLabs Creator Pre-Paid – 3 Months (1 month Warranty), Rs 3,800"
+    }
+  ],
+  "share": {
+    "title": "ElevenLabs Creator pre-paid – Rs. 3,800",
+    "description": "No card, 3 months, 1 month warranty.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated pre-paid ElevenLabs Creator account for 3 months with 131K monthly credits, no card required, 1 month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Dubbing YouTube Videos into Urdu with ElevenLabs",
+    "No International Card? AI Tools You Can Still Use",
+    "Getting Studio-Quality Voice Clones"
+  ],
+  "howto": {
+    "name": "Getting Started",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 3,800 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Log in",
+        "text": "Use the email, password and 2FA."
+      },
+      {
+        "name": "Verify",
+        "text": "Confirm Creator status and credits immediately."
+      },
+      {
+        "name": "Secure",
+        "text": "Update your password and 2FA, and save them safely."
+      }
+    ]
+  }
+}

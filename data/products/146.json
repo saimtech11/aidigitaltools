@@ -1,0 +1,180 @@
+{
+  "id": 146,
+  "name": "Meitu SVIP – 7 Days (Up to 5 Devices)",
+  "brand": "Meitu",
+  "brand_owner": "Meitu, Inc",
+  "group": "meitu",
+  "category": "design-editing",
+  "hub_name": "Meitu",
+  "hub_slug": "meitu",
+  "price_pkr": 1500,
+  "availability": "InStock",
+  "sku": "MEITU-SVIP-7DAYS",
+  "slug": "meitu-svip-7-days-5-devices",
+  "seo_title": "Meitu SVIP 7 Days – Rs. 1,500 | 5 Devices, 4K Video",
+  "meta_description": "A week of Meitu's top SVIP tier on up to 5 iPhones and Androids: priority GPU, flagship AI models, video stabilisation and 4K exports. Rs. 1,500.",
+  "h1": "Meitu's Top Tier for One Busy Week",
+  "subheadline": "Meitu's flagship membership on up to 5 iOS and Android devices.",
+  "one_line_answer": "Meitu SVIP for 7 days costs Rs. 1,500 at AI Digital Tools. It's a ready SVIP login (phone number and password) for up to 5 iOS and Android devices, with priority GPU processing, flagship AI models and 4K exports, and a 7-day warranty.",
+  "spec": {
+    "Price": "Rs. 1,500",
+    "Duration": "7 Days",
+    "Warranty": "7 day",
+    "Type": "Ready SVIP login, up to 5 devices (iOS & Android)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why SVIP",
+      "paragraphs": [
+        "A shoot week, an event or a product launch: SVIP's priority processing and 4K video export, shared across up to five devices for seven days."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "SVIP Over VIP+",
+      "intro": "",
+      "items": [
+        {
+          "label": "Priority GPU",
+          "text": "for faster server renders."
+        },
+        {
+          "label": "Flagship AI models",
+          "text": "for restoration and portrait sculpting."
+        },
+        {
+          "label": "Video stabilisation and 4K export",
+          "text": "with no watermark."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Every Login Counts",
+      "intro": "",
+      "items": [
+        "Each successful sign-in uses 1 of your 5 devices.",
+        "Don't log out after signing in, or you'll use another slot when you log back in.",
+        "Don't share publicly, and never change the password or profile.",
+        "Error right after login? Screenshot it and send it to support."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Set Up Devices",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get the login and visual guide.",
+          "what": ""
+        },
+        {
+          "when": "Sign in — Log in once on each device, up to 5.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "5 logins maximum.",
+        "Save 4K exports locally."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Meitu SVIP FAQ",
+  "faqs": [
+    {
+      "q": "How much is Meitu SVIP for 7 days?",
+      "a": "Rs. 1,500 at AI Digital Tools for up to 5 devices."
+    },
+    {
+      "q": "How are devices counted?",
+      "a": "Every successful login counts as one device."
+    },
+    {
+      "q": "Can I log out and back in?",
+      "a": "That uses another device slot, so avoid logging out."
+    },
+    {
+      "q": "Does it work on iPhone and Android?",
+      "a": "Yes, both."
+    },
+    {
+      "q": "Meitu SVIP team ke liye?",
+      "a": "Rs. 1,500, 5 devices tak. Har login ek device ginti hota hai."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "meitu vip price pakistan",
+      "meitu premium"
+    ],
+    "Compare": [
+      "meitu vs picsart",
+      "meitu vip vs svip"
+    ],
+    "How-to": [
+      "meitu ai eraser",
+      "meitu retro filter"
+    ],
+    "Local / Roman Urdu": [
+      "meitu vip sasta",
+      "photo editing app premium"
+    ]
+  },
+  "entities": [
+    "Meitu",
+    "photo editing",
+    "AI retouching",
+    "beauty filters",
+    "Pakistan",
+    "SVIP"
+  ],
+  "images": [
+    {
+      "file": "meitu-svip-7-days-5-devices.webp",
+      "alt": "Meitu SVIP – 7 Days (Up to 5 Devices), Rs 1,500"
+    }
+  ],
+  "share": {
+    "title": "Meitu SVIP 7 Days – Rs. 1,500",
+    "description": "5 devices, 4K, priority GPU.",
+    "type": "product"
+  },
+  "schema_description": "Meitu SVIP login for 7 days on up to 5 iOS and Android devices with a 7-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Meitu SVIP vs VIP+",
+    "Phone Video Stabilisation Tips",
+    "Sharing Creative Tools Across a Team"
+  ],
+  "howto": {
+    "name": "Set Up Devices",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get the login and visual guide."
+      },
+      {
+        "name": "Sign in",
+        "text": "Log in once on each device, up to 5."
+      }
+    ]
+  }
+}

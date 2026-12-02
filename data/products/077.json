@@ -1,0 +1,189 @@
+{
+  "id": 77,
+  "name": "ElevenLabs & MiniMax Voice Credits – 1M Code",
+  "brand": "ElevenLabs",
+  "brand_owner": "",
+  "group": "elevenlabs",
+  "category": "ai-voice-music",
+  "hub_name": "ElevenLabs",
+  "hub_slug": "elevenlabs",
+  "price_pkr": 4000,
+  "availability": "InStock",
+  "sku": "11L-CODE-1M",
+  "slug": "elevenlabs-minimax-1-million-voice-credit-code",
+  "seo_title": "ElevenLabs 1 Million Voice Credits – Rs. 4,000 | Bulk Code",
+  "meta_description": "A bulk code for 1,000,000 AI voice credits that never expire: audiobooks, courses and agency work using ElevenLabs and MiniMax voices. Rs. 4,000.",
+  "h1": "A Million Credits for Audiobooks, Courses and Studios",
+  "subheadline": "The lowest cost per credit in the range, for long-form and high-volume voice work.",
+  "one_line_answer": "The 1M voice credit code costs Rs. 4,000 at AI Digital Tools. It adds non-expiring credits to a partner AI voice platform running ElevenLabs and MiniMax models, with 10,000+ voices. The code is single-use, and credit protection covers failed activation, wrong balances and platform faults.",
+  "spec": {
+    "Price": "Rs. 4,000",
+    "Duration": "Non-expiring · 1M credits",
+    "Warranty": "Credit protection (activation, balance, platform issues)",
+    "Type": "Single-use code · partner platform (ElevenLabs + MiniMax)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Long-Form Audio Needs Volume",
+      "paragraphs": [
+        "A full audiobook or a multi-module online course can run to hundreds of thousands of characters. Agencies producing voiceovers for many clients burn through credits quickly. This bulk code loads one million non-expiring credits, the best value per credit in the ElevenLabs range."
+      ]
+    },
+    {
+      "type": "fit",
+      "heading": "Bulk Code Fit",
+      "intro": "",
+      "yes": [
+        "Audiobook narrators and publishers",
+        "Course creators recording many lessons",
+        "Agencies handling multiple voiceover clients"
+      ],
+      "no": [
+        "You make a few short videos a month. The 131K code is plenty"
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Where This Code Works",
+      "intro": "",
+      "items": [
+        "It redeems on a partner voice platform running ElevenLabs and MiniMax engines, not inside elevenlabs.io billing.",
+        "The portal link and steps are sent privately after payment.",
+        "Codes are single-use and final, so check which account you're logged into first."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Redeem in Four Steps",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 4,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get the code, portal link and redemption guide.",
+          "what": ""
+        },
+        {
+          "when": "Log in — Sign in to the exact account that should receive the credits.",
+          "what": ""
+        },
+        {
+          "when": "Redeem — Activate the code and start generating.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Credit Protection",
+      "paragraphs": [
+        "Covered: codes that fail to activate, balances that don't match, and platform-side technical issues during use. Not covered: refunds, transfers or moves once a code is successfully redeemed."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Single-use, non-transferable.",
+        "Download and back up your audio files.",
+        "Use voices in line with the platform's terms."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Voice Credit FAQ",
+  "faqs": [
+    {
+      "q": "How much is the 1M ElevenLabs credit code?",
+      "a": "Rs. 4,000 at AI Digital Tools for 1M non-expiring credits on a partner platform with ElevenLabs and MiniMax voices."
+    },
+    {
+      "q": "Do the credits expire?",
+      "a": "No. There's no monthly reset."
+    },
+    {
+      "q": "Is it redeemed on elevenlabs.io?",
+      "a": "No. It's redeemed on a partner AI voice platform running ElevenLabs and MiniMax models."
+    },
+    {
+      "q": "Can I move the credits after redeeming?",
+      "a": "No. Redeemed codes are final and can't be refunded, transferred or moved."
+    },
+    {
+      "q": "1 million voice credits kab lein?",
+      "a": "Rs. 4,000 mein 1M credits jo expire nahi hote. Partner platform par redeem hota hai. Redeem se pehle sahi account check karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "elevenlabs credits price pakistan",
+      "elevenlabs 1m credits"
+    ],
+    "Compare": [
+      "elevenlabs credits vs creator plan",
+      "elevenlabs vs minimax voice"
+    ],
+    "How-to": [
+      "ai voiceover for youtube",
+      "redeem voice credit code"
+    ],
+    "Local / Roman Urdu": [
+      "elevenlabs kaise lein",
+      "ai awaz credits"
+    ]
+  },
+  "entities": [
+    "ElevenLabs",
+    "MiniMax",
+    "text-to-speech",
+    "AI voiceover",
+    "voice credits",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "elevenlabs-minimax-1-million-voice-credit-code.webp",
+      "alt": "ElevenLabs & MiniMax Voice Credits – 1M Code, Rs 4,000"
+    }
+  ],
+  "share": {
+    "title": "1M AI voice credits – Rs. 4,000",
+    "description": "Never expire. ElevenLabs + MiniMax voices on a partner platform.",
+    "type": "product"
+  },
+  "schema_description": "Single-use code adding 1M non-expiring voice credits on a partner platform with ElevenLabs and MiniMax models, with credit protection.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Producing an Audiobook with AI Voices",
+    "Voiceover Workflows for Agencies",
+    "Making Online Course Narration Sound Human"
+  ],
+  "howto": {
+    "name": "Redeem in Four Steps",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 4,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get the code, portal link and redemption guide."
+      },
+      {
+        "name": "Log in",
+        "text": "Sign in to the exact account that should receive the credits."
+      },
+      {
+        "name": "Redeem",
+        "text": "Activate the code and start generating."
+      }
+    ]
+  }
+}

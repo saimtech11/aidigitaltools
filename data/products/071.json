@@ -1,0 +1,196 @@
+{
+  "id": 71,
+  "name": "Duolingo Super – 3 Months (Own Account)",
+  "brand": "Duolingo",
+  "brand_owner": "Duolingo, Inc",
+  "group": "duolingo",
+  "category": "online-learning",
+  "hub_name": "Duolingo",
+  "hub_slug": "duolingo",
+  "price_pkr": 1600,
+  "availability": "InStock",
+  "sku": "DUO-SUP-3M",
+  "slug": "duolingo-super-3-months-own-account",
+  "seo_title": "Duolingo Super 3 Months – Rs. 1,600 | Your Own Account",
+  "meta_description": "Three months of Duolingo Super on your own account: no ads, unlimited hearts, Practice Hub. Keep your streak. Rs. 1,600 with a 3-month warranty.",
+  "h1": "Three Months of Learning Without the Hearts Running Out",
+  "subheadline": "No ads, unlimited mistakes and your own streak, upgraded for a full quarter.",
+  "one_line_answer": "Duolingo Super for 3 months costs Rs. 1,600 at AI Digital Tools. It is applied to your own email-and-password Duolingo account, giving ad-free lessons, unlimited hearts and Practice Hub features, with a 3-month warranty.",
+  "spec": {
+    "Price": "Rs. 1,600 (≈ Rs. 533 a month)",
+    "Duration": "3 months",
+    "Warranty": "3 months",
+    "Type": "Upgrade on your own email-and-password account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Stop Waiting for Hearts to Refill",
+      "paragraphs": [
+        "Nothing kills a learning streak like running out of hearts mid-lesson and being told to wait. Duolingo Super removes that, along with the ads between every round. Three months is a good trial run: long enough to build a real habit before an IELTS test, a move abroad or a trip to Germany."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Price per Month",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Plan",
+        "Per month"
+      ],
+      "rows": [
+        [
+          "3 months",
+          "≈ Rs. 533"
+        ],
+        [
+          "6 months",
+          "Rs. 400"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Before Ordering",
+      "intro": "",
+      "items": [
+        "Your account must use an email and password to log in.",
+        "Disconnect Facebook and Google login links in Duolingo settings first.",
+        "Note your current streak and progress, because third-party platforms manage stored account data."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Activation Steps",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,600 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Share privately — Send your Duolingo email and password to WhatsApp support only.",
+          "what": ""
+        },
+        {
+          "when": "Activate — Super is applied to your account.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your password as soon as Super is confirmed.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "Super status is covered for all 3 months. If it drops, send a screenshot on WhatsApp."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Email-and-password login only.",
+        "Change your password right after activation.",
+        "Keep your progress notes."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Duolingo Super FAQ",
+  "faqs": [
+    {
+      "q": "How much is Duolingo Super for 3 months?",
+      "a": "Rs. 1,600 at AI Digital Tools, applied to your own account with a 3-month warranty."
+    },
+    {
+      "q": "Will I keep my streak?",
+      "a": "Super is applied to your existing account. Note your streak and progress beforehand as a precaution."
+    },
+    {
+      "q": "Why disconnect Google or Facebook?",
+      "a": "Activation needs an email-and-password login, so remove social logins first."
+    },
+    {
+      "q": "Is it safe to share my password?",
+      "a": "Share it only with WhatsApp support, then change it immediately after Super is confirmed."
+    },
+    {
+      "q": "Duolingo Super 3 mahine kaise lein?",
+      "a": "Pehle Google/Facebook link hatayein, Rs. 1,600 bhejein, email-password support ko dein. Super lagne ke baad foran password badlein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "duolingo super price pakistan",
+      "duolingo super 3 months"
+    ],
+    "Compare": [
+      "duolingo free vs super",
+      "duolingo super vs max"
+    ],
+    "How-to": [
+      "how to remove google login duolingo",
+      "unlimited hearts duolingo"
+    ],
+    "Local / Roman Urdu": [
+      "duolingo super kaise lein",
+      "duolingo sasta"
+    ]
+  },
+  "entities": [
+    "Duolingo",
+    "Duolingo Super",
+    "unlimited hearts",
+    "Practice Hub",
+    "language learning",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "duolingo-super-3-months-own-account.webp",
+      "alt": "Duolingo Super – 3 Months (Own Account), Rs 1,600"
+    }
+  ],
+  "share": {
+    "title": "Duolingo Super for 3 months – Rs. 1,600",
+    "description": "Your own account, no ads, unlimited hearts.",
+    "type": "product"
+  },
+  "schema_description": "Duolingo Super for 3 months applied to the buyer's own email-and-password account, with a 3-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Building a Daily Duolingo Habit That Sticks",
+    "Duolingo for IELTS Preparation: What Helps",
+    "Free vs Super: Is Duolingo Super Worth It?"
+  ],
+  "howto": {
+    "name": "Activation Steps",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,600 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Share privately",
+        "text": "Send your Duolingo email and password to WhatsApp support only."
+      },
+      {
+        "name": "Activate",
+        "text": "Super is applied to your account."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your password as soon as Super is confirmed."
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": 161,
+  "name": "Notion Plus – 1 Year (Dedicated Account)",
+  "brand": "Notion",
+  "brand_owner": "",
+  "group": "notion",
+  "category": "ai-productivity",
+  "hub_name": "Notion",
+  "hub_slug": "notion",
+  "price_pkr": 1700,
+  "availability": "InStock",
+  "sku": "NOTION-PLUS-1Y",
+  "slug": "notion-plus-1-year-ready-account",
+  "seo_title": "Notion Plus 1 Year – Rs. 1,700 | 5 GB Uploads",
+  "meta_description": "A dedicated Notion Plus account for 12 months: 5 GB file uploads, 30-day page history and unlimited blocks. Extendable. Rs. 1,700, 1-year warranty.",
+  "h1": "Notion Without the 5 MB Upload Wall, for a Year",
+  "subheadline": "A pre-configured private account with email, password and 2FA key. Extendable afterwards.",
+  "one_line_answer": "Notion Plus for 1 year costs Rs. 1,700 at AI Digital Tools. It's a dedicated pre-configured account (email, password and 2FA key) with one Plus workspace, 5 GB uploads and 30-day page history. It's extendable, with a 1 year warranty.",
+  "spec": {
+    "Price": "Rs. 1,700",
+    "Duration": "12 months (extendable)",
+    "Warranty": "1 year",
+    "Type": "Dedicated account (email, password + 2FA), 1 Plus workspace",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why Plus",
+      "paragraphs": [
+        "The free plan stops you at 5 MB per file, which rules out lecture slides, design mockups and videos. Plus raises that to 5 GB and keeps 30 days of page history, for a full year."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Plus Over Free",
+      "intro": "",
+      "items": [
+        {
+          "label": "5 GB per file",
+          "text": "instead of 5 MB."
+        },
+        {
+          "label": "30-day page history",
+          "text": "to undo mistakes."
+        },
+        {
+          "label": "Unlimited blocks",
+          "text": "for collaboration."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Two Rules That Protect Your Plus",
+      "intro": "",
+      "items": [
+        "Change only the password, never the email or 2FA settings.",
+        "Never delete the Plus workspace. Plus is tied to that one workspace, and deleting it can't be undone."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "First Login",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Sign in — Use email, password and 2FA key.",
+          "what": ""
+        },
+        {
+          "when": "Change password — Update the password only.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Export Markdown or PDF backups regularly."
+      ]
+    }
+  ],
+  "faq_heading": "Notion Plus FAQ",
+  "faqs": [
+    {
+      "q": "How much is Notion Plus for 1 year?",
+      "a": "Rs. 1,700 at AI Digital Tools on a dedicated account."
+    },
+    {
+      "q": "What can I change?",
+      "a": "Only the password. Not the email or 2FA."
+    },
+    {
+      "q": "What happens if I delete the workspace?",
+      "a": "Plus is lost permanently and the warranty is void."
+    },
+    {
+      "q": "Can I extend it?",
+      "a": "Yes, after your term ends."
+    },
+    {
+      "q": "Notion Plus sasta?",
+      "a": "Rs. 1,700, sirf password badal sakte hain, workspace delete na karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "notion plus price pakistan",
+      "notion premium"
+    ],
+    "Compare": [
+      "notion plus vs business",
+      "notion vs obsidian"
+    ],
+    "How-to": [
+      "notion file upload limit",
+      "notion ai agent"
+    ],
+    "Local / Roman Urdu": [
+      "notion sasta",
+      "notion plus kaise lein"
+    ]
+  },
+  "entities": [
+    "Notion",
+    "Notion Plus",
+    "productivity",
+    "students",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "notion-plus-1-year-ready-account.webp",
+      "alt": "Notion Plus – 1 Year (Dedicated Account), Rs 1,700"
+    }
+  ],
+  "share": {
+    "title": "Notion Plus 1Y – Rs. 1,700",
+    "description": "5 GB uploads, private account.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated Notion Plus account for 12 months with one Plus workspace and a 1 year warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Notion Setups for University Students",
+    "Notion Free vs Plus Limits",
+    "Backing Up Your Notion Workspace"
+  ],
+  "howto": {
+    "name": "First Login",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Sign in",
+        "text": "Use email, password and 2FA key."
+      },
+      {
+        "name": "Change password",
+        "text": "Update the password only."
+      }
+    ]
+  }
+}

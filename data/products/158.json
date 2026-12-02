@@ -1,0 +1,163 @@
+{
+  "id": 158,
+  "name": "Netflix Premium 4K Full Admin Account – 1 Month",
+  "brand": "Netflix",
+  "brand_owner": "Netflix, Inc",
+  "group": "netflix",
+  "category": "streaming-entertainment",
+  "hub_name": "Netflix",
+  "hub_slug": "netflix",
+  "price_pkr": 3500,
+  "availability": "InStock",
+  "sku": "NFX-ADMIN-1M",
+  "slug": "netflix-premium-full-admin-4-screens",
+  "seo_title": "Netflix Premium Full Account – Rs. 3,500 | 4 Screens, 4K",
+  "meta_description": "A whole Netflix Premium 4K account for 25–30 days: 4 simultaneous screens, downloads on 6 devices, profiles and PINs your way. No VPN. Rs. 3,500.",
+  "h1": "The Entire Netflix Account, Four Screens at Once",
+  "subheadline": "Admin access to a full Premium 4K account for the household: four streams, your own profiles.",
+  "one_line_answer": "The Netflix Premium full admin account costs Rs. 3,500 at AI Digital Tools for a 25–30 day cycle. It includes 4 simultaneous 4K HDR streams, downloads on up to 6 devices, profile and PIN control, a private OTP link and a usage guide, with no VPN needed and a warranty covering the active cycle.",
+  "spec": {
+    "Price": "Rs. 3,500",
+    "Duration": "25–30 days (cycle-based)",
+    "Warranty": "Active cycle (25–30 days)",
+    "Type": "Full admin account (email, password, profile, PIN + OTP link), 4 screens",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Split It Four Ways",
+      "paragraphs": [
+        "Four people on separate screens, each with their own profile, works out at Rs. 875 a head. For families or flatmates, a full account beats four slots."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Cycle Facts",
+      "intro": "",
+      "items": [
+        {
+          "myth": "Every account runs 30 days.",
+          "fact": "Validity is 25–30 days depending on where the billing cycle is when you buy."
+        },
+        {
+          "myth": "Admin means change everything.",
+          "fact": "You manage profiles and PINs, but don't touch billing or the core email."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Set Up the House",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 3,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Read the guide — Follow the private setup document first.",
+          "what": ""
+        },
+        {
+          "when": "Create profiles — Set up to 4 screens.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Read the troubleshooting guide before opening a ticket.",
+        "Don't modify billing or core email settings."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Full Account FAQ",
+  "faqs": [
+    {
+      "q": "How much is a full Netflix Premium account?",
+      "a": "Rs. 3,500 at AI Digital Tools for 25–30 days."
+    },
+    {
+      "q": "How many screens?",
+      "a": "4 simultaneous streams, plus downloads on 6 devices."
+    },
+    {
+      "q": "Why 25–30 days?",
+      "a": "It depends on the billing cycle timing when you buy."
+    },
+    {
+      "q": "Do I need a VPN?",
+      "a": "No."
+    },
+    {
+      "q": "Poora Netflix account?",
+      "a": "Rs. 3,500, 4 screens ek saath, 4K, apne profiles."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "netflix premium price pakistan",
+      "netflix 4k pakistan"
+    ],
+    "Compare": [
+      "netflix slot vs full account",
+      "netflix premium vs standard"
+    ],
+    "How-to": [
+      "netflix household sign in help",
+      "netflix 4k settings"
+    ],
+    "Local / Roman Urdu": [
+      "netflix sasta",
+      "netflix kitne ka"
+    ]
+  },
+  "entities": [
+    "Netflix",
+    "Netflix Premium",
+    "4K HDR",
+    "family plan",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "netflix-premium-full-admin-4-screens.webp",
+      "alt": "Netflix Premium 4K Full Admin Account – 1 Month, Rs 3,500"
+    }
+  ],
+  "share": {
+    "title": "Netflix full account – Rs. 3,500",
+    "description": "4 screens, 4K, admin access.",
+    "type": "product"
+  },
+  "schema_description": "Full admin Netflix Premium 4K account for a 25–30 day cycle with 4 simultaneous screens.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Splitting Netflix Premium With Flatmates",
+    "Netflix Offline Downloads Guide",
+    "Setting Profile PINs on Netflix"
+  ],
+  "howto": {
+    "name": "Set Up the House",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 3,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Read the guide",
+        "text": "Follow the private setup document first."
+      },
+      {
+        "name": "Create profiles",
+        "text": "Set up to 4 screens."
+      }
+    ]
+  }
+}

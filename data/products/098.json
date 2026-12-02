@@ -1,0 +1,165 @@
+{
+  "id": 98,
+  "name": "Google AI Plus (Gemini) – 6 Months (Own Gmail Link)",
+  "brand": "Google Gemini",
+  "brand_owner": "",
+  "group": "google-gemini",
+  "category": "ai-chat-assistants",
+  "hub_name": "Google Gemini",
+  "hub_slug": "google-gemini",
+  "price_pkr": 1000,
+  "availability": "InStock",
+  "sku": "GEM-AIPLUS-6M",
+  "slug": "google-ai-plus-gemini-6-month-link",
+  "seo_title": "Google AI Plus 6 Months – Rs. 1,000 | Gemini Upgrade Link",
+  "meta_description": "Six months of Google AI Plus on your own Gmail via a self-activation link, with no password or card. Higher Gemini limits and Deep Research.",
+  "h1": "Six Months of More Gemini, for Rs. 1,000",
+  "subheadline": "A self-activation link for your own Gmail. Click, confirm, done. Just redeem it straight away.",
+  "one_line_answer": "Google AI Plus for 6 months costs Rs. 1,000 at AI Digital Tools. It's a self-activation link applied to your own Gmail, with no password or card, giving higher Gemini limits and tools such as Deep Research. The warranty is a 1-hour activation window and a 24-hour package window from purchase.",
+  "spec": {
+    "Price": "Rs. 1,000 (≈ Rs. 167 a month)",
+    "Duration": "6 months",
+    "Warranty": "1-hour activation + 24-hour package warranty",
+    "Type": "Self-activation link on your own Gmail",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The Cheapest Step Up From Free Gemini",
+      "paragraphs": [
+        "Free Gemini hits its limits fast when you lean on it for assignments or research. AI Plus raises the limits and adds Deep Research for about Rs. 167 a month."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Short Warranty: Read This",
+      "intro": "",
+      "items": [
+        "Activation is covered for 1 hour after purchase.",
+        "Package status is covered for 24 hours after purchase.",
+        "Only order when you're ready to click the link immediately.",
+        "Your Gmail must be eligible for the offer."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Activate in Minutes",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive link — Get your upgrade link on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Click and confirm — Open it in a browser signed in to your Gmail.",
+          "what": ""
+        },
+        {
+          "when": "Check — Confirm AI Plus shows on your account within 24 hours.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Privacy",
+      "paragraphs": [
+        "You never share your Gmail password. Confirmation happens in your own browser."
+      ]
+    }
+  ],
+  "faq_heading": "Google AI Plus FAQ",
+  "faqs": [
+    {
+      "q": "How much is Google AI Plus for 6 months in Pakistan?",
+      "a": "Rs. 1,000 at AI Digital Tools via a self-activation link."
+    },
+    {
+      "q": "Do I need to share my password or card?",
+      "a": "No. You click the link in your own browser."
+    },
+    {
+      "q": "Why is the warranty so short?",
+      "a": "It's a low-cost link. Activation is covered for 1 hour and the package for 24 hours, so redeem immediately."
+    },
+    {
+      "q": "What does AI Plus add?",
+      "a": "Higher Gemini usage limits and tools such as Deep Research."
+    },
+    {
+      "q": "Gemini AI Plus link kaise use karein?",
+      "a": "Link milte hi apne Gmail browser mein kholen aur confirm karein. Ek ghante ke andar activate karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "google ai plus price pakistan",
+      "gemini ai plus 6 months"
+    ],
+    "Compare": [
+      "google ai plus vs ai pro",
+      "gemini free vs plus"
+    ],
+    "How-to": [
+      "activate google ai plus link",
+      "gemini deep research"
+    ],
+    "Local / Roman Urdu": [
+      "gemini plus sasta",
+      "google ai plus kya hai"
+    ]
+  },
+  "entities": [
+    "Google AI Plus",
+    "Gemini",
+    "Deep Research",
+    "Gmail",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "google-ai-plus-gemini-6-month-link.webp",
+      "alt": "Google AI Plus (Gemini) – 6 Months (Own Gmail Link), Rs 1,000"
+    }
+  ],
+  "share": {
+    "title": "Google AI Plus 6M – Rs. 1,000",
+    "description": "Own Gmail link, no password, no card.",
+    "type": "product"
+  },
+  "schema_description": "Six-month Google AI Plus self-activation link for the buyer's own Gmail with 1-hour activation and 24-hour package warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Gemini Deep Research for Students",
+    "Google AI Plus vs AI Pro",
+    "Free AI Tools That Hit Limits Fast"
+  ],
+  "howto": {
+    "name": "Activate in Minutes",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive link",
+        "text": "Get your upgrade link on WhatsApp."
+      },
+      {
+        "name": "Click and confirm",
+        "text": "Open it in a browser signed in to your Gmail."
+      },
+      {
+        "name": "Check",
+        "text": "Confirm AI Plus shows on your account within 24 hours."
+      }
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "id": 269,
+  "name": "ChatGPT Plus (Shared) – 1 Month",
+  "brand": "ChatGPT",
+  "brand_owner": "",
+  "group": "chatgpt",
+  "category": "ai-chat-assistants",
+  "hub_name": "ChatGPT",
+  "hub_slug": "chatgpt",
+  "price_pkr": 1200,
+  "availability": "InStock",
+  "sku": "GPT-PLUS-SHARED-1M",
+  "slug": "chatgpt-plus-shared-1-month-budget",
+  "seo_title": "ChatGPT Plus Shared 1 Month – Rs. 1,200 | Full Warranty",
+  "meta_description": "Budget ChatGPT Plus on a shared account for a month: flagship models, file uploads, data analysis and image generation. Shared history and limits. Rs. 1,200.",
+  "h1": "ChatGPT Plus at a Shared-Account Price",
+  "subheadline": "Plus features for less, with the trade-offs of sharing explained up front.",
+  "one_line_answer": "ChatGPT Plus (shared) for 1 month costs Rs. 1,200 at AI Digital Tools. It's a shared Plus account with flagship models, file uploads, data analysis and image generation, and a full 1-month replacement warranty. Other users may see chat history, and usage limits are shared.",
+  "spec": {
+    "Price": "Rs. 1,200",
+    "Duration": "1 month (30 days)",
+    "Warranty": "Full 1-month replacement warranty",
+    "Type": "Shared ChatGPT Plus account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Plus Features Without the Dollar Bill",
+      "paragraphs": [
+        "Paying $20 plus card fees every month is a lot. A shared Plus account cuts the cost sharply, in return for sharing limits and history with other users."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Know the Trade-Offs",
+      "intro": "",
+      "items": [
+        {
+          "myth": "My chats are private.",
+          "fact": "Other users on the shared account may see chat history. Never paste passwords, bank details or confidential client work."
+        },
+        {
+          "myth": "Limits are all mine.",
+          "fact": "Usage caps are shared. If you need private, uncapped use, choose a private plan."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Get Started",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Confirm details — Check device, VPN or login rules on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your access and start.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Replacement Support",
+      "paragraphs": [
+        "Replacement support for the whole term: if the account has an issue, it's replaced. Keep your WhatsApp receipt."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the password, email or security settings.",
+        "Copy important outputs to your own device.",
+        "Follow the device and browser rules from support."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "ChatGPT FAQ",
+  "faqs": [
+    {
+      "q": "How much is shared ChatGPT Plus?",
+      "a": "Rs. 1,200 a month at AI Digital Tools."
+    },
+    {
+      "q": "Can others see my chats?",
+      "a": "Yes, possibly. Don't share sensitive information."
+    },
+    {
+      "q": "What does the warranty cover?",
+      "a": "Login or subscription issues are replaced throughout the month."
+    },
+    {
+      "q": "Are usage limits shared?",
+      "a": "Yes."
+    },
+    {
+      "q": "ChatGPT Plus sasta?",
+      "a": "Shared account Rs. 1,200 mahina, magar chats doosre dekh sakte hain."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "chatgpt plus price pakistan",
+      "chatgpt plus shared"
+    ],
+    "Compare": [
+      "chatgpt shared vs private",
+      "chatgpt plus worth it"
+    ],
+    "How-to": [
+      "chatgpt file upload",
+      "chatgpt data analysis"
+    ],
+    "Local / Roman Urdu": [
+      "chatgpt plus sasta",
+      "chatgpt plus kaise lein"
+    ]
+  },
+  "entities": [
+    "ChatGPT",
+    "ChatGPT Plus",
+    "OpenAI",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "chatgpt-plus-shared-1-month-budget.webp",
+      "alt": "ChatGPT Plus (Shared) – 1 Month, Rs 1,200"
+    }
+  ],
+  "share": {
+    "title": "ChatGPT Plus shared – Rs. 1,200",
+    "description": "Budget Plus, full warranty.",
+    "type": "product"
+  },
+  "schema_description": "One-month shared ChatGPT Plus account with full replacement warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Shared vs Private AI Accounts",
+    "Keeping Sensitive Data Out of AI Chats",
+    "Getting the Most From ChatGPT Plus"
+  ],
+  "howto": {
+    "name": "Get Started",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Confirm details",
+        "text": "Check device, VPN or login rules on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your access and start."
+      }
+    ]
+  }
+}

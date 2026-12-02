@@ -1,0 +1,163 @@
+{
+  "id": 94,
+  "name": "Galaxy Play Premium – 30 Days (Shared Slot)",
+  "brand": "Galaxy Play",
+  "brand_owner": "",
+  "group": "galaxy-play",
+  "category": "streaming-entertainment",
+  "hub_name": "Galaxy Play",
+  "hub_slug": "galaxy-play",
+  "price_pkr": 600,
+  "availability": "InStock",
+  "sku": "GALAXY-PREM-30D",
+  "slug": "galaxy-play-premium-4k-shared-slot",
+  "seo_title": "Galaxy Play Premium 30 Days – Rs. 600 | 4K + Dolby 5.1",
+  "meta_description": "A Galaxy Play Premium profile slot for 30 days: 4K, Dolby 5.1, Hollywood, Disney and Asian titles. 2 logins, 1 stream at a time. Rs. 600, 30-day warranty.",
+  "h1": "Cinema-Grade 4K Streaming for Rs. 20 a Day",
+  "subheadline": "A shared Premium profile with 4K picture and Dolby 5.1 sound, on up to 2 logged-in devices.",
+  "one_line_answer": "Galaxy Play Premium for 30 days costs Rs. 600 at AI Digital Tools. You get 1 shared profile slot with 4K UHD, Dolby 5.1 and the standard Premium catalogue (excluding pay-per-view and anime), on up to 2 logged-in devices with 1 stream at a time, plus a 30-day warranty.",
+  "spec": {
+    "Price": "Rs. 600",
+    "Duration": "30 days",
+    "Warranty": "30 days",
+    "Type": "1 shared Premium slot (2 logins, 1 stream)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Home-Cinema Quality on a Budget",
+      "paragraphs": [
+        "If you have a 4K TV and a decent sound system, most cheap streaming slots waste them. Galaxy Play Premium streams in 4K UHD with Dolby 5.1 for about Rs. 20 a day."
+      ]
+    },
+    {
+      "type": "fit",
+      "heading": "Is Premium Right for You?",
+      "intro": "",
+      "yes": [
+        "You watch on one screen at a time",
+        "You want Hollywood, Disney and Asian titles in 4K",
+        "You're fine with a shared profile slot"
+      ],
+      "no": [
+        "You want pay-per-view rentals or anime (not included)",
+        "You need two simultaneous streams"
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Watching",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 600 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your slot login on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Stream — Sign in on up to 2 devices.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Up to 2 logged-in devices, 1 stream at a time.",
+        "Don't change the password, PIN or profile names.",
+        "Galaxy Play is a Vietnam-based cinema platform. Connect to a Vietnam VPN if a title is geo-restricted."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Galaxy Play Premium FAQ",
+  "faqs": [
+    {
+      "q": "How much is Galaxy Play Premium for 30 days?",
+      "a": "Rs. 600 at AI Digital Tools for 1 shared slot with a 30-day warranty."
+    },
+    {
+      "q": "Is anime included?",
+      "a": "No. Anime and pay-per-view rentals are excluded on Premium."
+    },
+    {
+      "q": "How many devices can I use?",
+      "a": "Log in on 2, stream on 1 at a time."
+    },
+    {
+      "q": "Do I need a VPN?",
+      "a": "Only if a title is geo-restricted. Then use a Vietnam VPN."
+    },
+    {
+      "q": "Galaxy Play sasta kitne ka?",
+      "a": "Rs. 600 mahina, 4K aur Dolby 5.1 ke saath. Do device par login, ek par stream."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "galaxy play premium price",
+      "galaxy play pakistan"
+    ],
+    "Compare": [
+      "galaxy play premium vs vip",
+      "galaxy play vs fpt play"
+    ],
+    "How-to": [
+      "galaxy play 4k settings",
+      "galaxy play vietnam vpn"
+    ],
+    "Local / Roman Urdu": [
+      "galaxy play kya hai",
+      "4k movies sasta"
+    ]
+  },
+  "entities": [
+    "Galaxy Play",
+    "4K UHD",
+    "Dolby 5.1",
+    "Vietnam",
+    "streaming"
+  ],
+  "images": [
+    {
+      "file": "galaxy-play-premium-4k-shared-slot.webp",
+      "alt": "Galaxy Play Premium – 30 Days (Shared Slot), Rs 600"
+    }
+  ],
+  "share": {
+    "title": "Galaxy Play Premium – Rs. 600",
+    "description": "4K + Dolby 5.1 for 30 days.",
+    "type": "product"
+  },
+  "schema_description": "Thirty-day shared Galaxy Play Premium profile slot with 4K UHD and Dolby 5.1, 2 logins and 1 stream, 30-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Getting True 4K From Streaming Apps",
+    "Galaxy Play Premium vs VIP",
+    "Asian Cinema Platforms Compared"
+  ],
+  "howto": {
+    "name": "Start Watching",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 600 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your slot login on WhatsApp."
+      },
+      {
+        "name": "Stream",
+        "text": "Sign in on up to 2 devices."
+      }
+    ]
+  }
+}

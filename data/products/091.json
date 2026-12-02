@@ -1,0 +1,172 @@
+{
+  "id": 91,
+  "name": "FPT Play Premium – 1 Month (Own Account)",
+  "brand": "FPT Play",
+  "brand_owner": "",
+  "group": "fpt-play",
+  "category": "streaming-entertainment",
+  "hub_name": "FPT Play",
+  "hub_slug": "fpt-play",
+  "price_pkr": 750,
+  "availability": "InStock",
+  "sku": "FPT-PREM-1M",
+  "slug": "fpt-play-premium-monthly-phone-activation",
+  "seo_title": "FPT Play Premium 1 Month – Rs. 750 | Phone-Number Activation",
+  "meta_description": "FPT Play Premium on your own account using only your phone number, with no password shared. Live TV, Asian films, anime and sports. Rs. 750, 1-month warranty.",
+  "h1": "Vietnamese TV, Asian Cinema and Anime, Activated by Phone Number",
+  "subheadline": "No password sharing: send the phone number registered on FPT Play and Premium is applied within minutes.",
+  "one_line_answer": "FPT Play Premium for 1 month costs Rs. 750 at AI Digital Tools. It is activated within minutes on your own FPT Play account using only your registered phone number, with a 1-month warranty. A Vietnam VPN is usually needed from Pakistan.",
+  "spec": {
+    "Price": "Rs. 750",
+    "Duration": "1 month",
+    "Warranty": "1 month",
+    "Type": "Activation on your own FPT Play phone number (no password)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "myths",
+      "heading": "Read Before Buying",
+      "intro": "",
+      "items": [
+        {
+          "myth": "FPT Play works like Netflix anywhere.",
+          "fact": "FPT Play is a Vietnam-based platform. You need a compatible FPT Play phone-number account, and usually a Vietnam VPN to stream geo-restricted content from Pakistan."
+        },
+        {
+          "myth": "You need to share your password.",
+          "fact": "Only your registered phone number is needed."
+        }
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What Premium Opens",
+      "intro": "",
+      "items": [
+        {
+          "label": "Live TV channels",
+          "text": "from Vietnam and the region."
+        },
+        {
+          "label": "Asian films and series,",
+          "text": "including simulcast dramas."
+        },
+        {
+          "label": "Anime and sports",
+          "text": "on demand."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Activation",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 750 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Send number — Share the exact phone number registered on FPT Play.",
+          "what": ""
+        },
+        {
+          "when": "Watch — Premium is applied within minutes.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "1-Month Warranty",
+      "paragraphs": [
+        "Covers Premium status for the full month. Activations on a wrongly typed number can't be reversed, so check every digit."
+      ]
+    }
+  ],
+  "faq_heading": "FPT Play FAQ",
+  "faqs": [
+    {
+      "q": "How much is FPT Play Premium for a month?",
+      "a": "Rs. 750 at AI Digital Tools, activated on your phone number with a 1-month warranty."
+    },
+    {
+      "q": "Do I need a VPN in Pakistan?",
+      "a": "Usually yes, a Vietnam VPN for geo-restricted content."
+    },
+    {
+      "q": "Do you need my password?",
+      "a": "No. Only your registered phone number."
+    },
+    {
+      "q": "What if I typed the wrong number?",
+      "a": "Activations on a wrong number can't be reversed, so double-check before sending."
+    },
+    {
+      "q": "FPT Play Pakistan mein chalta hai?",
+      "a": "Vietnam VPN ke saath. Sirf phone number dena hota hai, Rs. 750 mahina."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "fpt play premium price",
+      "fpt play pakistan"
+    ],
+    "Compare": [
+      "fpt play vs galaxy play",
+      "fpt play premium vs vip"
+    ],
+    "How-to": [
+      "fpt play vietnam vpn",
+      "watch vietnamese tv abroad"
+    ],
+    "Local / Roman Urdu": [
+      "fpt play kaise chalayein",
+      "fpt play subscription"
+    ]
+  },
+  "entities": [
+    "FPT Play",
+    "FPT Telecom",
+    "Vietnam",
+    "anime",
+    "live TV"
+  ],
+  "images": [
+    {
+      "file": "fpt-play-premium-monthly-phone-activation.webp",
+      "alt": "FPT Play Premium – 1 Month (Own Account), Rs 750"
+    }
+  ],
+  "share": {
+    "title": "FPT Play Premium – Rs. 750",
+    "description": "Phone-number activation, no password.",
+    "type": "product"
+  },
+  "schema_description": "One-month FPT Play Premium activated on the buyer's phone-registered account with a 1-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Watching Vietnamese Streaming Services From Pakistan",
+    "Best Asian Drama Platforms Compared",
+    "FPT Play vs Galaxy Play"
+  ],
+  "howto": {
+    "name": "Activation",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 750 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Send number",
+        "text": "Share the exact phone number registered on FPT Play."
+      },
+      {
+        "name": "Watch",
+        "text": "Premium is applied within minutes."
+      }
+    ]
+  }
+}

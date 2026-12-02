@@ -1,0 +1,167 @@
+{
+  "id": 224,
+  "name": "Wispr Flow Pro – 2 Months (Unlimited Dictation)",
+  "brand": "Wispr Flow",
+  "brand_owner": "",
+  "group": "wispr-flow",
+  "category": "ai-productivity",
+  "hub_name": "Wispr Flow",
+  "hub_slug": "wispr-flow",
+  "price_pkr": 1500,
+  "availability": "InStock",
+  "sku": "WISPR-PRO-2M",
+  "slug": "wispr-flow-pro-unlimited-voice-dictation",
+  "seo_title": "Wispr Flow Pro 2 Months – Rs. 1,500 | Unlimited AI Dictation",
+  "meta_description": "Wispr Flow Pro removes the 2,000-word weekly cap for unlimited AI dictation in 100+ languages on Mac, Windows, iPhone and Android. Rs. 1,500.",
+  "h1": "Speak Your Emails, Docs and Prompts Three Times Faster",
+  "subheadline": "Unlimited polished dictation into any app, in 100+ languages.",
+  "one_line_answer": "Wispr Flow Pro for 2 months costs Rs. 1,500 at AI Digital Tools. It removes the free 2,000-word weekly cap for unlimited AI dictation in 100+ languages on macOS, Windows, iPhone and Android, with a 30-day warranty from delivery. The delivery format is confirmed on WhatsApp.",
+  "spec": {
+    "Price": "Rs. 1,500 (Rs. 750 a month)",
+    "Duration": "2 months",
+    "Warranty": "30 days from delivery",
+    "Type": "Active Pro access (format confirmed on WhatsApp)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Typing Is the Bottleneck",
+      "paragraphs": [
+        "You think faster than you type. Wispr Flow turns natural speech into clean, punctuated text in any app (email, Slack, docs, even ChatGPT prompts) and fixes the 'umm's as it goes. The free tier stops at 2,000 words a week."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Pro Gives You",
+      "intro": "",
+      "items": [
+        {
+          "label": "Unlimited dictation",
+          "text": "with no weekly cap."
+        },
+        {
+          "label": "100+ languages",
+          "text": "including mixed English and Urdu speech."
+        },
+        {
+          "label": "Works in any app",
+          "text": "on desktop and mobile."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Talking",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Confirm format — Support confirms delivery details.",
+          "what": ""
+        },
+        {
+          "when": "Verify — Check Pro status straight away.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "An internet connection is required.",
+        "Don't change the email, password or billing.",
+        "The warranty covers the first 30 days of the 2 months."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Wispr Flow FAQ",
+  "faqs": [
+    {
+      "q": "How much is Wispr Flow Pro?",
+      "a": "Rs. 1,500 for 2 months at AI Digital Tools."
+    },
+    {
+      "q": "Does it work offline?",
+      "a": "No. It needs an internet connection."
+    },
+    {
+      "q": "Which languages?",
+      "a": "100+ languages."
+    },
+    {
+      "q": "How long is the warranty?",
+      "a": "30 days from delivery."
+    },
+    {
+      "q": "Bol kar type karna?",
+      "a": "Wispr Flow Pro Rs. 1,500 mein 2 mahine, unlimited."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "wispr flow price pakistan",
+      "wispr flow pro"
+    ],
+    "Compare": [
+      "wispr flow vs dragon",
+      "wispr flow vs superwhisper"
+    ],
+    "How-to": [
+      "voice typing on windows",
+      "dictate emails faster"
+    ],
+    "Local / Roman Urdu": [
+      "bol kar likhna",
+      "voice typing app"
+    ]
+  },
+  "entities": [
+    "Wispr Flow",
+    "voice dictation",
+    "speech to text",
+    "productivity"
+  ],
+  "images": [
+    {
+      "file": "wispr-flow-pro-unlimited-voice-dictation.webp",
+      "alt": "Wispr Flow Pro – 2 Months (Unlimited Dictation), Rs 1,500"
+    }
+  ],
+  "share": {
+    "title": "Wispr Flow Pro – Rs. 1,500",
+    "description": "Unlimited AI dictation.",
+    "type": "product"
+  },
+  "schema_description": "Two-month Wispr Flow Pro with unlimited dictation and a 30-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Writing Faster by Speaking",
+    "Wispr Flow vs Built-In Dictation",
+    "Voice Prompts for ChatGPT"
+  ],
+  "howto": {
+    "name": "Start Talking",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Confirm format",
+        "text": "Support confirms delivery details."
+      },
+      {
+        "name": "Verify",
+        "text": "Check Pro status straight away."
+      }
+    ]
+  }
+}

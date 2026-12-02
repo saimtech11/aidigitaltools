@@ -1,0 +1,202 @@
+{
+  "id": 9,
+  "name": "CapCut Pro Personal – 30 Days",
+  "brand": "CapCut",
+  "brand_owner": "",
+  "group": "capcut",
+  "category": "design-editing",
+  "hub_name": "CapCut",
+  "hub_slug": "capcut",
+  "price_pkr": 700,
+  "availability": "InStock",
+  "sku": "CPC-PERS-30D",
+  "slug": "capcut-pro-personal-month-private-login",
+  "seo_title": "CapCut Pro Personal 30 Days – Rs. 700 | Private Account",
+  "meta_description": "A month of CapCut Pro on a private account: voice isolation, vocal removal, camera tracking and clean exports on 2 devices. Rs. 700, 30-day warranty.",
+  "h1": "A Private CapCut Pro Account for Your Content Month",
+  "subheadline": "Thirty days, two devices and every Pro tool, on a login nobody else is editing in.",
+  "one_line_answer": "CapCut Pro Personal for 30 days costs Rs. 700 at AI Digital Tools. You get a dedicated email-and-password account for up to 2 devices with AI voice isolation, vocal removal, camera tracking and watermark-free exports, plus a 30-day warranty.",
+  "spec": {
+    "Price": "Rs. 700 (about Rs. 23 a day)",
+    "Duration": "30 days",
+    "Warranty": "30 days (loss of Pro status)",
+    "Type": "Dedicated private account (email + password) · max 2 devices",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "When Posting Becomes a Habit",
+      "paragraphs": [
+        "Once you're posting three or four times a week, weekly plans stop making sense. You need the same login every day, your drafts where you left them, and tools that save time on every single video. This Personal plan is a private account set up for you alone, with the full CapCut Pro feature set for a month at about Rs. 23 a day."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Pro Features Worth the Upgrade",
+      "intro": "",
+      "items": [
+        {
+          "label": "AI voice isolation",
+          "text": "Clean up dialogue recorded next to a fan, generator or traffic."
+        },
+        {
+          "label": "Vocal removal",
+          "text": "Pull the voice out of a track to make an instrumental for your edit."
+        },
+        {
+          "label": "Camera tracking",
+          "text": "Make text and stickers follow moving subjects."
+        },
+        {
+          "label": "Background cutout and slow motion",
+          "text": "Polish product and travel clips."
+        },
+        {
+          "label": "Watermark-free exports",
+          "text": "Vertical for TikTok, Reels and Shorts, or widescreen for YouTube."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Set Up in Minutes",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Phone — Sign in on your smartphone first with the email and password.",
+          "what": ""
+        },
+        {
+          "when": "Desktop — Add your Windows or Mac CapCut app as the second device.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Myths That Cost People Their Account",
+      "intro": "",
+      "items": [
+        {
+          "myth": "Logging in on my brother's phone too is harmless.",
+          "fact": "A third device triggers CapCut restrictions, can damage the account and voids the warranty."
+        },
+        {
+          "myth": "Cloud drafts are safe forever.",
+          "fact": "Export important projects to local storage regularly."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "The 30-Day Warranty",
+      "paragraphs": [
+        "If the account loses CapCut Pro status at any point during the 30 days, it's covered. Using it on 3 or more devices, or changing the email, password or security settings, ends warranty cover."
+      ]
+    },
+    {
+      "type": "fit",
+      "heading": "Right for You?",
+      "intro": "",
+      "yes": [
+        "Regular TikTok, Reels or Shorts creators",
+        "Freelance editors with a steady flow of client clips",
+        "Anyone who wants a private login rather than a shared team account"
+      ],
+      "no": [
+        "You'd rather keep your own CapCut account. The Space Upgrade plan adds Pro to your existing login"
+      ]
+    }
+  ],
+  "faq_heading": "Month Plan FAQ",
+  "faqs": [
+    {
+      "q": "How much is CapCut Pro for 30 days in Pakistan?",
+      "a": "The Personal plan is Rs. 700 at AI Digital Tools for a private account on up to 2 devices, with a 30-day warranty."
+    },
+    {
+      "q": "Is this account shared?",
+      "a": "No. It is a dedicated account set up for you."
+    },
+    {
+      "q": "Which device should I log in on first?",
+      "a": "Your phone first, then a desktop as the second device."
+    },
+    {
+      "q": "What happens on a third device?",
+      "a": "CapCut restrictions and access errors kick in, the account can be damaged, and the warranty ends."
+    },
+    {
+      "q": "CapCut Pro ek mahine ka private account kaise milega?",
+      "a": "Rs. 700 bhejein, receipt WhatsApp karein, phir pehle phone par login karein. Maximum 2 devices, password ya email na badlein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "capcut pro 1 month price pakistan",
+      "capcut pro personal account"
+    ],
+    "Compare": [
+      "capcut personal vs space upgrade",
+      "capcut pro monthly vs weekly"
+    ],
+    "How-to": [
+      "how to isolate voice in capcut",
+      "capcut camera tracking tutorial"
+    ],
+    "Local / Roman Urdu": [
+      "capcut pro mahine ka",
+      "capcut private account"
+    ]
+  },
+  "entities": [
+    "CapCut",
+    "ByteDance",
+    "voice isolation",
+    "vocal removal",
+    "camera tracking",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "capcut-pro-personal-month-private-login.webp",
+      "alt": "CapCut Pro Personal 30-day private account, Rs 700"
+    }
+  ],
+  "share": {
+    "title": "Private CapCut Pro for 30 days – Rs. 700",
+    "description": "Voice isolation, camera tracking, no watermark. 2 devices, full warranty.",
+    "type": "product"
+  },
+  "schema_description": "Thirty-day dedicated CapCut Pro account for up to 2 devices with AI voice isolation, vocal removal and watermark-free exports, with a 30-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Recording Clean Audio in a Noisy Pakistani Home: CapCut Voice Isolation",
+    "A 30-Day Posting Plan for New TikTok Creators",
+    "Camera Tracking in CapCut, Step by Step"
+  ],
+  "howto": {
+    "name": "Set Up in Minutes",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Phone",
+        "text": "Sign in on your smartphone first with the email and password."
+      },
+      {
+        "name": "Desktop",
+        "text": "Add your Windows or Mac CapCut app as the second device."
+      }
+    ]
+  }
+}

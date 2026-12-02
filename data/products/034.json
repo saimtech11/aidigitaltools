@@ -1,0 +1,224 @@
+{
+  "id": 34,
+  "name": "CLAUDE API 200M CREDITS (VIP 3) – 7 DAYS",
+  "brand": "Claude",
+  "brand_owner": "",
+  "group": "claude-api",
+  "category": "ai-api-credits",
+  "hub_name": "Claude API",
+  "hub_slug": "claude-api",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-034",
+  "slug": "claude-api-vip3-200m-tokens-7-day-sprint",
+  "seo_title": "Claude API 200M Tokens, 7 Days (VIP 3) – Launch Week",
+  "meta_description": "Two hundred million Claude tokens for one launch week: about 28.6M a day for product launches, migrations and big refactors.",
+  "h1": "Launch Week Fuel: 200 Million Tokens in Seven Days",
+  "subheadline": "For the week your product launches, your codebase migrates or your content engine runs flat out.",
+  "one_line_answer": "Claude API 200M tokens for 7 days (VIP 3) from AI Digital Tools is a third-party relay API key with 200M tokens (≈ 28.57M a day) across listed Claude Opus, Sonnet, Haiku and Fable models. Price is quoted live on WhatsApp, and a 7 days warranty gives a pro-rated refund for unused tokens if the key fails.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "7 days",
+    "Warranty": "7 days · pro-rated refund for unused tokens",
+    "Type": "VIP 3 relay API key via CDK code · 200M tokens",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Some Weeks Use a Month of Tokens",
+      "paragraphs": [
+        "Launch weeks are lopsided. Traffic spikes, the support bot works overtime, the marketing team generates a hundred variations, and engineers lean on AI for last-minute fixes. Monthly budgets can't absorb that kind of burst. This pack concentrates 200 million tokens into seven days, around 28.6 million a day, so the busiest week of your quarter doesn't stall."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What It's Sized For",
+      "intro": "",
+      "items": [
+        {
+          "label": "Product launch",
+          "text": "covering support, onboarding emails and landing-page variants."
+        },
+        {
+          "label": "Codebase migration",
+          "text": "with an AI agent refactoring module by module."
+        },
+        {
+          "label": "Content sprint",
+          "text": "a month of blog and social drafts in a week."
+        }
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Sprint-Week Myths",
+      "intro": "",
+      "items": [
+        {
+          "myth": "Seven days is plenty, so I'll start mid-week.",
+          "fact": "Validity starts at redemption. Redeem when the sprint actually begins."
+        },
+        {
+          "myth": "Unused tokens roll into next week.",
+          "fact": "They expire after day 7."
+        }
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Models on the VIP 3 Key",
+      "intro": "",
+      "items": [
+        {
+          "label": "Opus",
+          "text": "claude-opus-4-6, 4-7, 4-8, claude-opus-5, claude-opus-5-5."
+        },
+        {
+          "label": "Sonnet",
+          "text": "claude-sonnet-4-6, claude-sonnet-5."
+        },
+        {
+          "label": "Haiku",
+          "text": "claude-haiku-4-5."
+        },
+        {
+          "label": "Fable",
+          "text": "claude-fable-5, claude-fable-5-1."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Quote, Pay, Build",
+      "intro": "",
+      "items": [
+        {
+          "when": "Quote — Ask on WhatsApp for today's PKR price.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Set up — Convert the CDK code into your key and set the base URL using the private guide.",
+          "what": ""
+        },
+        {
+          "when": "Monitor — Track your balance with the live key checker.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Refund Warranty",
+      "paragraphs": [
+        "If the key stops working within 7 days because of a provider error, you get a PKR refund calculated from your remaining unused tokens. Used tokens and any balance left after 7 days aren't refundable."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Key Rules",
+      "intro": "",
+      "items": [
+        "Use the 200M tokens within 7 days. Leftovers expire.",
+        "Keep the key server-side, never in browser code, screenshots or public repos.",
+        "It's a self-setup developer item, so follow the private documentation."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Launch Week FAQ",
+  "faqs": [
+    {
+      "q": "How much is the Claude API 200M 7 days pack?",
+      "a": "AI Digital Tools quotes the price live in PKR on WhatsApp. You get 200M tokens for 7 days on the VIP 3 relay tier, with a 7 days warranty."
+    },
+    {
+      "q": "How much can I use per day?",
+      "a": "Spread evenly, that's about 28.57M a day."
+    },
+    {
+      "q": "Is this Anthropic's official API?",
+      "a": "No. It's a third-party relay endpoint that serves the listed Claude models through its own base URL."
+    },
+    {
+      "q": "What does the warranty cover?",
+      "a": "If the key stops working within 7 days because of a provider error, you get a PKR refund calculated from your remaining unused tokens. Used tokens and any balance left after 7 days aren't refundable."
+    },
+    {
+      "q": "Ek hafte mein bohat zyada AI kaam?",
+      "a": "200M tokens, 7 din, takreeban 28.6M rozana. Launch ya migration wale hafte ke liye. Price WhatsApp par."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "claude api 200m tokens",
+      "claude api vip 3 7 days"
+    ],
+    "Compare": [
+      "claude api vip 2 vs vip 3",
+      "claude api 200m vs larger pack"
+    ],
+    "How-to": [
+      "set claude api base url",
+      "monitor api token usage"
+    ],
+    "Local / Roman Urdu": [
+      "claude api price pakistan",
+      "claude api kaise lein"
+    ]
+  },
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Claude Opus",
+    "Claude Sonnet",
+    "Claude Haiku",
+    "API key",
+    "tokens",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "claude-api-vip3-200m-tokens-7-day-sprint.webp",
+      "alt": "Claude API 200M tokens for 7 days on VIP 3"
+    }
+  ],
+  "share": {
+    "title": "Launch Week Fuel: 200 Million Tokens in Seven Days",
+    "description": "200M Claude tokens, 7 days, VIP 3. Pro-rated refund warranty. Quote on WhatsApp.",
+    "type": "product"
+  },
+  "schema_description": "Third-party relay API key with 200M Claude tokens valid for 7 days on the VIP 3 tier, 7 days warranty with pro-rated refund for unused tokens.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Planning AI Usage Around a Product Launch",
+    "Using AI Agents for a Codebase Migration",
+    "Content Sprints: A Month of Posts in a Week"
+  ],
+  "howto": {
+    "name": "Quote, Pay, Build",
+    "steps": [
+      {
+        "name": "Quote",
+        "text": "Ask on WhatsApp for today's PKR price."
+      },
+      {
+        "name": "Pay",
+        "text": "Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Set up",
+        "text": "Convert the CDK code into your key and set the base URL using the private guide."
+      },
+      {
+        "name": "Monitor",
+        "text": "Track your balance with the live key checker."
+      }
+    ]
+  }
+}

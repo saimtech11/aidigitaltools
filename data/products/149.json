@@ -1,0 +1,184 @@
+{
+  "id": 149,
+  "name": "MiniMax Voice Redeem – 131K Credits (Non-Expiring)",
+  "brand": "MiniMax",
+  "brand_owner": "",
+  "group": "minimax-voice",
+  "category": "ai-voice-music",
+  "hub_name": "MiniMax Voice",
+  "hub_slug": "minimax-voice",
+  "price_pkr": 1000,
+  "availability": "InStock",
+  "sku": "MMX-VOICE-131K",
+  "slug": "minimax-voice-131k-never-expire",
+  "seo_title": "MiniMax Voice 131K Credits – Rs. 1,000 | Never Expire",
+  "meta_description": "131,000 non-expiring voice credits on MiniMax and ElevenLabs engines for Rs. 1,000: 10,000+ voices, no month-end reset. Credit protection warranty.",
+  "h1": "131K Voice Credits That Never Reset",
+  "subheadline": "131K non-expiring credits on a partner platform with MiniMax and ElevenLabs engines.",
+  "one_line_answer": "The MiniMax Voice 131K code costs Rs. 1,000 at AI Digital Tools. It adds non-expiring credits on a partner AI voice platform with MiniMax and ElevenLabs engines and 10,000+ voices. It's single-use, and credit protection covers failed activation, wrong balances and platform faults.",
+  "spec": {
+    "Price": "Rs. 1,000",
+    "Duration": "Non-expiring (131K credits)",
+    "Warranty": "Credit protection (activation, balance, platform issues)",
+    "Type": "Single-use code, partner platform (MiniMax + ElevenLabs)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why This Pack",
+      "paragraphs": [
+        "Bought for one project, saved for the next. These credits never hit a month-end wipe, and you can spend them on MiniMax or ElevenLabs voices on the same platform."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Voice Packs Compared",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Pack",
+        "Price",
+        "Expiry"
+      ],
+      "rows": [
+        [
+          "100K",
+          "Rs. 700",
+          "Confirmed per batch"
+        ],
+        [
+          "131K",
+          "Rs. 1,000",
+          "Never"
+        ],
+        [
+          "1M",
+          "Rs. 4,000",
+          "Never"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Single-Use and Final",
+      "intro": "",
+      "items": [
+        "Redeems on a partner platform; the link is sent privately.",
+        "Check you're signed into the right account before redeeming.",
+        "Redeemed codes can't be refunded, moved or transferred."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Redeem",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get the code and portal link.",
+          "what": ""
+        },
+        {
+          "when": "Redeem — Apply it on your account.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Credit Protection",
+      "paragraphs": [
+        "Covers codes that fail to activate, wrong credit amounts and platform-side technical issues."
+      ]
+    }
+  ],
+  "faq_heading": "MiniMax 131K FAQ",
+  "faqs": [
+    {
+      "q": "How much is the MiniMax 131K voice code?",
+      "a": "Rs. 1,000 at AI Digital Tools for 131K non-expiring credits."
+    },
+    {
+      "q": "Do the credits expire?",
+      "a": "No."
+    },
+    {
+      "q": "Which engines are included?",
+      "a": "MiniMax and ElevenLabs models on a partner platform."
+    },
+    {
+      "q": "Can I move credits to another account?",
+      "a": "No. Redeemed codes are final."
+    },
+    {
+      "q": "MiniMax 131K credits expire hote hain?",
+      "a": "Rs. 1,000 mein 131K credits jo kabhi expire nahi hote."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "minimax voice credits price",
+      "minimax audio pakistan"
+    ],
+    "Compare": [
+      "minimax vs elevenlabs",
+      "minimax credits vs elevenlabs code"
+    ],
+    "How-to": [
+      "redeem minimax voice code",
+      "ai voice for urdu content"
+    ],
+    "Local / Roman Urdu": [
+      "minimax awaz credits",
+      "ai voice sasta"
+    ]
+  },
+  "entities": [
+    "MiniMax",
+    "ElevenLabs",
+    "text-to-speech",
+    "voice credits",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "minimax-voice-131k-never-expire.webp",
+      "alt": "MiniMax Voice Redeem – 131K Credits (Non-Expiring), Rs 1,000"
+    }
+  ],
+  "share": {
+    "title": "MiniMax 131K voice – Rs. 1,000",
+    "description": "Never expires.",
+    "type": "product"
+  },
+  "schema_description": "Single-use code adding 131K non-expiring voice credits on a partner platform with MiniMax and ElevenLabs engines, credit protection.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Non-Expiring vs Monthly Voice Credits",
+    "AI Voices for Audiobooks",
+    "Choosing Emotional Tones in MiniMax"
+  ],
+  "howto": {
+    "name": "Redeem",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get the code and portal link."
+      },
+      {
+        "name": "Redeem",
+        "text": "Apply it on your account."
+      }
+    ]
+  }
+}

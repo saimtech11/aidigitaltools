@@ -1,0 +1,203 @@
+{
+  "id": 107,
+  "name": "GROK API – 30M TOKENS, 1 MONTH",
+  "brand": "Grok",
+  "brand_owner": "",
+  "group": "grok-api",
+  "category": "ai-api-credits",
+  "hub_name": "Grok API",
+  "hub_slug": "grok-api",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-107",
+  "slug": "grok-api-30m-tokens-freelancer-month",
+  "seo_title": "Grok API 30M Tokens, 1 Month | Freelancer Plan",
+  "meta_description": "Thirty million Grok tokens over a month for freelancers running client bots, content jobs and small live apps. About 1M a day, OpenAI-compatible key.",
+  "h1": "A Freelancer's Month on the Grok API",
+  "subheadline": "About a million tokens a day for steady client work and small live apps.",
+  "one_line_answer": "The Grok API 30M pack from AI Digital Tools gives 30M tokens valid for 1 month (30 days) on an OpenAI-compatible key covering grok-4.5, grok-4.6 and grok-4.7 (500K context). The price is a live PKR quote on WhatsApp, with a 1-month warranty that refunds unused tokens pro-rata if the key fails because of a provider error.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "1 month (30 days)",
+    "Warranty": "1-month (pro-rated refund on unused tokens)",
+    "Type": "OpenAI-compatible key via CDK · 30M tokens",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Steady Client Work Needs Steady Budget",
+      "paragraphs": [
+        "Upwork and Fiverr AI gigs (chatbots, content pipelines, scrapers with summaries) burn tokens daily. Thirty million over 30 days, about a million a day, covers a handful of active clients."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Typical Freelancer Uses",
+      "intro": "",
+      "items": [
+        {
+          "label": "Client chatbots",
+          "text": "for small businesses."
+        },
+        {
+          "label": "Content pipelines",
+          "text": "for blogs and stores."
+        },
+        {
+          "label": "Data clean-up",
+          "text": "and summarisation jobs."
+        }
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Models on Your Key",
+      "intro": "",
+      "items": [
+        {
+          "label": "grok-4.7",
+          "text": "Flagship model with a 500K context window."
+        },
+        {
+          "label": "grok-4.6 and grok-4.5",
+          "text": "Capable, lower-cost options."
+        },
+        {
+          "label": "One endpoint",
+          "text": "Works with OpenAI SDKs, LangChain and similar tools."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "From Quote to First Call",
+      "intro": "",
+      "items": [
+        {
+          "when": "Ask — Get today's PKR quote on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Redeem — Convert your CDK code into an API key using the private guide.",
+          "what": ""
+        },
+        {
+          "when": "Configure — Set the OpenAI-compatible base URL and model name in your code.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "If the key stops working within 1 month (30 days) because of a provider error, you get a pro-rated PKR refund for unused tokens. Used tokens and credits left after expiry aren't refundable."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Unspent tokens expire after 1 month (30 days).",
+        "Self-setup developer item: you configure the base URL yourself.",
+        "Keep the key private, server-side only."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Grok API FAQ",
+  "faqs": [
+    {
+      "q": "How much is the Grok API 30M pack?",
+      "a": "AI Digital Tools quotes the PKR price live on WhatsApp for 30M tokens over 1 month (30 days)."
+    },
+    {
+      "q": "Which models are included?",
+      "a": "grok-4.5, grok-4.6 and grok-4.7 (500K context)."
+    },
+    {
+      "q": "Is it OpenAI-compatible?",
+      "a": "Yes. Set the base URL and key, then call models by name."
+    },
+    {
+      "q": "What if the key fails?",
+      "a": "You get a pro-rated refund for unused tokens if a provider error stops the key within its validity."
+    },
+    {
+      "q": "Freelancing ke liye Grok API?",
+      "a": "30M tokens 1 month (30 days) ke liye. Qeemat WhatsApp par. Key fail ho to bache tokens ka refund."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "grok api price pakistan",
+      "grok api 30m tokens"
+    ],
+    "Compare": [
+      "grok api vs openai api",
+      "grok 4.7 vs claude"
+    ],
+    "How-to": [
+      "grok api openai compatible setup",
+      "grok 500k context"
+    ],
+    "Local / Roman Urdu": [
+      "grok api kaise lein",
+      "xai api pakistan"
+    ]
+  },
+  "entities": [
+    "Grok",
+    "xAI",
+    "Grok API",
+    "grok-4.7",
+    "OpenAI-compatible API",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "grok-api-30m-tokens-freelancer-month.webp",
+      "alt": "Grok API – 30M Tokens, 1 month"
+    }
+  ],
+  "share": {
+    "title": "Grok API 30M / 1 month",
+    "description": "OpenAI-compatible key, quote on WhatsApp.",
+    "type": "product"
+  },
+  "schema_description": "OpenAI-compatible Grok API key with 30M tokens for 1 month (30 days), pro-rated refund on unused tokens if the key fails.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Getting Started With the Grok API in Python",
+    "Using a 500K Context Window Wisely",
+    "Grok vs Claude vs GPT for Coding"
+  ],
+  "howto": {
+    "name": "From Quote to First Call",
+    "steps": [
+      {
+        "name": "Ask",
+        "text": "Get today's PKR quote on WhatsApp."
+      },
+      {
+        "name": "Pay",
+        "text": "Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Redeem",
+        "text": "Convert your CDK code into an API key using the private guide."
+      },
+      {
+        "name": "Configure",
+        "text": "Set the OpenAI-compatible base URL and model name in your code."
+      }
+    ]
+  }
+}

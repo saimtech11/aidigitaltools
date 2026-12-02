@@ -1,0 +1,205 @@
+{
+  "id": 21,
+  "name": "ChatGPT Plus VIP Apple-Billed – 1 Month",
+  "brand": "ChatGPT",
+  "brand_owner": "",
+  "group": "chatgpt",
+  "category": "ai-chat-assistants",
+  "hub_name": "ChatGPT",
+  "hub_slug": "chatgpt",
+  "price_pkr": 3000,
+  "availability": "InStock",
+  "sku": "GPT-PLUS-APL-1M",
+  "slug": "chatgpt-plus-apple-billed-private-month",
+  "seo_title": "ChatGPT Plus (Apple-Billed) 1 Month – Rs. 3,000",
+  "meta_description": "A private ChatGPT Plus account billed through Apple, with email, password and 2FA, Codex and custom GPTs. Rs. 3,000, warranty included.",
+  "h1": "ChatGPT Plus, Billed Through Apple, Used Only by You",
+  "subheadline": "The same private Plus experience on an account whose subscription runs through Apple billing.",
+  "one_line_answer": "ChatGPT Plus VIP Apple-billed for 1 month costs Rs. 3,000 at AI Digital Tools. It is a dedicated private ChatGPT Plus account whose subscription is billed through Apple, delivered with tested email, password and 2FA. Codex is usable with your own verification, and a 1-month warranty covers dead accounts and plan drops.",
+  "spec": {
+    "Price": "Rs. 3,000",
+    "Duration": "1 month",
+    "Warranty": "1 month · dead account or plan drop only",
+    "Type": "Dedicated Apple-billed Plus account · email, password + 2FA",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "What 'Apple-Billed' Means for You",
+      "paragraphs": [
+        "Some Plus subscriptions are paid through the App Store instead of a card on OpenAI's website. For you, the experience is the same: a private Plus account with every Plus feature. The only difference is behind the scenes, in how the subscription is billed. It's an alternative if you prefer that billing route, at the same Rs. 3,000."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Inside the Account",
+      "intro": "",
+      "items": [
+        {
+          "label": "Plus models",
+          "text": "for harder reasoning and writing."
+        },
+        {
+          "label": "File uploads and data analysis",
+          "text": "for spreadsheets, PDFs and reports."
+        },
+        {
+          "label": "Image generation",
+          "text": "for thumbnails, mockups and ideas."
+        },
+        {
+          "label": "Custom GPTs and Codex",
+          "text": "(you complete Codex verification yourself)."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "From Receipt to Plus Badge",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 3,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Credentials — Receive the tested email, password and 2FA with login steps.",
+          "what": ""
+        },
+        {
+          "when": "Confirm — Log in and check that Plus is active.",
+          "what": ""
+        },
+        {
+          "when": "Optional — Move 2FA to your own authenticator and back up the secret at once.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Quick Myth Check",
+      "intro": "",
+      "items": [
+        {
+          "myth": "I need an iPhone to use it.",
+          "fact": "No. Only the billing runs through Apple. Use it on any device or browser."
+        },
+        {
+          "myth": "Changing the email makes it more mine.",
+          "fact": "Changing the email isn't covered and ends the warranty."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty Coverage",
+      "paragraphs": [
+        "For one month we cover dead accounts and subscription drops from Plus. Every login and 2FA is checked before delivery. Excluded: email changes, 9Router use (strictly banned), wrong passwords entered by you, a deleted authenticator app, and errors while changing 2FA."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Never connect 9Router.",
+        "Never change the email address.",
+        "Back up any new 2FA secret immediately.",
+        "Complete Codex verification yourself."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Apple-Billed Plus FAQ",
+  "faqs": [
+    {
+      "q": "What does the Apple-billed ChatGPT Plus plan cost?",
+      "a": "Rs. 3,000 for one month at AI Digital Tools, on a private account with a warranty for dead accounts and plan drops."
+    },
+    {
+      "q": "Do I need an Apple device?",
+      "a": "No. The subscription is billed through Apple, but you can use the account on any device."
+    },
+    {
+      "q": "How is this different from the regular Plus VIP?",
+      "a": "The features and price are the same. Only the billing route differs."
+    },
+    {
+      "q": "Does Codex work?",
+      "a": "Yes, with verification completed by you. 9Router use is not allowed."
+    },
+    {
+      "q": "Apple-billed ChatGPT Plus ka matlab kya hai?",
+      "a": "Subscription Apple ke zariye pay hoti hai, lekin aap kisi bhi device par use kar sakte hain. Rs. 3,000, private account. Email na badlein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "chatgpt plus apple billing pakistan",
+      "chatgpt plus private account buy"
+    ],
+    "Compare": [
+      "chatgpt plus apple vs web billing",
+      "chatgpt plus vip vs apple"
+    ],
+    "How-to": [
+      "chatgpt plus on iphone pakistan",
+      "chatgpt plus codex verification"
+    ],
+    "Local / Roman Urdu": [
+      "chatgpt plus apple wala",
+      "chatgpt plus kaise lein"
+    ]
+  },
+  "entities": [
+    "OpenAI",
+    "ChatGPT Plus",
+    "Apple",
+    "App Store billing",
+    "Codex",
+    "custom GPTs",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "chatgpt-plus-apple-billed-private-month.webp",
+      "alt": "ChatGPT Plus Apple-billed private account, Rs 3,000"
+    }
+  ],
+  "share": {
+    "title": "ChatGPT Plus, Apple-billed – Rs. 3,000",
+    "description": "Private account, 2FA, Codex usable. Warranty on dead accounts and plan drops.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated Apple-billed ChatGPT Plus account for one month with tested email, password and 2FA, Codex usable with buyer verification, 1-month warranty for dead accounts or plan drops.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "App Store vs Web Billing for AI Subscriptions",
+    "Making Thumbnails with ChatGPT Image Generation",
+    "Five Custom GPTs for Pakistani Small Businesses"
+  ],
+  "howto": {
+    "name": "From Receipt to Plus Badge",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 3,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Credentials",
+        "text": "Receive the tested email, password and 2FA with login steps."
+      },
+      {
+        "name": "Confirm",
+        "text": "Log in and check that Plus is active."
+      },
+      {
+        "name": "Optional",
+        "text": "Move 2FA to your own authenticator and back up the secret at once."
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "id": 148,
+  "name": "MiniMax Voice Redeem – 100K Credits (Multi-User)",
+  "brand": "MiniMax",
+  "brand_owner": "",
+  "group": "minimax-voice",
+  "category": "ai-voice-music",
+  "hub_name": "MiniMax Voice",
+  "hub_slug": "minimax-voice",
+  "price_pkr": 700,
+  "availability": "InStock",
+  "sku": "MMX-VOICE-100K",
+  "slug": "minimax-voice-100k-credits-team-sharing",
+  "seo_title": "MiniMax Voice 100K Credits – Rs. 700 | Shareable Team Code",
+  "meta_description": "100,000 AI voice credits for Rs. 700 on a partner platform with MiniMax and ElevenLabs models, plus CapCut voices. Multi-user, unlimited devices.",
+  "h1": "Voice Credits a Whole Team Can Share",
+  "subheadline": "The cheapest voice pack, usable by several people on any number of devices.",
+  "one_line_answer": "The MiniMax Voice 100K code costs Rs. 700 at AI Digital Tools. It adds 100,000 credits on a partner voice platform with MiniMax and ElevenLabs models, plus bonus CapCut voices, and supports multiple users and unlimited devices. Expiry and warranty terms are confirmed on WhatsApp before payment.",
+  "spec": {
+    "Price": "Rs. 700",
+    "Duration": "100,000 credits (validity confirmed on WhatsApp)",
+    "Warranty": "Confirmed on WhatsApp before payment",
+    "Type": "Single-use code, partner platform (multi-user)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Small Studios Share Everything",
+      "paragraphs": [
+        "A two-person YouTube team or a classroom project needs one pool of credits, not separate accounts. This code supports multi-user sharing on unlimited devices, and it's the lowest entry price in the voice range."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Inside the Portal",
+      "intro": "",
+      "items": [
+        {
+          "label": "MiniMax voices",
+          "text": "for expressive narration."
+        },
+        {
+          "label": "ElevenLabs voices",
+          "text": "on the same credits."
+        },
+        {
+          "label": "Bonus CapCut voices",
+          "text": "hosted on the platform."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Confirm First",
+      "intro": "",
+      "items": [
+        "Ask for this batch's expiry and warranty terms before paying.",
+        "It redeems on a partner platform, not on minimax.io or elevenlabs.io.",
+        "Single-use: check which account you're signed into."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Redeem",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Confirm terms — Agree expiry and warranty on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Redeem — Apply the code in the partner portal.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Download MP3/WAV files right away."
+      ]
+    }
+  ],
+  "faq_heading": "100K Code FAQ",
+  "faqs": [
+    {
+      "q": "How much is the MiniMax 100K voice code?",
+      "a": "Rs. 700 at AI Digital Tools."
+    },
+    {
+      "q": "Can my team share it?",
+      "a": "Yes. Multi-user sharing and unlimited devices are supported."
+    },
+    {
+      "q": "Do the credits expire?",
+      "a": "Validity is confirmed on WhatsApp for each batch before you pay."
+    },
+    {
+      "q": "Which voices can I use?",
+      "a": "MiniMax and ElevenLabs models, plus bonus CapCut voices."
+    },
+    {
+      "q": "MiniMax 100K team ke liye?",
+      "a": "Rs. 700, kai log ek saath use kar sakte hain. Terms pehle WhatsApp par confirm karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "minimax voice credits price",
+      "minimax audio pakistan"
+    ],
+    "Compare": [
+      "minimax vs elevenlabs",
+      "minimax credits vs elevenlabs code"
+    ],
+    "How-to": [
+      "redeem minimax voice code",
+      "ai voice for urdu content"
+    ],
+    "Local / Roman Urdu": [
+      "minimax awaz credits",
+      "ai voice sasta"
+    ]
+  },
+  "entities": [
+    "MiniMax",
+    "ElevenLabs",
+    "CapCut",
+    "text-to-speech",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "minimax-voice-100k-credits-team-sharing.webp",
+      "alt": "MiniMax Voice Redeem – 100K Credits (Multi-User), Rs 700"
+    }
+  ],
+  "share": {
+    "title": "MiniMax 100K voice – Rs. 700",
+    "description": "Team-shareable, any device.",
+    "type": "product"
+  },
+  "schema_description": "100,000-credit single-use code on a partner voice platform with MiniMax and ElevenLabs models, multi-user, terms confirmed before purchase.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Sharing AI Tools Across a Small Team",
+    "MiniMax vs ElevenLabs Voices",
+    "Free CapCut Voices vs Paid AI Voices"
+  ],
+  "howto": {
+    "name": "Redeem",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Confirm terms",
+        "text": "Agree expiry and warranty on WhatsApp."
+      },
+      {
+        "name": "Redeem",
+        "text": "Apply the code in the partner portal."
+      }
+    ]
+  }
+}

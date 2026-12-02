@@ -1,0 +1,183 @@
+{
+  "id": 201,
+  "name": "Windows 10/11 Pro Key – Phone Activation (CID)",
+  "brand": "Windows",
+  "brand_owner": "",
+  "group": "windows",
+  "category": "software-cloud",
+  "hub_name": "Windows",
+  "hub_slug": "windows",
+  "price_pkr": 1500,
+  "availability": "InStock",
+  "sku": "WIN-PRO-CID",
+  "slug": "windows-pro-key-phone-activation-cid",
+  "seo_title": "Windows 10/11 Pro Key – Rs. 1,500 | Phone Activation via CID",
+  "meta_description": "A Windows 10/11 Pro key activated through Windows' by-phone method with an automated Confirmation ID bot. 1 PC, 1-month warranty. Rs. 1,500.",
+  "h1": "A Long-Life Pro Key, Activated by Confirmation ID",
+  "subheadline": "Uses Windows' phone-activation route, guided by an automated CID bot, so you never make a call.",
+  "one_line_answer": "The Windows 10/11 Pro phone-activation key costs Rs. 1,500 at AI Digital Tools. It's a 25-character key for 1 PC activated through Windows' by-phone method, where you paste your Installation ID into an automated bot to get a Confirmation ID. It has a 1-month activation and key-storage warranty (ask whether extended cover applies to the current batch).",
+  "spec": {
+    "Price": "Rs. 1,500",
+    "Duration": "Permanent activation (1 PC)",
+    "Warranty": "1-month activation + key storage (ask about extended cover)",
+    "Type": "25-character key (by-phone CID activation)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why Phone Activation?",
+      "paragraphs": [
+        "Some keys activate through Windows' phone route instead of online. It looks technical, but it isn't: you copy an Installation ID, paste it into an automated bot, and paste back the Confirmation ID it returns."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Online vs Phone Key",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "Online key",
+        "Phone (CID) key"
+      ],
+      "rows": [
+        [
+          "Activation",
+          "Settings, instant",
+          "Installation ID → CID bot"
+        ],
+        [
+          "Warranty",
+          "7 days",
+          "1 month (+ ask about extended)"
+        ],
+        [
+          "Price",
+          "Rs. 1,500",
+          "Rs. 1,500"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Activate",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Get Installation ID — Follow the private walkthrough.",
+          "what": ""
+        },
+        {
+          "when": "Use the bot — Paste it and receive your Confirmation ID.",
+          "what": ""
+        },
+        {
+          "when": "Confirm — Enter the CID to finish.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "1 PC only.",
+        "Ask about extended 1-year cover before ordering."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Windows CID Key FAQ",
+  "faqs": [
+    {
+      "q": "How much is the phone-activation Windows key?",
+      "a": "Rs. 1,500 at AI Digital Tools for 1 PC."
+    },
+    {
+      "q": "Do I have to call Microsoft?",
+      "a": "No. An automated bot gives you the Confirmation ID."
+    },
+    {
+      "q": "What warranty do I get?",
+      "a": "1 month on activation and key storage. Ask if extended cover applies."
+    },
+    {
+      "q": "Which is better, online or phone?",
+      "a": "Both activate Pro. The phone key has a longer warranty."
+    },
+    {
+      "q": "CID activation kya hai?",
+      "a": "Installation ID bot ko dein, Confirmation ID wapas aata hai. Call nahi karni."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "windows 11 pro key price pakistan",
+      "windows 10 pro key"
+    ],
+    "Compare": [
+      "windows retail vs oem key",
+      "online vs phone activation"
+    ],
+    "How-to": [
+      "activate windows 11 pro",
+      "upgrade windows home to pro"
+    ],
+    "Local / Roman Urdu": [
+      "windows key sasta",
+      "windows activate kaise karein"
+    ]
+  },
+  "entities": [
+    "Windows 11 Pro",
+    "Windows 10 Pro",
+    "phone activation",
+    "Confirmation ID"
+  ],
+  "images": [
+    {
+      "file": "windows-pro-key-phone-activation-cid.webp",
+      "alt": "Windows 10/11 Pro Key – Phone Activation (CID), Rs 1,500"
+    }
+  ],
+  "share": {
+    "title": "Windows Pro CID key – Rs. 1,500",
+    "description": "Phone activation, no call.",
+    "type": "product"
+  },
+  "schema_description": "Windows 10/11 Pro key for by-phone CID activation on 1 PC with a 1-month activation warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Windows Phone Activation Explained",
+    "Installation ID and Confirmation ID",
+    "Online vs Phone Windows Keys"
+  ],
+  "howto": {
+    "name": "Activate",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Get Installation ID",
+        "text": "Follow the private walkthrough."
+      },
+      {
+        "name": "Use the bot",
+        "text": "Paste it and receive your Confirmation ID."
+      },
+      {
+        "name": "Confirm",
+        "text": "Enter the CID to finish."
+      }
+    ]
+  }
+}

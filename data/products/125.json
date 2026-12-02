@@ -1,0 +1,258 @@
+{
+  "id": 125,
+  "name": "Kahoot!+ Gold – 7 Days, Up to 200 Participants",
+  "brand": "Kahoot!",
+  "brand_owner": "",
+  "group": "kahoot",
+  "category": "online-learning",
+  "hub_name": "Kahoot!",
+  "hub_slug": "kahoot",
+  "price_pkr": 650,
+  "availability": "InStock",
+  "sku": "KHT-GOLD-7D",
+  "slug": "kahoot-gold-200-players-one-week",
+  "seo_title": "Kahoot!+ Gold for 200 Players – One Week, Rs. 650",
+  "meta_description": "Orientation week, a society trivia night, a staff training day: host live quizzes for up to 200 players with AI quiz creation and reports. Rs. 650 for 7 days.",
+  "h1": "Fill the Auditorium. Run the Quiz. Rs. 650 for the Week.",
+  "subheadline": "A week of Kahoot!+ Gold hosting for events too big for the free 10-player limit.",
+  "one_line_answer": "Kahoot!+ Gold for 7 days costs Rs. 650 and comes as a ready host account (email and password) that runs live games for up to 200 participants, with AI quiz generation, advanced question types and downloadable reports, plus a 7-day warranty.",
+  "spec": {
+    "Price": "Rs. 650 (about Rs. 93 a day, or Rs. 3.25 per seat at 200 players)",
+    "Duration": "7 days",
+    "Warranty": "7 days · active Gold access",
+    "Type": "Ready host account prepared for you · email + password · up to 200 live players per game",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The Society Head's Problem",
+      "paragraphs": [
+        "You booked the hall for orientation, 180 freshers are coming, and the quiz is the icebreaker everyone remembers. Then you discover the free Kahoot! plan stops at 10 players. Nobody wants to explain that from the stage. This one-week Gold pass is built for exactly that moment. Host up to 200 people in a single game, let the AI turn your slides into questions, and download the scoreboard for the prize ceremony."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Seven Days, Planned Around One Big Event",
+      "intro": "",
+      "items": [
+        {
+          "label": "Day 1",
+          "text": "Log in and use the AI generator to turn your topic, notes or slides into a draft quiz."
+        },
+        {
+          "label": "Day 2–3",
+          "text": "Add sliders, puzzles and polls so it isn't just multiple choice."
+        },
+        {
+          "label": "Day 4",
+          "text": "Run a test game with 3 or 4 phones and check the projector and sound."
+        },
+        {
+          "label": "Day 5",
+          "text": "Event day. Host the live game for up to 200 players, in teams or solo."
+        },
+        {
+          "label": "Day 6–7",
+          "text": "Download reports, share results and save your questions on your PC."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Free Kahoot! vs This Week of Gold",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "Free plan",
+        "Gold, 7 days"
+      ],
+      "rows": [
+        [
+          "Players per game",
+          "10",
+          "Up to 200"
+        ],
+        [
+          "AI quiz generator",
+          "No",
+          "Yes"
+        ],
+        [
+          "Sliders, puzzles, polls, team mode",
+          "Limited",
+          "Yes"
+        ],
+        [
+          "Detailed reports to download",
+          "Basic summary",
+          "Full reports"
+        ],
+        [
+          "Cost",
+          "Free",
+          "Rs. 650 once"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Booking Your Quiz Pass",
+      "intro": "Order a day or two before the event so you have time to build the quiz.",
+      "items": [
+        {
+          "when": "Step 1 — Place the order and pay Rs. 650 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast.",
+          "what": ""
+        },
+        {
+          "when": "Step 2 — Send your receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Step 3 — Receive the host account's email and password.",
+          "what": ""
+        },
+        {
+          "when": "Step 4 — Sign in, build or generate your quiz and start hosting.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Three Things You Must Not Touch",
+      "intro": "Changing any of these ends the 7-day warranty immediately. Leave them alone and the warranty covers working Gold access, with up to 200 participants, for the full week.",
+      "items": [
+        "The account email.",
+        "The account password.",
+        "The billing settings."
+      ],
+      "note": ""
+    },
+    {
+      "type": "myths",
+      "heading": "Quiz-Night Myths",
+      "intro": "",
+      "items": [
+        {
+          "myth": "Players need to buy something too.",
+          "fact": "Only the host needs Gold. Players join with a game PIN on their phones."
+        },
+        {
+          "myth": "My results stay on the account forever.",
+          "fact": "This is a 7-day account. Download your reports and save your questions before day 7 ends."
+        },
+        {
+          "myth": "200 people will crash the game.",
+          "fact": "Gold allows up to 200 players. The real risk is weak hall Wi-Fi, so test it beforehand or ask players to use mobile data."
+        }
+      ]
+    },
+    {
+      "type": "fit",
+      "heading": "Who Gets the Most From a Single Week",
+      "intro": "",
+      "yes": [
+        "University societies running trivia nights or orientation",
+        "Teachers revising a large O/A-Level or MDCAT batch",
+        "HR teams hosting a townhall or onboarding day",
+        "Study groups making AI flashcards before finals"
+      ],
+      "no": [
+        "Teachers who quiz every week of the term, who will pay less per day on a longer plan",
+        "Anyone expecting to keep results on the account after the week ends"
+      ]
+    }
+  ],
+  "faq_heading": "Event Organisers Ask Us",
+  "faqs": [
+    {
+      "q": "How much is Kahoot!+ Gold for one week?",
+      "a": "Rs. 650 at AI Digital Tools for a 7-day host account that runs games for up to 200 players, with a 7-day warranty."
+    },
+    {
+      "q": "Can I make a quiz from my lecture slides?",
+      "a": "Yes. The AI quiz and content generator can turn topics, notes, uploaded files or slides into quizzes, flashcards and practice tests."
+    },
+    {
+      "q": "Do my students need accounts?",
+      "a": "No. Players join your live game with the PIN shown on screen. Only you, the host, sign in to the Gold account."
+    },
+    {
+      "q": "What happens to my scores after 7 days?",
+      "a": "Access ends with the week. Download your reports and participant spreadsheets after each game so you keep a permanent copy."
+    },
+    {
+      "q": "200 logon wala Kahoot quiz kaise chalayein?",
+      "a": "Rs. 650 EasyPaisa ya JazzCash se bhejein, receipt WhatsApp karein aur host login le lein. Email, password ya billing settings na badlein, warna 7 din ki warranty khatam ho jayegi."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "kahoot gold price pakistan",
+      "kahoot 200 players buy"
+    ],
+    "Compare": [
+      "kahoot free vs gold",
+      "kahoot vs mentimeter for classroom"
+    ],
+    "How-to": [
+      "how to host kahoot for 200 students",
+      "how to make kahoot quiz with ai"
+    ],
+    "Local / Roman Urdu": [
+      "kahoot premium kaise lein",
+      "kahoot quiz zyada players ke liye"
+    ]
+  },
+  "entities": [
+    "Kahoot! ASA",
+    "Kahoot!+ Gold",
+    "AI quiz generator",
+    "Live game PIN",
+    "Reports",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "kahoot-gold-200-players-one-week.webp",
+      "alt": "Kahoot!+ Gold quiz on a hall projector with 200 players, one week for Rs 650"
+    }
+  ],
+  "share": {
+    "title": "Kahoot!+ Gold for 200 players – Rs. 650 a week",
+    "description": "AI quiz creation, sliders, team mode and full reports. 7-day warranty, pay by JazzCash.",
+    "type": "product"
+  },
+  "schema_description": "Seven-day ready Kahoot!+ Gold host account for live games with up to 200 participants, AI quiz generation and downloadable reports, with a 7-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "How to Run a 200-Player Orientation Quiz Without the Wi-Fi Dying",
+    "15 Kahoot Question Ideas for MDCAT Revision Week",
+    "Sliders, Puzzles and Polls: Getting Past Plain Multiple Choice"
+  ],
+  "howto": {
+    "name": "Booking Your Quiz Pass",
+    "steps": [
+      {
+        "name": "Step 1",
+        "text": "Place the order and pay Rs. 650 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast."
+      },
+      {
+        "name": "Step 2",
+        "text": "Send your receipt on WhatsApp."
+      },
+      {
+        "name": "Step 3",
+        "text": "Receive the host account's email and password."
+      },
+      {
+        "name": "Step 4",
+        "text": "Sign in, build or generate your quiz and start hosting."
+      }
+    ]
+  }
+}

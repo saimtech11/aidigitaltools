@@ -1,0 +1,166 @@
+{
+  "id": 139,
+  "name": "LinkedIn Premium Career – 3 Months (Promo Link)",
+  "brand": "LinkedIn",
+  "brand_owner": "",
+  "group": "linkedin-premium",
+  "category": "online-learning",
+  "hub_name": "LinkedIn Premium",
+  "hub_slug": "linkedin-premium",
+  "price_pkr": 650,
+  "availability": "InStock",
+  "sku": "LI-CAREER-3M",
+  "slug": "linkedin-premium-career-3-month-promo-link",
+  "seo_title": "LinkedIn Premium Career 3 Months – Rs. 650 | Promo Link",
+  "meta_description": "A 3-month LinkedIn Premium Career promo link for your own account: InMail, who viewed you and job insights. Own card for $0 check. No warranty. Rs. 650.",
+  "h1": "Three Months of Premium for Your Job Hunt",
+  "subheadline": "A self-activation promo link on your own LinkedIn. It's cheap because the eligibility rules are strict.",
+  "one_line_answer": "The LinkedIn Premium Career promo link costs Rs. 650 at AI Digital Tools. It activates 3 months of Premium Career on your own eligible LinkedIn account with no password shared. You add your own online card for a $0 check. It's sold without warranty and is non-refundable.",
+  "spec": {
+    "Price": "Rs. 650",
+    "Duration": "3 months",
+    "Warranty": "No warranty (non-refundable)",
+    "Type": "Self-activation promo link on your own account (own card for $0 check)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Job Hunting Is a Numbers Game",
+      "paragraphs": [
+        "Applying abroad or switching industries means reaching recruiters you aren't connected to. Premium Career gives 5 InMails a month, shows who viewed your profile, and adds applicant insights. That's three months of leverage for Rs. 650."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Check Eligibility First",
+      "intro": "**Eligible if**",
+      "items": [
+        "✅ Your LinkedIn account is at least 1 month old",
+        "✅ You've never had Premium or a Premium trial",
+        "✅ You have an online card (SadaPay, NayaPay, Payoneer or a bank Visa/Mastercard)",
+        "❌ You've used Premium or a trial before",
+        "❌ You have no card for the $0 check"
+      ],
+      "note": "**Not eligible if**"
+    },
+    {
+      "type": "timeline",
+      "heading": "Activate",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 650 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Open link — Open it while signed in to your LinkedIn.",
+          "what": ""
+        },
+        {
+          "when": "$0 check — Attach your card to complete verification.",
+          "what": ""
+        },
+        {
+          "when": "Cancel renewal — Turn off auto-renewal in LinkedIn billing.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "No Warranty",
+      "paragraphs": [
+        "This is a heavily discounted promo link that depends on your eligibility and card, so it's non-refundable. Check every condition before ordering."
+      ]
+    }
+  ],
+  "faq_heading": "LinkedIn Promo FAQ",
+  "faqs": [
+    {
+      "q": "How much is LinkedIn Premium Career for 3 months?",
+      "a": "Rs. 650 at AI Digital Tools via a promo link on your own account."
+    },
+    {
+      "q": "Do I need a card?",
+      "a": "Yes, your own online card for LinkedIn's $0 verification."
+    },
+    {
+      "q": "Who is eligible?",
+      "a": "Accounts at least 1 month old that have never used Premium or a trial."
+    },
+    {
+      "q": "Is there a warranty?",
+      "a": "No. It's non-refundable, so check eligibility first."
+    },
+    {
+      "q": "LinkedIn Premium sasta kaise?",
+      "a": "Rs. 650 ka promo link, apna card lagana hoga, pehle kabhi Premium na liya ho."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "linkedin premium price pakistan",
+      "linkedin premium career 3 months"
+    ],
+    "Compare": [
+      "linkedin premium career vs business",
+      "is linkedin premium worth it"
+    ],
+    "How-to": [
+      "linkedin inmail tips",
+      "cancel linkedin premium renewal"
+    ],
+    "Local / Roman Urdu": [
+      "linkedin premium sasta",
+      "linkedin premium kaise lein"
+    ]
+  },
+  "entities": [
+    "LinkedIn",
+    "LinkedIn Premium Career",
+    "InMail",
+    "job search",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "linkedin-premium-career-3-month-promo-link.webp",
+      "alt": "LinkedIn Premium Career – 3 Months (Promo Link), Rs 650"
+    }
+  ],
+  "share": {
+    "title": "LinkedIn Premium Career – Rs. 650",
+    "description": "3 months, promo link, own card.",
+    "type": "product"
+  },
+  "schema_description": "Three-month LinkedIn Premium Career self-activation promo link for eligible accounts, buyer's own card required, no warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Writing InMails Recruiters Answer",
+    "Applying for Remote Jobs From Pakistan",
+    "Is LinkedIn Premium Worth It?"
+  ],
+  "howto": {
+    "name": "Activate",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 650 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Open link",
+        "text": "Open it while signed in to your LinkedIn."
+      },
+      {
+        "name": "$0 check",
+        "text": "Attach your card to complete verification."
+      },
+      {
+        "name": "Cancel renewal",
+        "text": "Turn off auto-renewal in LinkedIn billing."
+      }
+    ]
+  }
+}

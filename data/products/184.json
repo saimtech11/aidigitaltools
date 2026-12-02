@@ -1,0 +1,167 @@
+{
+  "id": 184,
+  "name": "Skillshare Membership – 30 Days",
+  "brand": "Skillshare",
+  "brand_owner": "Skillshare, Inc",
+  "group": "skillshare",
+  "category": "online-learning",
+  "hub_name": "Skillshare",
+  "hub_slug": "skillshare",
+  "price_pkr": 1100,
+  "availability": "InStock",
+  "sku": "SKSH-30D",
+  "slug": "skillshare-membership-30-days-creative-skills",
+  "seo_title": "Skillshare 30 Days – Rs. 1,100 | Design, Editing & Freelance",
+  "meta_description": "A month of Skillshare on a private account: classes in graphic design, video editing, illustration and freelancing, with offline downloads. Rs. 1,100.",
+  "h1": "Pick One Skill and Learn It This Month",
+  "subheadline": "Unlimited creative classes on web and mobile for 30 days.",
+  "one_line_answer": "Skillshare for 30 days costs Rs. 1,100 at AI Digital Tools. It's a dedicated ready account on web, iOS and Android with unlimited classes, learning paths, projects and offline downloads, and a 30-day warranty (the exact end date may vary by a few days).",
+  "spec": {
+    "Price": "Rs. 1,100",
+    "Duration": "30 days (± a few days)",
+    "Warranty": "30 days",
+    "Type": "Dedicated ready account (web, iOS, Android)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "A Focused Month Beats a Forgotten Year",
+      "paragraphs": [
+        "Long subscriptions often go unused. Pick one skill (Premiere Pro, logo design, Procreate illustration or freelance pricing), follow a learning path for 30 days, and finish with a portfolio project."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Popular for Pakistani Freelancers",
+      "intro": "",
+      "items": [
+        {
+          "label": "Graphic design and branding",
+          "text": "for Fiverr gigs."
+        },
+        {
+          "label": "Premiere Pro and After Effects",
+          "text": "for video editing work."
+        },
+        {
+          "label": "UI/UX and illustration",
+          "text": "for portfolio pieces."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Learning",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,100 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your login.",
+          "what": ""
+        },
+        {
+          "when": "Choose a path — Pick one learning path and a project.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the email, password or billing.",
+        "Download class resources before the month ends."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Skillshare FAQ",
+  "faqs": [
+    {
+      "q": "How much is Skillshare for a month in Pakistan?",
+      "a": "Rs. 1,100 at AI Digital Tools."
+    },
+    {
+      "q": "Can I download classes?",
+      "a": "Yes, offline on the mobile apps."
+    },
+    {
+      "q": "Is it exactly 30 days?",
+      "a": "Around 30. The end date can vary by a few days."
+    },
+    {
+      "q": "Do I get certificates?",
+      "a": "Skillshare offers completion badges and certificates."
+    },
+    {
+      "q": "Skillshare sasta?",
+      "a": "Rs. 1,100 mahina, design aur editing classes."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "skillshare price pakistan",
+      "skillshare membership"
+    ],
+    "Compare": [
+      "skillshare vs udemy",
+      "skillshare vs coursera"
+    ],
+    "How-to": [
+      "skillshare learning paths",
+      "best skillshare classes design"
+    ],
+    "Local / Roman Urdu": [
+      "skillshare sasta",
+      "online course sasta"
+    ]
+  },
+  "entities": [
+    "Skillshare",
+    "online classes",
+    "graphic design",
+    "video editing",
+    "freelancing"
+  ],
+  "images": [
+    {
+      "file": "skillshare-membership-30-days-creative-skills.webp",
+      "alt": "Skillshare Membership – 30 Days, Rs 1,100"
+    }
+  ],
+  "share": {
+    "title": "Skillshare 30 days – Rs. 1,100",
+    "description": "Unlimited creative classes.",
+    "type": "product"
+  },
+  "schema_description": "Thirty-day Skillshare ready account with unlimited classes and a 30-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Best Skillshare Classes for Fiverr Sellers",
+    "Skillshare vs Udemy",
+    "Finishing an Online Course in 30 Days"
+  ],
+  "howto": {
+    "name": "Start Learning",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,100 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your login."
+      },
+      {
+        "name": "Choose a path",
+        "text": "Pick one learning path and a project."
+      }
+    ]
+  }
+}

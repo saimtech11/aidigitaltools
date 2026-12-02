@@ -1,0 +1,61 @@
+---
+import type { Section } from '../../content.config';
+import { inline } from '../../lib/inline';
+
+interface Props {
+  section: Section;
+}
+const { section } = Astro.props;
+type Block = { kind: string; text?: string; items?: string[]; head?: string[]; rows?: string[][] };
+const blocks = (section.blocks ?? []) as Block[];
+---
+
+<h2>{section.heading}</h2>
+{
+  blocks.map((block) => {
+    if (block.kind === 'p') return <p class="prose" set:html={inline(block.text ?? '')} />;
+    if (block.kind === 'ul')
+      return (
+        <ul class="mylist">
+          {block.items?.map((item) => <li set:html={inline(item)} />)}
+        </ul>
+      );
+    if (block.kind === 'ol')
+      return (
+        <ol class="mylist">
+          {block.items?.map((item) => <li set:html={inline(item)} />)}
+        </ol>
+      );
+    if (block.kind === 'table')
+      return (
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>{block.head?.map((cell) => <th scope="col" set:html={inline(cell)} />)}</tr>
+            </thead>
+            <tbody>
+              {block.rows?.map((row) => (
+                <tr>
+                  {row.map((cell, i) => (i === 0 ? <th scope="row" set:html={inline(cell)} /> : <td set:html={inline(cell)} />))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
+    return null;
+  })
+}
+
+<style>
+  .prose {
+    max-width: var(--measure);
+  }
+
+  .mylist {
+    max-width: var(--measure);
+    padding-left: var(--s-5);
+    display: grid;
+    gap: var(--s-2);
+  }
+</style>

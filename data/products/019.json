@@ -1,0 +1,198 @@
+{
+  "id": 19,
+  "name": "ChatGPT Go – 3 Months Private Account",
+  "brand": "ChatGPT",
+  "brand_owner": "",
+  "group": "chatgpt",
+  "category": "ai-chat-assistants",
+  "hub_name": "ChatGPT",
+  "hub_slug": "chatgpt",
+  "price_pkr": 3000,
+  "availability": "InStock",
+  "sku": "GPT-GO-3M",
+  "slug": "chatgpt-go-quarterly-semester-plan",
+  "seo_title": "ChatGPT Go 3 Months – Rs. 3,000 | About Rs. 1,000/Month",
+  "meta_description": "A full semester of ChatGPT Go on one private login: about Rs. 1,000 a month, no monthly switching. Email, password and 2FA included. 2-month warranty.",
+  "h1": "One Login for the Whole Semester",
+  "subheadline": "Three months of ChatGPT Go, paid once, so your chat history and study threads stay in one place.",
+  "one_line_answer": "ChatGPT Go for 3 months costs Rs. 3,000 at AI Digital Tools, about Rs. 1,000 a month. It is a dedicated private account with email, password and 2FA, and a 2-month warranty from delivery.",
+  "spec": {
+    "Price": "Rs. 3,000 (≈ Rs. 1,000 a month)",
+    "Duration": "3 months",
+    "Warranty": "2 months from delivery",
+    "Type": "Dedicated private account · email, password + 2FA",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Monthly vs Quarterly",
+      "intro": "",
+      "note": "You save about Rs. 1,350 and keep one continuous chat history.",
+      "head": [
+        "",
+        "Go 1 month ×3",
+        "Go 3 months"
+      ],
+      "rows": [
+        [
+          "Total",
+          "Rs. 4,350",
+          "Rs. 3,000"
+        ],
+        [
+          "Account switches",
+          "Up to 3",
+          "None"
+        ],
+        [
+          "Warranty",
+          "28 days each",
+          "2 months"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Why Continuity Matters for Studying",
+      "paragraphs": [
+        "Your best ChatGPT threads build up over weeks: the one where it knows your thesis topic, the one with your exam-prep flashcards, the one that understands your coding project. Switching accounts every month wipes that context. A three-month plan keeps everything in one place from the first lecture to the final exam."
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start the Semester",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 3,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get the email, password, 2FA key and OTP instructions privately.",
+          "what": ""
+        },
+        {
+          "when": "Optional — Update the 2FA or password yourself, and back up recovery codes first.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "The 2-Month Warranty",
+      "paragraphs": [
+        "Active Go access is covered for two months from delivery. You're free to change the 2FA or password, but lockouts or errors from your own changes aren't covered. Attaching 9Router to Codex is forbidden, and if detected, the warranty ends on all your purchased accounts."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Keep These in Mind",
+      "intro": "",
+      "items": [
+        "Never change the linked email address.",
+        "No 9Router, ever.",
+        "Back up recovery codes if you change 2FA.",
+        "Save essays and code locally too."
+      ],
+      "note": ""
+    },
+    {
+      "type": "fit",
+      "heading": "Right Plan?",
+      "intro": "",
+      "yes": [
+        "University and college students for a full term",
+        "Anyone who uses ChatGPT daily but doesn't need Plus"
+      ],
+      "no": [
+        "You want warranty for all 3 months. This plan covers 2"
+      ]
+    }
+  ],
+  "faq_heading": "3-Month Go FAQ",
+  "faqs": [
+    {
+      "q": "How much is ChatGPT Go for 3 months?",
+      "a": "Rs. 3,000 at AI Digital Tools, roughly Rs. 1,000 a month, on a private account with a 2-month warranty."
+    },
+    {
+      "q": "Why is the warranty 2 months and not 3?",
+      "a": "That's how this quarterly package is structured: active access is covered for 2 months from delivery."
+    },
+    {
+      "q": "Can I set up my own 2FA?",
+      "a": "Yes, but do it carefully. Errors during your own 2FA or password changes aren't covered."
+    },
+    {
+      "q": "What voids the warranty?",
+      "a": "Using 9Router with Codex (which voids all your accounts' warranties), changing the email, or lockouts from your own changes."
+    },
+    {
+      "q": "ChatGPT Go 3 mahine ka kitna bachata hai?",
+      "a": "Takreeban Rs. 1,350 ki bachat aur ek hi account poore semester. Rs. 3,000 bhejein. Email na badlein aur 9Router use na karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "chatgpt go 3 months price",
+      "chatgpt go quarterly pakistan"
+    ],
+    "Compare": [
+      "chatgpt go 3 months vs monthly",
+      "chatgpt go vs plus for students"
+    ],
+    "How-to": [
+      "keep chatgpt chat history safe",
+      "chatgpt for university students"
+    ],
+    "Local / Roman Urdu": [
+      "chatgpt go 3 mahine",
+      "chatgpt students ke liye"
+    ]
+  },
+  "entities": [
+    "OpenAI",
+    "ChatGPT Go",
+    "ChatGPT",
+    "two-factor authentication",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "chatgpt-go-quarterly-semester-plan.webp",
+      "alt": "ChatGPT Go 3-month private account, Rs 3,000"
+    }
+  ],
+  "share": {
+    "title": "ChatGPT Go for a semester – Rs. 3,000",
+    "description": "3 months, one private login, about Rs. 1,000 a month.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated private ChatGPT Go account for 3 months with email, password and 2FA and a 2-month warranty from delivery.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Organising ChatGPT Chats for a Whole Semester",
+    "Exam-Prep Workflows with ChatGPT Go",
+    "Why Account Continuity Improves AI Answers"
+  ],
+  "howto": {
+    "name": "Start the Semester",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 3,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get the email, password, 2FA key and OTP instructions privately."
+      },
+      {
+        "name": "Optional",
+        "text": "Update the 2FA or password yourself, and back up recovery codes first."
+      }
+    ]
+  }
+}

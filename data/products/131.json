@@ -1,0 +1,157 @@
+{
+  "id": 131,
+  "name": "Kling AI Starter Account – 65 Credits",
+  "brand": "Kling AI",
+  "brand_owner": "",
+  "group": "kling-ai",
+  "category": "ai-video-image",
+  "hub_name": "Kling AI",
+  "hub_slug": "kling-ai",
+  "price_pkr": 200,
+  "availability": "InStock",
+  "sku": "KLING-START-65",
+  "slug": "kling-ai-starter-65-credits-practice",
+  "seo_title": "Kling AI Starter 65 Credits – Rs. 200 | Practice Account",
+  "meta_description": "A Rs. 200 practice account with 65 Kling AI credits: learn prompts and camera motion before paying for a plan. Free tier, so watermarked.",
+  "h1": "Learn Kling AI for the Price of a Cup of Chai",
+  "subheadline": "65 free-tier credits on a private account, for practising before you pay for a plan.",
+  "one_line_answer": "The Kling AI starter account costs Rs. 200 at AI Digital Tools. It's a dedicated free-tier account preloaded with 65 credits for text-to-video and image-to-video practice, with a 1-month warranty on login access. Paid perks such as no watermark and 1080p aren't included.",
+  "spec": {
+    "Price": "Rs. 200",
+    "Duration": "1 month (65 credits)",
+    "Warranty": "1 month (login access)",
+    "Type": "Dedicated free-tier account with 65 credits",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Your First Prompts Will Be Bad, and That's Fine",
+      "paragraphs": [
+        "Everyone's first AI videos have melting hands and confused camera moves. Practising on Rs. 200 worth of credits means you learn prompt wording and motion cues before spending on a paid plan."
+      ]
+    },
+    {
+      "type": "fit",
+      "heading": "Starter Account Fit",
+      "intro": "",
+      "yes": [
+        "First-time Kling users",
+        "Students learning AI video prompting"
+      ],
+      "no": [
+        "Client work or posting (free tier has a watermark and no 1080p)"
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Practising",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your login.",
+          "what": ""
+        },
+        {
+          "when": "Experiment — Try short text-to-video and image-to-video prompts.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Free tier: watermarked, no 1080p and no commercial rights.",
+        "Don't change the email or security settings.",
+        "Download your clips."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Starter FAQ",
+  "faqs": [
+    {
+      "q": "How much is the Kling starter account?",
+      "a": "Rs. 200 at AI Digital Tools with a 1-month login warranty."
+    },
+    {
+      "q": "Are spent credits refundable?",
+      "a": "No. Credits used on renders can't be refunded."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No. Credential changes void the warranty."
+    },
+    {
+      "q": "Does it remove the watermark?",
+      "a": "No. That needs a Standard, Pro or Premier plan."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "kling ai price pakistan",
+      "kling credits"
+    ],
+    "Compare": [
+      "kling vs runway",
+      "kling vs higgsfield"
+    ],
+    "How-to": [
+      "kling text to video prompts",
+      "kling image to video"
+    ],
+    "Local / Roman Urdu": [
+      "kling ai sasta",
+      "kling kaise use karein"
+    ]
+  },
+  "entities": [
+    "Kling AI",
+    "Kuaishou",
+    "text-to-video",
+    "image-to-video",
+    "AI video"
+  ],
+  "images": [
+    {
+      "file": "kling-ai-starter-65-credits-practice.webp",
+      "alt": "Kling AI Starter Account – 65 Credits, Rs 200"
+    }
+  ],
+  "share": {
+    "title": "Kling starter – Rs. 200",
+    "description": "65 credits to practise prompts.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated free-tier Kling AI account with 65 credits and a 1-month login warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Writing Your First Kling Prompt",
+    "Camera Motion Words That Work in Kling",
+    "Free vs Paid Kling AI"
+  ],
+  "howto": {
+    "name": "Start Practising",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your login."
+      },
+      {
+        "name": "Experiment",
+        "text": "Try short text-to-video and image-to-video prompts."
+      }
+    ]
+  }
+}

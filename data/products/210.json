@@ -1,0 +1,175 @@
+{
+  "id": 210,
+  "name": "Zoom Workplace Pro – 28 Days",
+  "brand": "Zoom",
+  "brand_owner": "",
+  "group": "zoom",
+  "category": "ai-productivity",
+  "hub_name": "Zoom",
+  "hub_slug": "zoom",
+  "price_pkr": 1100,
+  "availability": "InStock",
+  "sku": "ZOOM-PRO-28D",
+  "slug": "zoom-pro-28-days-tutors-5-devices",
+  "seo_title": "Zoom Pro 28 Days – Rs. 1,100 | 30-Hour Meetings, 5 Devices",
+  "meta_description": "Four weeks of Zoom Workplace Pro for tutors and teams: 30-hour meetings, 100 participants, up to 5 logged-in devices. Paid in PKR with no USD card. Rs. 1,100.",
+  "h1": "A Month of Zoom Pro for Online Tutors",
+  "subheadline": "30-hour meetings for up to 100 participants, with no 40-minute limit.",
+  "one_line_answer": "Zoom Workplace Pro for 28 days costs Rs. 1,100 at AI Digital Tools. It gives 30-hour meetings for up to 100 participants. A settings guide is sent after checkout, and the 28-day warranty requires OTP/two-step verification off and an unchanged password.",
+  "spec": {
+    "Price": "Rs. 1,100",
+    "Duration": "28 days",
+    "Warranty": "28 days (OTP off, password unchanged)",
+    "Type": "Active Zoom Workplace Pro package",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why This Plan",
+      "paragraphs": [
+        "Online tutors and academies run back-to-back classes. Zoom Pro removes the 40-minute limit, and this package supports up to 5 logged-in devices after a quick settings change."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Mandatory Two-Step Settings",
+      "intro": "",
+      "items": [
+        "Turn OFF One-Time Password verification.",
+        "Set Device Login Limit to 5 and save.",
+        "Don't change the password or re-enable OTP."
+      ],
+      "note": ""
+    },
+    {
+      "type": "labeled",
+      "heading": "Pro Gives You",
+      "intro": "",
+      "items": [
+        {
+          "label": "30-hour meetings",
+          "text": "with no 40-minute cutoff."
+        },
+        {
+          "label": "100 participants",
+          "text": "per meeting."
+        },
+        {
+          "label": "Cloud features",
+          "text": "included with Pro."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Get Started",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,100 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get the package and settings guide.",
+          "what": ""
+        },
+        {
+          "when": "Adjust settings — Follow the guide straight away.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "Covers Pro status for 28 days if OTP stays off and the password stays unchanged."
+      ]
+    }
+  ],
+  "faq_heading": "Zoom Pro FAQ",
+  "faqs": [
+    {
+      "q": "How much is Zoom Pro for 28 days?",
+      "a": "Rs. 1,100 at AI Digital Tools."
+    },
+    {
+      "q": "Does it remove the 40-minute limit?",
+      "a": "Yes. Meetings can run up to 30 hours."
+    },
+    {
+      "q": "Why turn off OTP?",
+      "a": "The warranty requires it, as the guide explains."
+    },
+    {
+      "q": "How many participants?",
+      "a": "Up to 100."
+    },
+    {
+      "q": "Zoom 40 minute limit kaise khatam?",
+      "a": "Zoom Pro Rs. 1,100 mein 28 din."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "zoom pro price pakistan",
+      "zoom pro monthly"
+    ],
+    "Compare": [
+      "zoom pro vs google meet",
+      "zoom basic vs pro"
+    ],
+    "How-to": [
+      "zoom 40 minute limit",
+      "zoom for online teaching"
+    ],
+    "Local / Roman Urdu": [
+      "zoom pro sasta",
+      "zoom limit khatam"
+    ]
+  },
+  "entities": [
+    "Zoom",
+    "Zoom Workplace Pro",
+    "online classes",
+    "meetings",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "zoom-pro-28-days-tutors-5-devices.webp",
+      "alt": "Zoom Workplace Pro – 28 Days, Rs 1,100"
+    }
+  ],
+  "share": {
+    "title": "Zoom Pro 28 days – Rs. 1,100",
+    "description": "No 40-minute limit.",
+    "type": "product"
+  },
+  "schema_description": "Zoom Workplace Pro for 28 days with 30-hour meetings for 100 participants.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Running Online Classes on Zoom",
+    "Zoom vs Google Meet for Tutors",
+    "Avoiding the Zoom 40-Minute Limit"
+  ],
+  "howto": {
+    "name": "Get Started",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,100 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get the package and settings guide."
+      },
+      {
+        "name": "Adjust settings",
+        "text": "Follow the guide straight away."
+      }
+    ]
+  }
+}

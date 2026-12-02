@@ -1,0 +1,184 @@
+{
+  "id": 196,
+  "name": "TikTok Coins Top-Up – 1,000 Coins (QR Scan)",
+  "brand": "TikTok",
+  "brand_owner": "",
+  "group": "tiktok-coins",
+  "category": "social-growth",
+  "hub_name": "TikTok Coins",
+  "hub_slug": "tiktok-coins",
+  "price_pkr": 5500,
+  "availability": "InStock",
+  "sku": "TT-COINS-1000",
+  "slug": "tiktok-coins-1000-qr-top-up",
+  "seo_title": "TikTok Coins 1,000 – Rs. 5,500 | Save Rs. 1,500",
+  "meta_description": "1,000 TikTok Coins to your own wallet via QR scan for Rs. 5.50 a coin, Rs. 1,500 less than two 500-coin top-ups. No password. Final once credited.",
+  "h1": "1,000 Coins at a Better Rate per Coin",
+  "subheadline": "Coins credited to your own TikTok wallet through the app's QR scanner. No password.",
+  "one_line_answer": "The 1,000 TikTok Coins top-up costs Rs. 5,500 at AI Digital Tools. Coins are credited to your own TikTok wallet when you scan a live QR code with the TikTok app, with no password shared. Delivery is verified with you live, and top-ups are final once credited.",
+  "spec": {
+    "Price": "Rs. 5,500",
+    "Duration": "Permanent wallet balance (1,000 coins)",
+    "Warranty": "Delivery verified live (final once credited)",
+    "Type": "QR-scan top-up to your own account (no password)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why This Pack",
+      "paragraphs": [
+        "Regular LIVE supporters and PK-battle fans go through coins quickly. The 1,000 pack costs Rs. 5.50 a coin, Rs. 1,500 cheaper than buying 500 twice."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What Coins Are For",
+      "intro": "",
+      "items": [
+        {
+          "label": "LIVE gifts",
+          "text": "to creators you enjoy."
+        },
+        {
+          "label": "Gifter badges",
+          "text": "that level up as you support."
+        },
+        {
+          "label": "PK battles",
+          "text": "to back your favourite side."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Be Ready to Scan",
+      "intro": "",
+      "items": [
+        "Live QR codes expire quickly.",
+        "Message support when your phone is in hand.",
+        "After coins arrive, you can remove the temporary web session in TikTok's security settings."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Top Up",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 5,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Get ready — Open TikTok and the QR scanner.",
+          "what": ""
+        },
+        {
+          "when": "Scan — Scan the live code from support.",
+          "what": ""
+        },
+        {
+          "when": "Confirm — Check that 1,000 coins are in your wallet.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Final Sale",
+      "paragraphs": [
+        "Once the coins show in your wallet, the top-up is final and non-refundable. Coins are for gifting; they don't buy views, followers or reach."
+      ]
+    }
+  ],
+  "faq_heading": "TikTok Coins FAQ",
+  "faqs": [
+    {
+      "q": "How much are 1,000 TikTok Coins in Pakistan?",
+      "a": "Rs. 5,500 at AI Digital Tools."
+    },
+    {
+      "q": "Do you need my password?",
+      "a": "No. You scan a QR code in your own TikTok app."
+    },
+    {
+      "q": "How fast is it?",
+      "a": "Coins are credited during a live session while you scan."
+    },
+    {
+      "q": "Can I get a refund?",
+      "a": "No, once coins are credited the top-up is final."
+    },
+    {
+      "q": "TikTok coins kaise lein?",
+      "a": "Rs. 5,500 mein 1,000 coins, QR scan se, password nahi chahiye."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "tiktok coins price pakistan",
+      "1",
+      "000 tiktok coins"
+    ],
+    "Compare": [
+      "tiktok coins in-app vs top-up",
+      "tiktok coin rate"
+    ],
+    "How-to": [
+      "how to gift on tiktok live",
+      "tiktok qr login"
+    ],
+    "Local / Roman Urdu": [
+      "tiktok coins sasta",
+      "tiktok coin kaise khareedein"
+    ]
+  },
+  "entities": [
+    "TikTok",
+    "TikTok Coins",
+    "TikTok LIVE",
+    "gifts",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "tiktok-coins-1000-qr-top-up.webp",
+      "alt": "TikTok Coins Top-Up – 1,000 Coins (QR Scan), Rs 5,500"
+    }
+  ],
+  "share": {
+    "title": "1,000 TikTok Coins – Rs. 5,500",
+    "description": "QR scan, no password.",
+    "type": "product"
+  },
+  "schema_description": "1,000 TikTok Coins credited to the buyer's own wallet via QR scan, final once credited.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "How TikTok LIVE Gifts Work",
+    "Staying Safe When Topping Up Apps",
+    "TikTok Gifter Levels Explained"
+  ],
+  "howto": {
+    "name": "Top Up",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 5,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Get ready",
+        "text": "Open TikTok and the QR scanner."
+      },
+      {
+        "name": "Scan",
+        "text": "Scan the live code from support."
+      },
+      {
+        "name": "Confirm",
+        "text": "Check that 1,000 coins are in your wallet."
+      }
+    ]
+  }
+}

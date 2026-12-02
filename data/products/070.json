@@ -1,0 +1,196 @@
+{
+  "id": 70,
+  "name": "Dreamina Ultra – 67,600 Credits, 1 Month",
+  "brand": "Dreamina",
+  "brand_owner": "",
+  "group": "dreamina",
+  "category": "ai-video-image",
+  "hub_name": "Dreamina",
+  "hub_slug": "dreamina",
+  "price_pkr": 60000,
+  "availability": "InStock",
+  "sku": "DRM-ULTRA-67K-1M",
+  "slug": "dreamina-ultra-67600-credits-all-seedance",
+  "seo_title": "Dreamina Ultra 67,600 Credits – Rs. 60,000 | All Seedance",
+  "meta_description": "The most credits per rupee: 67,600 Dreamina Ultra credits for a month with every Seedance video model. Email login, 3-day warranty. Rs. 60,000.",
+  "h1": "Maximum Credits Per Rupee: Dreamina Ultra",
+  "subheadline": "67,600 credits and every Seedance model, for creators ready to render heavily from day one.",
+  "one_line_answer": "Dreamina Ultra with 67,600 credits for 1 month costs Rs. 60,000 at AI Digital Tools. It is a dedicated email-login account with all Seedance video models, including 2.0 and 2.5, the best credits-per-rupee in the range, with a 3-day warranty from purchase.",
+  "spec": {
+    "Price": "Rs. 60,000 (≈ Rs. 0.89 per credit)",
+    "Duration": "1 month · 67,600 credits",
+    "Warranty": "3 days from purchase",
+    "Type": "Dedicated email-login Ultra account · all Seedance models",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Credits Per Rupee",
+      "intro": "",
+      "note": "Ultra gives the most output for the money.",
+      "head": [
+        "Package",
+        "Rs. per credit"
+      ],
+      "rows": [
+        [
+          "8,600 US",
+          "≈ 1.28"
+        ],
+        [
+          "64,000",
+          "≈ 1.02"
+        ],
+        [
+          "67,600 Ultra",
+          "≈ 0.89"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "For Producers Who Render Immediately",
+      "paragraphs": [
+        "Ultra suits people who already know what they're making: a filmmaker with a shot list, a studio with a client backlog, a channel with scripts ready. Its short 3-day warranty means you should verify and start straight away, and the credits last the full month."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Every Seedance Engine",
+      "intro": "",
+      "items": [
+        {
+          "label": "Seedance 2.0 and 2.5",
+          "text": "Text-to-video and image-to-video."
+        },
+        {
+          "label": "Other supported engines",
+          "text": "All Seedance models are compatible on Ultra."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Rendering",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 60,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Verify — Confirm the login and all 67,600 credits on delivery.",
+          "what": ""
+        },
+        {
+          "when": "Render — Start your queue and download each video as it completes.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "3-Day Warranty",
+      "paragraphs": [
+        "Login and package status are covered for 3 days from purchase. Spent credits aren't refundable. Changing the email or security settings voids cover."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Verify within 3 days.",
+        "Don't change the email, password or billing.",
+        "Download every render locally."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Ultra FAQ",
+  "faqs": [
+    {
+      "q": "How much is Dreamina Ultra?",
+      "a": "Rs. 60,000 at AI Digital Tools for 67,600 credits for one month, with a 3-day warranty."
+    },
+    {
+      "q": "Which models are included?",
+      "a": "All supported Seedance video models, including Seedance 2.0 and 2.5."
+    },
+    {
+      "q": "Is it better value than the 64,000 package?",
+      "a": "Yes, per credit. The 64,000 package has a longer 15-day warranty."
+    },
+    {
+      "q": "What does the warranty cover?",
+      "a": "Login and package status for 3 days from purchase."
+    },
+    {
+      "q": "Dreamina Ultra sabse sasta per credit?",
+      "a": "Haan, 67,600 credits Rs. 60,000 mein. Warranty 3 din, foran check karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "dreamina ultra price",
+      "seedance all models account"
+    ],
+    "Compare": [
+      "dreamina ultra vs 64000",
+      "best value ai video credits"
+    ],
+    "How-to": [
+      "seedance 2.5 tutorial",
+      "ai short film workflow"
+    ],
+    "Local / Roman Urdu": [
+      "dreamina ultra kaise lein",
+      "seedance pakistan"
+    ]
+  },
+  "entities": [
+    "Dreamina",
+    "ByteDance",
+    "Dreamina Ultra",
+    "Seedance 2.0",
+    "Seedance 2.5",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "dreamina-ultra-67600-credits-all-seedance.webp",
+      "alt": "Dreamina Ultra – 67,600 Credits, 1 Month, Rs 60,000"
+    }
+  ],
+  "share": {
+    "title": "Dreamina Ultra – 67,600 credits for Rs. 60,000",
+    "description": "All Seedance models, best value per credit.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated email-login Dreamina Ultra account with 67,600 credits for one month, all Seedance models, 3-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Making an AI Short Film with Seedance",
+    "Calculating the Real Cost per AI Video Clip",
+    "Seedance 2.0 vs 2.5: What Changed"
+  ],
+  "howto": {
+    "name": "Start Rendering",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 60,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Verify",
+        "text": "Confirm the login and all 67,600 credits on delivery."
+      },
+      {
+        "name": "Render",
+        "text": "Start your queue and download each video as it completes."
+      }
+    ]
+  }
+}

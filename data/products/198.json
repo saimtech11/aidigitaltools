@@ -1,0 +1,156 @@
+{
+  "id": 198,
+  "name": "VieON VIP – 30 Days (Own Account)",
+  "brand": "VieON",
+  "brand_owner": "",
+  "group": "vieon",
+  "category": "streaming-entertainment",
+  "hub_name": "VieON",
+  "hub_slug": "vieon",
+  "price_pkr": 750,
+  "availability": "InStock",
+  "sku": "VIEON-VIP-30D",
+  "slug": "vieon-vip-asian-drama-own-account",
+  "seo_title": "VieON VIP 30 Days – Rs. 750 | 100,000+ Hours of Asian Drama",
+  "meta_description": "VieON VIP on your own account for 30 days: simulcast Korean, Chinese, Thai and Japanese dramas, anime and Originals. Rs. 750, 30-day warranty.",
+  "h1": "A Month of Asian Dramas on Your Own VieON Account",
+  "subheadline": "Simulcast K-dramas, C-dramas and Thai series, with VIP added to your own login.",
+  "one_line_answer": "VieON VIP for 30 days costs Rs. 750 at AI Digital Tools. It's applied to your own VieON account and covers 100,000+ hours of Korean, Chinese, Thai, Japanese and Vietnamese dramas, films and anime, with a 30-day warranty. A Vietnam VPN is usually needed from Pakistan.",
+  "spec": {
+    "Price": "Rs. 750",
+    "Duration": "30 days",
+    "Warranty": "30 days",
+    "Type": "VIP upgrade on your own VieON account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Thai Dramas Are Hard to Find Elsewhere",
+      "paragraphs": [
+        "Most streaming services cover K-dramas. Few carry Thai BL series, Vietnamese originals and simulcast C-dramas in one place. VieON does, and VIP removes the paywalls."
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Upgrade",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 750 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Share privately — Send your VieON login.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your password once VIP is active.",
+          "what": ""
+        },
+        {
+          "when": "Watch — Connect a Vietnam VPN if a title is blocked.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Change your password right after activation.",
+        "Use a Vietnam VPN for geo-restricted titles."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "VieON FAQ",
+  "faqs": [
+    {
+      "q": "How much is VieON VIP?",
+      "a": "Rs. 750 for 30 days at AI Digital Tools on your own account."
+    },
+    {
+      "q": "What can I watch?",
+      "a": "Korean, Chinese, Thai, Japanese and Vietnamese dramas, films and anime."
+    },
+    {
+      "q": "Do I need a VPN?",
+      "a": "Usually a Vietnam VPN from Pakistan."
+    },
+    {
+      "q": "Is my account safe?",
+      "a": "Change your password right after activation."
+    },
+    {
+      "q": "Thai drama kahan dekhein?",
+      "a": "VieON VIP Rs. 750 mahina apne account par."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "vieon vip price",
+      "vieon pakistan"
+    ],
+    "Compare": [
+      "vieon vs iqiyi",
+      "vieon vs wetv"
+    ],
+    "How-to": [
+      "vieon vietnam vpn",
+      "watch thai drama online"
+    ],
+    "Local / Roman Urdu": [
+      "thai drama app",
+      "vieon kya hai"
+    ]
+  },
+  "entities": [
+    "VieON",
+    "Asian drama",
+    "Thai drama",
+    "K-drama",
+    "Vietnam"
+  ],
+  "images": [
+    {
+      "file": "vieon-vip-asian-drama-own-account.webp",
+      "alt": "VieON VIP – 30 Days (Own Account), Rs 750"
+    }
+  ],
+  "share": {
+    "title": "VieON VIP – Rs. 750",
+    "description": "Asian dramas on your account.",
+    "type": "product"
+  },
+  "schema_description": "Thirty-day VieON VIP upgrade on the buyer's own account with a 30-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Where to Watch Thai Dramas",
+    "VieON vs iQIYI",
+    "Vietnamese Streaming Apps Explained"
+  ],
+  "howto": {
+    "name": "Upgrade",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 750 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Share privately",
+        "text": "Send your VieON login."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your password once VIP is active."
+      },
+      {
+        "name": "Watch",
+        "text": "Connect a Vietnam VPN if a title is blocked."
+      }
+    ]
+  }
+}

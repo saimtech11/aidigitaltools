@@ -1,0 +1,169 @@
+{
+  "id": 244,
+  "name": "TikTok Video Likes – 1,000 (Link-Only)",
+  "brand": "TikTok",
+  "brand_owner": "",
+  "group": "tiktok-likes",
+  "category": "social-growth",
+  "hub_name": "TikTok Likes",
+  "hub_slug": "tiktok-likes",
+  "price_pkr": 400,
+  "availability": "InStock",
+  "sku": "TT-LIKES-1000",
+  "slug": "tiktok-video-likes-1000",
+  "seo_title": "TikTok Likes 1,000 – Rs. 400 | One Video, Link Only",
+  "meta_description": "1,000 likes on one public TikTok video for Rs. 400. Only the video link is needed, with no password or login. Refill and drop terms confirmed on WhatsApp first.",
+  "h1": "A Four-Figure Like Count",
+  "subheadline": "Link-only delivery to your public TikTok video. No password, no admin access.",
+  "one_line_answer": "The 1,000 TikTok video likes pack costs Rs. 400 at AI Digital Tools (about Rs. 0.40 each). It's delivered to your public TikTok video using only its link, with no password or admin access. Refill and drop terms are confirmed on WhatsApp before payment. Platforms may remove engagement they consider inauthentic.",
+  "spec": {
+    "Price": "Rs. 400",
+    "Duration": "One-time delivery (1,000 video likes)",
+    "Warranty": "Refill/drop terms confirmed on WhatsApp before payment",
+    "Type": "Link-only delivery to your public TikTok video",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "What This Pack Is For",
+      "paragraphs": [
+        "A thousand likes on one video for Rs. 400, a common choice for creators who want a post to look appreciated, not just seen."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Honest Expectations",
+      "intro": "",
+      "items": [
+        {
+          "myth": "These are guaranteed real, active people.",
+          "fact": "We can't guarantee who is behind each account or how active they are."
+        },
+        {
+          "myth": "More numbers mean the algorithm will push you.",
+          "fact": "Counts don't control recommendations. Content and genuine engagement do."
+        },
+        {
+          "myth": "They'll stay forever.",
+          "fact": "TikTok can remove engagement it considers inauthentic, and drops can happen. Ask about refill terms first."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Order",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 400 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Confirm terms — Agree refill/drop terms on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Send link — Share your public TikTok video link only.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Keep your TikTok video public until delivery finishes.",
+        "Don't change the link or handle while the order runs.",
+        "Don't run overlapping orders from other providers.",
+        "Orders can't be redirected once processing starts, so check the link."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "TikTok Video Likes FAQ",
+  "faqs": [
+    {
+      "q": "How much are 1,000 TikTok video likes?",
+      "a": "Rs. 400 at AI Digital Tools."
+    },
+    {
+      "q": "Do you need my password?",
+      "a": "No. Only the public link."
+    },
+    {
+      "q": "Will they drop?",
+      "a": "Drops can happen. Refill terms are confirmed before you pay."
+    },
+    {
+      "q": "Will this boost my reach?",
+      "a": "No guarantee. Reach depends on your content and real engagement."
+    },
+    {
+      "q": "TikTok likes kaise?",
+      "a": "Rs. 400 mein 1,000, sirf link chahiye. Terms pehle WhatsApp par confirm karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "tiktok likes pakistan",
+      "1",
+      "000 tiktok likes"
+    ],
+    "Compare": [
+      "tiktok likes vs views",
+      "organic tiktok engagement"
+    ],
+    "How-to": [
+      "get more tiktok likes",
+      "tiktok engagement rate"
+    ],
+    "Local / Roman Urdu": [
+      "tiktok likes sasta",
+      "tiktok like kaise barhayein"
+    ]
+  },
+  "entities": [
+    "TikTok",
+    "video likes",
+    "social proof",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "tiktok-video-likes-1000.webp",
+      "alt": "TikTok Video Likes – 1,000 (Link-Only), Rs 400"
+    }
+  ],
+  "share": {
+    "title": "1,000 TikTok video likes – Rs. 400",
+    "description": "Link-only, terms confirmed first.",
+    "type": "product"
+  },
+  "schema_description": "Link-only delivery of 1,000 TikTok video likes to a public TikTok video, refill terms confirmed before purchase.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Making TikToks That Get Watched to the End",
+    "How the TikTok For You Page Actually Works",
+    "Posting Times for Pakistani TikTok Audiences"
+  ],
+  "howto": {
+    "name": "Order",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 400 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Confirm terms",
+        "text": "Agree refill/drop terms on WhatsApp."
+      },
+      {
+        "name": "Send link",
+        "text": "Share your public TikTok video link only."
+      }
+    ]
+  }
+}

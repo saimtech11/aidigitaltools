@@ -1,0 +1,163 @@
+{
+  "id": 259,
+  "name": "ALTBalaji (ALTT) – 1 Month",
+  "brand": "ALTBalaji (ALTT)",
+  "brand_owner": "",
+  "group": "altt",
+  "category": "streaming-entertainment",
+  "hub_name": "ALTBalaji (ALTT)",
+  "hub_slug": "altt",
+  "price_pkr": 700,
+  "availability": "InStock",
+  "sku": "ALTT-1M",
+  "slug": "altbalaji-altt-1-month-hindi-web-series",
+  "seo_title": "ALTBalaji (ALTT) 1 Month – Rs. 700 | Hindi Web Series",
+  "meta_description": "A month of ALTT: Hindi original web series, romantic dramas, thrillers and comedy, with no Indian UPI or card needed. Pay in PKR, replacement support. Rs. 700.",
+  "h1": "Hindi Web Series Without an Indian Card",
+  "subheadline": "30 days of ALTBalaji (ALTT), paid in PKR, with replacement support.",
+  "one_line_answer": "ALTBalaji (ALTT) for 1 month costs Rs. 700 at AI Digital Tools. It's a streaming account for 30 days, with profile, device and VPN requirements confirmed on WhatsApp, and replacement support for the full month.",
+  "spec": {
+    "Price": "Rs. 700",
+    "Duration": "1 month (30 days)",
+    "Warranty": "Replacement support for the full term",
+    "Type": "Streaming account (profile/device/VPN rules confirmed on WhatsApp)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Indian Payment Blocks, Solved",
+      "paragraphs": [
+        "ALTT only accepts Indian payment methods, which blocks most viewers in Pakistan. Pay in rupees here and get a month of its Hindi originals."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Before You Order",
+      "intro": "",
+      "items": [
+        "Ask support whether an Indian VPN server helps playback on your ISP.",
+        "Ask about profile and simultaneous-device rules."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Get Started",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Confirm details — Check device, VPN or login rules on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your access and start.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Replacement Support",
+      "paragraphs": [
+        "Replacement support for the whole term: if the account has an issue, it's replaced. Keep your WhatsApp receipt."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the email, password or subscription settings.",
+        "Follow the profile and device rules shared at delivery."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "ALTBalaji (ALTT) FAQ",
+  "faqs": [
+    {
+      "q": "How much is ALTBalaji (ALTT) for a month?",
+      "a": "Rs. 700 at AI Digital Tools."
+    },
+    {
+      "q": "Do I need a VPN?",
+      "a": "Ask support whether an Indian VPN server helps playback on your ISP."
+    },
+    {
+      "q": "What if the account stops working?",
+      "a": "It's replaced during your month."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No."
+    },
+    {
+      "q": "ALTT kaise dekhein?",
+      "a": "ALTBalaji (ALTT) Rs. 700 mahina, PKR mein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "altbalaji price pakistan",
+      "altt subscription"
+    ],
+    "Compare": [
+      "altt vs ullu",
+      "altt vs zee5"
+    ],
+    "How-to": [
+      "altbalaji vpn setup",
+      "streaming in pakistan guide"
+    ],
+    "Local / Roman Urdu": [
+      "altbalaji sasta",
+      "streaming app pakistan"
+    ]
+  },
+  "entities": [
+    "ALTBalaji (ALTT)",
+    "streaming",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "altbalaji-altt-1-month-hindi-web-series.webp",
+      "alt": "ALTBalaji (ALTT) – 1 Month, Rs 700"
+    }
+  ],
+  "share": {
+    "title": "ALTBalaji (ALTT) – Rs. 700",
+    "description": "1 month, replacement support.",
+    "type": "product"
+  },
+  "schema_description": "One-month ALTBalaji (ALTT) streaming account with replacement support.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "What to Watch on ALTBalaji (ALTT)",
+    "Streaming Geo-Restricted Services From Pakistan",
+    "Which Streaming Service Is Worth It?"
+  ],
+  "howto": {
+    "name": "Get Started",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Confirm details",
+        "text": "Check device, VPN or login rules on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your access and start."
+      }
+    ]
+  }
+}

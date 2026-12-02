@@ -1,0 +1,164 @@
+{
+  "id": 213,
+  "name": "Brain.fm Focus & Sleep Audio – 30 Days",
+  "brand": "Brain.fm",
+  "brand_owner": "",
+  "group": "brain-fm",
+  "category": "ai-productivity",
+  "hub_name": "Brain.fm",
+  "hub_slug": "brain-fm",
+  "price_pkr": 700,
+  "availability": "InStock",
+  "sku": "BRAINFM-30D",
+  "slug": "brainfm-focus-music-30-days",
+  "seo_title": "Brain.fm 30 Days – Rs. 700 | Focus & Sleep Music",
+  "meta_description": "A month of Brain.fm's science-based focus and sleep audio on web, desktop and mobile. Designed to cut distraction during deep work. Rs. 700, 30-day warranty.",
+  "h1": "Music Designed to Help You Concentrate",
+  "subheadline": "Functional music for focus, relaxation and sleep on every device.",
+  "one_line_answer": "Brain.fm for 30 days costs Rs. 700 at AI Digital Tools. It's a dedicated ready account on web, desktop, iOS and Android with focus, relax and sleep modes, and a 30-day warranty.",
+  "spec": {
+    "Price": "Rs. 700",
+    "Duration": "30 days",
+    "Warranty": "30 days",
+    "Type": "Dedicated ready account (web, desktop, mobile)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why Brain.fm",
+      "paragraphs": [
+        "Lyrics pull your attention, and silence lets every noise in. Brain.fm's functional music is built to sit in between. A month is enough to see if it helps your study or work sessions."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Modes",
+      "intro": "",
+      "items": [
+        {
+          "label": "Deep Focus",
+          "text": "for study and work."
+        },
+        {
+          "label": "Relax",
+          "text": "for winding down."
+        },
+        {
+          "label": "Sleep",
+          "text": "for night-time."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Log in — On web or the app.",
+          "what": ""
+        },
+        {
+          "when": "Use headphones — Stereo headphones work best.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the email, password or billing."
+      ]
+    }
+  ],
+  "faq_heading": "Brain.fm FAQ",
+  "faqs": [
+    {
+      "q": "How much is Brain.fm for 30 days?",
+      "a": "Rs. 700 at AI Digital Tools."
+    },
+    {
+      "q": "Does it work on phones?",
+      "a": "Yes, iOS and Android."
+    },
+    {
+      "q": "Do I need headphones?",
+      "a": "Stereo headphones are recommended."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No. That voids the warranty."
+    },
+    {
+      "q": "Parhai ke liye music?",
+      "a": "Brain.fm Rs. 700, focus aur neend ke liye."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "brain fm price pakistan",
+      "brain.fm subscription"
+    ],
+    "Compare": [
+      "brain fm vs lofi",
+      "brain fm vs endel"
+    ],
+    "How-to": [
+      "focus music for studying",
+      "brain fm sleep mode"
+    ],
+    "Local / Roman Urdu": [
+      "parhai ke liye music",
+      "focus music app"
+    ]
+  },
+  "entities": [
+    "Brain.fm",
+    "focus music",
+    "deep work",
+    "sleep"
+  ],
+  "images": [
+    {
+      "file": "brainfm-focus-music-30-days.webp",
+      "alt": "Brain.fm Focus & Sleep Audio – 30 Days, Rs 700"
+    }
+  ],
+  "share": {
+    "title": "Brain.fm 30 days – Rs. 700",
+    "description": "Focus and sleep audio.",
+    "type": "product"
+  },
+  "schema_description": "Brain.fm ready account for 30 days with a 30-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Does Focus Music Actually Work?",
+    "Building a Deep Work Routine",
+    "Brain.fm vs Lo-Fi Playlists"
+  ],
+  "howto": {
+    "name": "Start",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Log in",
+        "text": "On web or the app."
+      },
+      {
+        "name": "Use headphones",
+        "text": "Stereo headphones work best."
+      }
+    ]
+  }
+}

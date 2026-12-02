@@ -1,0 +1,147 @@
+{
+  "id": 260,
+  "name": "TikTok Coins – 100 Coins Top-Up",
+  "brand": "TikTok",
+  "brand_owner": "",
+  "group": "tiktok-coins",
+  "category": "social-growth",
+  "hub_name": "TikTok Coins",
+  "hub_slug": "tiktok-coins",
+  "price_pkr": 1000,
+  "availability": "InStock",
+  "sku": "TIKTOK-COINS-100",
+  "slug": "tiktok-coins-100-limited-offer",
+  "seo_title": "TikTok Coins 100 – Rs. 1,000 | Limited-Time QR Top-Up",
+  "meta_description": "100 TikTok Coins to your own wallet via QR scan, with no password or OTP. A limited-time offer, so confirm availability first. For LIVE gifts. Rs. 1,000.",
+  "h1": "A Small Coin Top-Up for LIVE Gifts",
+  "subheadline": "100 Coins credited to your own account. No password.",
+  "one_line_answer": "100 Coins of TikTok Coins cost Rs. 1,000 at AI Digital Tools, credited to your own account (qr-scan top-up (no password)). Support stays with you until the balance arrives, and issues before crediting are replaced.",
+  "spec": {
+    "Price": "Rs. 1,000",
+    "Duration": "One-time balance (100 Coins)",
+    "Warranty": "Delivery and replacement support before crediting",
+    "Type": "QR-scan top-up (no password)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "What It's For",
+      "paragraphs": [
+        "Just enough for a few LIVE gifts. Pay in rupees and scan a QR code in your own TikTok app. It's a limited-time offer, so confirm it's still running before you pay."
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Top Up",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Get ready — Have TikTok updated and logged in, ready to scan.",
+          "what": ""
+        },
+        {
+          "when": "Credit — Support completes the top-up and you confirm 100 Coins in the app.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Never share your password or SMS OTP.",
+        "Check your ID or QR scan carefully. Top-ups are final once credited.",
+        "Gift currency doesn't buy views, followers or reach."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "TikTok Coins FAQ",
+  "faqs": [
+    {
+      "q": "How much are 100 Coins coins?",
+      "a": "Rs. 1,000 at AI Digital Tools."
+    },
+    {
+      "q": "Do you need my password?",
+      "a": "No."
+    },
+    {
+      "q": "What if something goes wrong?",
+      "a": "Issues before crediting are replaced."
+    },
+    {
+      "q": "Are top-ups refundable?",
+      "a": "No, once credited."
+    },
+    {
+      "q": "Chhote TikTok coins?",
+      "a": "Rs. 1,000 mein 100 Coins, password ki zaroorat nahi."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "tiktok 100 coins price",
+      "tiktok coins pakistan"
+    ],
+    "Compare": [
+      "tiktok-coins top-up vs in-app",
+      "live gifting apps compared"
+    ],
+    "How-to": [
+      "how live gifts work",
+      "safe app top-ups"
+    ],
+    "Local / Roman Urdu": [
+      "tiktok-coins sasta",
+      "live gift kaise bhejein"
+    ]
+  },
+  "entities": [
+    "TikTok Coins",
+    "live gifting",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "tiktok-coins-100-limited-offer.webp",
+      "alt": "TikTok Coins – 100 Coins Top-Up, Rs 1,000"
+    }
+  ],
+  "share": {
+    "title": "100 Coins – Rs. 1,000",
+    "description": "No password needed.",
+    "type": "product"
+  },
+  "schema_description": "100 Coins TikTok Coins top-up to the buyer's own account with no password.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "How Live Gifting Works",
+    "Staying Safe When Topping Up Apps",
+    "Supporting Your Favourite Hosts"
+  ],
+  "howto": {
+    "name": "Top Up",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Get ready",
+        "text": "Have TikTok updated and logged in, ready to scan."
+      },
+      {
+        "name": "Credit",
+        "text": "Support completes the top-up and you confirm 100 Coins in the app."
+      }
+    ]
+  }
+}

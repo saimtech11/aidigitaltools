@@ -1,0 +1,188 @@
+{
+  "id": 68,
+  "name": "DREAMINA ADVANCED – 23,000 CREDITS, 1 MONTH (MADE TO ORDER)",
+  "brand": "Dreamina",
+  "brand_owner": "",
+  "group": "dreamina",
+  "category": "ai-video-image",
+  "hub_name": "Dreamina",
+  "hub_slug": "dreamina",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-068",
+  "slug": "dreamina-advanced-23000-credits-monthly",
+  "seo_title": "Dreamina Advanced 23,000 Credits – 1 Month | Made to Order",
+  "meta_description": "A made-to-order Dreamina Advanced account with 23,000 credits for a month of AI video and image work. Ready in 1–2 hours. Quote on WhatsApp, 2-day warranty.",
+  "h1": "A Month of Dreamina Advanced, Built Just for You",
+  "subheadline": "23,000 credits, a private account and a full month for content teams that generate every week.",
+  "one_line_answer": "Dreamina Advanced with 23,000 credits for 1 month from AI Digital Tools is a made-to-order dedicated iOS-billed account delivered in 1–2 hours during business hours, with AI video and image generation and editing tools. The price is quoted live on WhatsApp, with a 2-day package warranty.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "1 month · 23,000 credits",
+    "Warranty": "2-day package warranty",
+    "Type": "Made-to-order dedicated iOS-billed account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Steady Monthly Output",
+      "paragraphs": [
+        "Social teams and creators who post AI video every week need a steady monthly budget, not a one-week burst. 23,000 credits across a month supports a regular rhythm of product clips, Reels and ad creatives, on an account created just for you."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What You Can Make",
+      "intro": "",
+      "items": [
+        {
+          "label": "AI video",
+          "text": "Cinematic clips from text or product images."
+        },
+        {
+          "label": "AI images",
+          "text": "Thumbnails, ad creatives and campaign graphics."
+        },
+        {
+          "label": "Editing",
+          "text": "Upscale and retouch inside Dreamina."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Made-to-Order Timeline",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send the quoted amount by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "1–2 hours — Your account is prepared during business hours.",
+          "what": ""
+        },
+        {
+          "when": "On delivery — Verify the login and the full 23,000 credits immediately.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "2-Day Package Warranty",
+      "paragraphs": [
+        "Package status is covered for 2 days from delivery. Spent credits aren't refundable. Changing the email, password or billing settings voids cover."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Allow 1–2 hours for preparation.",
+        "Don't change the email, password or billing.",
+        "Download every finished video and image locally."
+      ],
+      "note": ""
+    },
+    {
+      "type": "fit",
+      "heading": "Right Plan?",
+      "intro": "",
+      "yes": [
+        "You generate AI content every week",
+        "You want a private account"
+      ],
+      "no": [
+        "You need one quick campaign. The 7-day US plan suits that"
+      ]
+    }
+  ],
+  "faq_heading": "Dreamina Advanced FAQ",
+  "faqs": [
+    {
+      "q": "How much is Dreamina Advanced with 23,000 credits?",
+      "a": "AI Digital Tools quotes the price live on WhatsApp. The account is made to order with 23,000 credits for one month."
+    },
+    {
+      "q": "How long does delivery take?",
+      "a": "1 to 2 hours after payment during business hours."
+    },
+    {
+      "q": "What warranty is included?",
+      "a": "A 2-day package warranty from delivery. Spent credits aren't refundable."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No. Changing the email, password or billing voids the warranty."
+    },
+    {
+      "q": "Dreamina mahine bhar ka account?",
+      "a": "23,000 credits, 1 mahina, 1-2 ghante mein tayar. Price WhatsApp par."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "dreamina advanced price",
+      "dreamina monthly credits pakistan"
+    ],
+    "Compare": [
+      "dreamina advanced vs ultra",
+      "dreamina monthly vs weekly"
+    ],
+    "How-to": [
+      "ai content calendar video",
+      "dreamina image upscale"
+    ],
+    "Local / Roman Urdu": [
+      "dreamina mahana plan",
+      "ai video account pakistan"
+    ]
+  },
+  "entities": [
+    "Dreamina",
+    "ByteDance",
+    "Seedance",
+    "AI video",
+    "AI image editing",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "dreamina-advanced-23000-credits-monthly.webp",
+      "alt": "Dreamina Advanced – 23,000 Credits, 1 Month (Made to Order)"
+    }
+  ],
+  "share": {
+    "title": "Dreamina Advanced – 23,000 credits a month",
+    "description": "Made to order in 1–2 hours. Quote on WhatsApp.",
+    "type": "product"
+  },
+  "schema_description": "Made-to-order dedicated Dreamina Advanced account with 23,000 credits for one month, AI video and image tools, 2-day package warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Building a Weekly AI Video Routine for Your Brand",
+    "Dreamina Upscaling Tips for Sharper Ads",
+    "Monthly vs Weekly AI Video Plans"
+  ],
+  "howto": {
+    "name": "Made-to-Order Timeline",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send the quoted amount by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "1–2 hours",
+        "text": "Your account is prepared during business hours."
+      },
+      {
+        "name": "On delivery",
+        "text": "Verify the login and the full 23,000 credits immediately."
+      }
+    ]
+  }
+}

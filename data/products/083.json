@@ -1,0 +1,159 @@
+{
+  "id": 83,
+  "name": "ExpressVPN – 10 Devices, 3 Days",
+  "brand": "ExpressVPN",
+  "brand_owner": "",
+  "group": "expressvpn",
+  "category": "vpn-security",
+  "hub_name": "ExpressVPN",
+  "hub_slug": "expressvpn",
+  "price_pkr": 300,
+  "availability": "InStock",
+  "sku": "XVPN-3D-10DEV",
+  "slug": "expressvpn-10-device-3-day-household-pass",
+  "seo_title": "ExpressVPN 10 Devices for 3 Days – Rs. 300 | Whole-House Pass",
+  "meta_description": "Cover up to 10 devices with ExpressVPN for 72 hours: laptops, phones, tablets and TVs. The password doubles as your activation key. Rs. 300, 3-day warranty.",
+  "h1": "One Short Pass for Every Device in the House",
+  "subheadline": "Ten simultaneous devices for 72 hours, for an event, family trip or office test.",
+  "one_line_answer": "The ExpressVPN 10-device 3-day pass costs Rs. 300 at AI Digital Tools. It gives 72 hours of access for up to 10 devices at once. The delivered password also works as the desktop activation key, with a 3-day warranty.",
+  "spec": {
+    "Price": "Rs. 300",
+    "Duration": "3 days (72 hours)",
+    "Warranty": "3 days",
+    "Type": "Ready account, up to 10 devices (password = activation key)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "When One Device Isn't Enough",
+      "paragraphs": [
+        "A family watching a match on the TV while phones and tablets join in. A small team testing a VPN across their laptops before a client call. Ten devices for three days covers everyone at once."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Credential Shortcut",
+      "intro": "",
+      "items": [
+        {
+          "label": "Email + password",
+          "text": "Used to sign in on phones and tablets."
+        },
+        {
+          "label": "Password as key",
+          "text": "The same password pasted into the desktop app as the activation key."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Set Up Everyone",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get email and password on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Install — Sign in on up to 10 devices.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Stay within the 10-device limit.",
+        "Don't change the account email, password or security settings. Doing so voids the warranty.",
+        "From Pakistan, Singapore, UAE, UK and Germany servers usually give the lowest ping. Speed also depends on your ISP."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "10-Device Pass FAQ",
+  "faqs": [
+    {
+      "q": "How much is this ExpressVPN plan?",
+      "a": "Rs. 300 at AI Digital Tools for 3 days on up to 10 devices, with a 3-day warranty."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No. The account is shared provisioned access, and any credential change voids the warranty."
+    },
+    {
+      "q": "Which server is fastest from Pakistan?",
+      "a": "Usually Singapore, UAE, UK or Germany, depending on your ISP."
+    },
+    {
+      "q": "How many devices can connect at once?",
+      "a": "Up to 10 devices simultaneously. Going over the limit can affect stability and the warranty."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "expressvpn 10 devices price",
+      "expressvpn family pakistan"
+    ],
+    "Compare": [
+      "expressvpn 10 devices vs 5 devices",
+      "vpn for whole family"
+    ],
+    "How-to": [
+      "expressvpn on smart tv",
+      "expressvpn password activation key"
+    ],
+    "Local / Roman Urdu": [
+      "expressvpn 10 device",
+      "ghar ke liye vpn"
+    ]
+  },
+  "entities": [
+    "ExpressVPN",
+    "VPN",
+    "multi-device",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "expressvpn-10-device-3-day-household-pass.webp",
+      "alt": "ExpressVPN – 10 Devices, 3 Days, Rs 300"
+    }
+  ],
+  "share": {
+    "title": "ExpressVPN 10 devices, 72 hours – Rs. 300",
+    "description": "Every device in the house, for three days.",
+    "type": "product"
+  },
+  "schema_description": "72-hour ExpressVPN pass for up to 10 simultaneous devices, password works as the activation key, 3-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Setting Up a VPN on Every Device at Home",
+    "Using a VPN on Android TV",
+    "VPN for Small Office Testing"
+  ],
+  "howto": {
+    "name": "Set Up Everyone",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get email and password on WhatsApp."
+      },
+      {
+        "name": "Install",
+        "text": "Sign in on up to 10 devices."
+      }
+    ]
+  }
+}

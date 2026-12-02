@@ -1,0 +1,170 @@
+{
+  "id": 221,
+  "name": "Youku VIP – 3 Months (2 Logins, 1 Stream)",
+  "brand": "Youku",
+  "brand_owner": "",
+  "group": "youku",
+  "category": "streaming-entertainment",
+  "hub_name": "Youku",
+  "hub_slug": "youku",
+  "price_pkr": 1000,
+  "availability": "InStock",
+  "sku": "YOUKU-VIP-3M",
+  "slug": "youku-vip-3-months-c-drama-donghua",
+  "seo_title": "Youku VIP 3 Months – Rs. 1,000 | C-Dramas & Donghua",
+  "meta_description": "Three months of Youku VIP for about Rs. 333 a month: early C-drama episodes, donghua and Chinese variety shows, ad-free. No Alipay needed. 3-month warranty.",
+  "h1": "Chinese Dramas Early, Without Alipay",
+  "subheadline": "A Youku VIP slot: two devices signed in, one stream at a time.",
+  "one_line_answer": "Youku VIP for 3 months costs Rs. 1,000 at AI Digital Tools, about Rs. 333 a month. It's a ready VIP slot you can sign into on 2 devices and stream on 1 at a time, with ad-free early C-dramas, donghua and variety shows, and a 3-month warranty.",
+  "spec": {
+    "Price": "Rs. 1,000 (≈ Rs. 333 a month)",
+    "Duration": "3 months",
+    "Warranty": "3 months",
+    "Type": "Ready VIP slot (2 logins, 1 stream)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Some Shows Are Youku Exclusives",
+      "paragraphs": [
+        "Many hit C-dramas and donghua series premiere on Youku. Without Alipay or WeChat Pay, VIP is hard to buy from Pakistan. This slot gives you three months for Rs. 1,000."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Youku vs iQIYI",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "Youku VIP",
+        "iQIYI VIP"
+      ],
+      "rows": [
+        [
+          "Price",
+          "Rs. 1,000 / 3M",
+          "Rs. 1,500 / 3M"
+        ],
+        [
+          "Devices",
+          "2 logins, 1 stream",
+          "1 stream"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get the slot login.",
+          "what": ""
+        },
+        {
+          "when": "Watch — Sign in on up to 2 devices.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Stream on 1 device at a time.",
+        "Don't change the email, password or security settings."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Youku FAQ",
+  "faqs": [
+    {
+      "q": "How much is Youku VIP for 3 months?",
+      "a": "Rs. 1,000 at AI Digital Tools."
+    },
+    {
+      "q": "Do I need Alipay?",
+      "a": "No."
+    },
+    {
+      "q": "How many devices?",
+      "a": "Sign in on 2, stream on 1."
+    },
+    {
+      "q": "What can I watch?",
+      "a": "Early C-dramas, donghua, films and variety shows."
+    },
+    {
+      "q": "Youku Pakistan mein?",
+      "a": "Rs. 1,000 mein 3 mahine, Alipay ki zaroorat nahi."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "youku vip price pakistan",
+      "youku vip"
+    ],
+    "Compare": [
+      "youku vs iqiyi",
+      "youku vs tencent video"
+    ],
+    "How-to": [
+      "watch donghua online",
+      "youku english subtitles"
+    ],
+    "Local / Roman Urdu": [
+      "youku sasta",
+      "chinese drama app"
+    ]
+  },
+  "entities": [
+    "Youku",
+    "Alibaba",
+    "C-drama",
+    "donghua"
+  ],
+  "images": [
+    {
+      "file": "youku-vip-3-months-c-drama-donghua.webp",
+      "alt": "Youku VIP – 3 Months (2 Logins, 1 Stream), Rs 1,000"
+    }
+  ],
+  "share": {
+    "title": "Youku VIP 3M – Rs. 1,000",
+    "description": "C-dramas early, no Alipay.",
+    "type": "product"
+  },
+  "schema_description": "Three-month Youku VIP slot for 2 logins and 1 stream with a 3-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Best Donghua to Watch",
+    "Youku vs iQIYI",
+    "Watching Chinese Platforms From Pakistan"
+  ],
+  "howto": {
+    "name": "Start",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get the slot login."
+      },
+      {
+        "name": "Watch",
+        "text": "Sign in on up to 2 devices."
+      }
+    ]
+  }
+}

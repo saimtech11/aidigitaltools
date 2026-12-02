@@ -1,0 +1,182 @@
+{
+  "id": 128,
+  "name": "Kaspersky Premium – 12-Month Own-Account Upgrade (1 PC)",
+  "brand": "Kaspersky",
+  "brand_owner": "",
+  "group": "kaspersky",
+  "category": "vpn-security",
+  "hub_name": "Kaspersky",
+  "hub_slug": "kaspersky",
+  "price_pkr": 4000,
+  "availability": "InStock",
+  "sku": "KAS-PREM-OWN-12M",
+  "slug": "kaspersky-premium-my-kaspersky-12-months",
+  "seo_title": "Kaspersky Premium 12 Months – Rs. 4,000 | Your Own Account",
+  "meta_description": "A full 365 days of Kaspersky Premium on your own My Kaspersky email, with no password, no VPN step and no early expiry. 1 PC, 12-month warranty. Rs. 4,000.",
+  "h1": "Kaspersky Premium in Your Own Dashboard for a Full Year",
+  "subheadline": "Just your My Kaspersky email. No password, no VPN workaround, no batch expiry.",
+  "one_line_answer": "The Kaspersky Premium own-account upgrade costs Rs. 4,000 at AI Digital Tools. It adds 12 full months of Premium to your own My Kaspersky email for 1 PC, delivered as an email invite or a direct key within about 5 minutes, with a 12-month warranty.",
+  "spec": {
+    "Price": "Rs. 4,000",
+    "Duration": "12 months (full 365 days)",
+    "Warranty": "12 months",
+    "Type": "Upgrade on your own My Kaspersky email (no password)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Pay a Bit More, Skip Every Workaround",
+      "paragraphs": [
+        "The cheaper desktop key needs a one-time VPN step and may end a few weeks early. This plan has neither: a full year, managed in your own My Kaspersky dashboard, with only your email shared."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Key vs Own Account",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "Desktop key",
+        "Own account"
+      ],
+      "rows": [
+        [
+          "Price",
+          "Rs. 2,500",
+          "Rs. 4,000"
+        ],
+        [
+          "Length",
+          "Up to 1 year",
+          "Full 12 months"
+        ],
+        [
+          "VPN step",
+          "Once",
+          "None"
+        ],
+        [
+          "Warranty",
+          "300 days",
+          "12 months"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Upgrade",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 4,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Send email — Share only your My Kaspersky email.",
+          "what": ""
+        },
+        {
+          "when": "Accept — Click 'Join' on the invite or enter the key you receive.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "1 PC only.",
+        "If activated by invite, don't leave the protection group.",
+        "Kaspersky's bundled VPN is restricted on Pakistan IPs by Kaspersky itself. Antivirus, firewall, identity and banking protection all work normally."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Own-Account FAQ",
+  "faqs": [
+    {
+      "q": "How much is a 12-month Kaspersky upgrade?",
+      "a": "Rs. 4,000 at AI Digital Tools for 1 PC with a 12-month warranty."
+    },
+    {
+      "q": "Do you need my password?",
+      "a": "No. Only your My Kaspersky email."
+    },
+    {
+      "q": "How is it delivered?",
+      "a": "As an email invite or a direct key, depending on the batch, usually within about 5 minutes."
+    },
+    {
+      "q": "Do I need a VPN?",
+      "a": "No VPN step is needed for this plan."
+    },
+    {
+      "q": "Kaspersky apne account par saal bhar?",
+      "a": "Rs. 4,000, sirf email dein, VPN ki zaroorat nahi."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "kaspersky premium 1 year price",
+      "my kaspersky upgrade"
+    ],
+    "Compare": [
+      "kaspersky key vs account",
+      "best antivirus pakistan"
+    ],
+    "How-to": [
+      "my kaspersky join invite",
+      "kaspersky premium features"
+    ],
+    "Local / Roman Urdu": [
+      "kaspersky saal ka",
+      "antivirus apne account"
+    ]
+  },
+  "entities": [
+    "Kaspersky",
+    "Kaspersky Premium",
+    "My Kaspersky",
+    "antivirus",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "kaspersky-premium-my-kaspersky-12-months.webp",
+      "alt": "Kaspersky Premium – 12-Month Own-Account Upgrade (1 PC), Rs 4,000"
+    }
+  ],
+  "share": {
+    "title": "Kaspersky Premium 12M – Rs. 4,000",
+    "description": "Your own account, full year.",
+    "type": "product"
+  },
+  "schema_description": "Twelve-month Kaspersky Premium upgrade on the buyer's own My Kaspersky email for 1 PC with a 12-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Managing Devices in My Kaspersky",
+    "Why Your Antivirus Licence Length Matters",
+    "Online Banking Safety on Windows"
+  ],
+  "howto": {
+    "name": "Upgrade",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 4,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Send email",
+        "text": "Share only your My Kaspersky email."
+      },
+      {
+        "name": "Accept",
+        "text": "Click 'Join' on the invite or enter the key you receive."
+      }
+    ]
+  }
+}

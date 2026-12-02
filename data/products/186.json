@@ -1,0 +1,175 @@
+{
+  "id": 186,
+  "name": "Spotify Premium Family Slot – 3 Months (Own Account)",
+  "brand": "Spotify",
+  "brand_owner": "",
+  "group": "spotify",
+  "category": "streaming-entertainment",
+  "hub_name": "Spotify",
+  "hub_slug": "spotify",
+  "price_pkr": 2000,
+  "availability": "InStock",
+  "sku": "SPOT-FAM-3M",
+  "slug": "spotify-premium-family-slot-your-account",
+  "seo_title": "Spotify Premium on Your Account – Rs. 2,000 | 3 Months",
+  "meta_description": "Spotify Premium on your own account through a Family slot for 3 months: keep your playlists, Wrapped and history. Ad-free with offline and Jam.",
+  "h1": "Premium on the Spotify Account You Already Love",
+  "subheadline": "Your playlists, likes and Wrapped history stay. Premium is added through a Family slot.",
+  "one_line_answer": "Spotify Premium Family slot for 3 months costs Rs. 2,000 at AI Digital Tools, about Rs. 667 a month. Premium is added to your own Spotify account via a Family slot, with ad-free listening, offline downloads and Jam, and a 3-month warranty.",
+  "spec": {
+    "Price": "Rs. 2,000 (≈ Rs. 667 a month)",
+    "Duration": "3 months",
+    "Warranty": "3 months",
+    "Type": "Family-slot upgrade on your own account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Years of Likes Shouldn't Be Left Behind",
+      "paragraphs": [
+        "Your Liked Songs, Daily Mixes and Wrapped are built from years of listening. A ready account starts from zero. A Family slot upgrades the account that already knows your taste."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Ready vs Your Own",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "Ready (Rs. 1,500/2M)",
+        "Family slot (Rs. 2,000/3M)"
+      ],
+      "rows": [
+        [
+          "Your playlists",
+          "No",
+          "Yes"
+        ],
+        [
+          "Recommendations",
+          "Fresh",
+          "Yours"
+        ],
+        [
+          "Per month",
+          "Rs. 750",
+          "≈ Rs. 667"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Upgrade",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 2,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Share privately — Send your Spotify login.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your password once Premium is active.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't leave the Family group during your 3 months.",
+        "Back up links to irreplaceable playlists."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Family Slot FAQ",
+  "faqs": [
+    {
+      "q": "How much is Spotify Premium on my own account?",
+      "a": "Rs. 2,000 for 3 months at AI Digital Tools."
+    },
+    {
+      "q": "Do I keep my playlists?",
+      "a": "Yes. It's your own account."
+    },
+    {
+      "q": "Can I leave the Family group?",
+      "a": "No. Leaving during the term voids the warranty."
+    },
+    {
+      "q": "Does Jam work?",
+      "a": "Yes, Jam is included with Premium."
+    },
+    {
+      "q": "Spotify apne account par?",
+      "a": "Rs. 2,000 mein 3 mahine, playlists wahi rahengi."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "spotify family slot price",
+      "spotify premium own account pakistan"
+    ],
+    "Compare": [
+      "spotify family vs individual",
+      "spotify ready vs own account"
+    ],
+    "How-to": [
+      "spotify jam how to",
+      "spotify family plan join"
+    ],
+    "Local / Roman Urdu": [
+      "spotify apna account",
+      "spotify family sasta"
+    ]
+  },
+  "entities": [
+    "Spotify",
+    "Spotify Premium Family",
+    "Jam",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "spotify-premium-family-slot-your-account.webp",
+      "alt": "Spotify Premium Family Slot – 3 Months (Own Account), Rs 2,000"
+    }
+  ],
+  "share": {
+    "title": "Spotify on your account – Rs. 2,000",
+    "description": "3 months, keep your playlists.",
+    "type": "product"
+  },
+  "schema_description": "Three-month Spotify Premium via Family slot on the buyer's own account, 3-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Spotify Jam Explained",
+    "Keeping Your Spotify Wrapped History",
+    "Spotify Family Plan Rules"
+  ],
+  "howto": {
+    "name": "Upgrade",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 2,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Share privately",
+        "text": "Send your Spotify login."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your password once Premium is active."
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.local
+.wrangler/
+.dev.vars
+.opencode/
+npm-debug.log*
+.DS_Store
+public/pagefind/

@@ -1,0 +1,175 @@
+{
+  "id": 263,
+  "name": "Meshy AI Starter Plan – 1 Month",
+  "brand": "Meshy",
+  "brand_owner": "",
+  "group": "meshy-ai",
+  "category": "ai-video-image",
+  "hub_name": "Meshy AI",
+  "hub_slug": "meshy-ai",
+  "price_pkr": 2000,
+  "availability": "InStock",
+  "sku": "MESHY-START-1M",
+  "slug": "meshy-ai-starter-text-to-3d-1-month",
+  "seo_title": "Meshy AI Starter 1 Month – Rs. 2,000 | Text & Image to 3D",
+  "meta_description": "A month of Meshy AI Starter: text-to-3D, image-to-3D and AI PBR texturing, with exports for Blender, Unity, Unreal and 3D printing. Rs. 2,000.",
+  "h1": "3D Models From a Sentence or a Photo",
+  "subheadline": "Prototype props, products and accessories in minutes, ready for Blender and game engines.",
+  "one_line_answer": "Meshy AI Starter for 1 month costs Rs. 2,000 at AI Digital Tools. It gives text-to-3D, image-to-3D and AI texturing with exports such as GLB, FBX, OBJ and USDZ where the tier supports them, plus replacement support. Credits and private/shared status are confirmed on WhatsApp.",
+  "spec": {
+    "Price": "Rs. 2,000",
+    "Duration": "1 month (30 days)",
+    "Warranty": "Replacement support for the full term",
+    "Type": "Starter account (credits and privacy confirmed on WhatsApp)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Modelling Takes Days. This Takes Minutes.",
+      "paragraphs": [
+        "Indie game developers, 3D printing hobbyists and product designers spend days modelling simple props. Meshy generates a textured starting mesh from a prompt or photo, which you then refine in Blender."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Export Targets",
+      "intro": "",
+      "items": [
+        {
+          "label": "Blender",
+          "text": "via FBX or OBJ."
+        },
+        {
+          "label": "Unity and Unreal",
+          "text": "via GLB or FBX."
+        },
+        {
+          "label": "AR and 3D printing",
+          "text": "via USDZ or OBJ."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Get Started",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 2,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Confirm details — Check device, VPN or login rules on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your access and start.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Replacement Support",
+      "paragraphs": [
+        "Replacement support for the whole term: if the account has an issue, it's replaced. Keep your WhatsApp receipt."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the email, password or subscription settings.",
+        "Confirm monthly credits and whether the account is private before ordering.",
+        "Back up exported files locally."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Meshy AI FAQ",
+  "faqs": [
+    {
+      "q": "How much is Meshy AI Starter?",
+      "a": "Rs. 2,000 a month at AI Digital Tools."
+    },
+    {
+      "q": "Which formats can I export?",
+      "a": "Formats such as GLB, FBX, OBJ and USDZ, as supported by Starter."
+    },
+    {
+      "q": "Is the account private?",
+      "a": "Confirm on WhatsApp for your batch."
+    },
+    {
+      "q": "What if it stops working?",
+      "a": "It's replaced during your month."
+    },
+    {
+      "q": "Photo se 3D model?",
+      "a": "Meshy Starter Rs. 2,000 mahina."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "meshy ai price pakistan",
+      "text to 3d ai"
+    ],
+    "Compare": [
+      "meshy vs tripo",
+      "meshy vs luma genie"
+    ],
+    "How-to": [
+      "meshy to blender",
+      "ai 3d model for unity"
+    ],
+    "Local / Roman Urdu": [
+      "3d model ai sasta",
+      "photo se 3d"
+    ]
+  },
+  "entities": [
+    "Meshy",
+    "text-to-3D",
+    "Blender",
+    "Unity",
+    "3D printing"
+  ],
+  "images": [
+    {
+      "file": "meshy-ai-starter-text-to-3d-1-month.webp",
+      "alt": "Meshy AI Starter Plan – 1 Month, Rs 2,000"
+    }
+  ],
+  "share": {
+    "title": "Meshy Starter – Rs. 2,000",
+    "description": "Text and image to 3D.",
+    "type": "product"
+  },
+  "schema_description": "One-month Meshy AI Starter account with replacement support.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "From Meshy to Blender: Cleaning AI Meshes",
+    "AI 3D for Indie Game Developers",
+    "Meshy vs Tripo"
+  ],
+  "howto": {
+    "name": "Get Started",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 2,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Confirm details",
+        "text": "Check device, VPN or login rules on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your access and start."
+      }
+    ]
+  }
+}

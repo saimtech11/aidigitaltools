@@ -1,0 +1,194 @@
+{
+  "id": 50,
+  "name": "Grok + Grok Bot + Cursor + X Premium Bundle – 1 Month",
+  "brand": "Grok",
+  "brand_owner": "",
+  "group": "grok",
+  "category": "ai-chat-assistants",
+  "hub_name": "Grok",
+  "hub_slug": "grok",
+  "price_pkr": 10000,
+  "availability": "InStock",
+  "sku": "BNDL-GROK-CUR-X-1M",
+  "slug": "grok-cursor-x-premium-4-in-1-bundle",
+  "seo_title": "Grok + Cursor + X Premium 4-in-1 Bundle – Rs. 10,000",
+  "meta_description": "Four tools on one login for a month: Grok AI with image and video, Grok Bot, Cursor coding AI and X Premium. Rs. 10,000, 1-month warranty, private account.",
+  "h1": "Four Tools, One Login, One Month",
+  "subheadline": "Chat, create, code and post: Grok, Grok Bot, Cursor and X Premium in a single bundle.",
+  "one_line_answer": "The Grok + Grok Bot + Cursor + X Premium bundle costs Rs. 10,000 for 1 month at AI Digital Tools. It is a dedicated set of credentials with Grok AI (chat, voice, image and video), Grok Bot, Cursor AI coding and X Premium, with a 1-month warranty.",
+  "spec": {
+    "Price": "Rs. 10,000 (4 tools, ≈ Rs. 2,500 each)",
+    "Duration": "1 month",
+    "Warranty": "1 month",
+    "Type": "Dedicated 4-in-1 credentials (ID, password + inbox access)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Built for the Builder Who Also Posts",
+      "paragraphs": [
+        "Indie hackers and tech creators live in a few tools: an AI to think with, an editor to code in, and X to share what they're building. Buying each separately in dollars means three cards and three renewals. This bundle packs them together on one dedicated login for a month."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What's in the Box",
+      "intro": "",
+      "items": [
+        {
+          "label": "Grok AI",
+          "text": "xAI's assistant with chat, voice mode, image generation and video creation."
+        },
+        {
+          "label": "Grok Bot",
+          "text": "A built-in assistant for quick prompts, summaries and workflow help."
+        },
+        {
+          "label": "Cursor AI",
+          "text": "AI-assisted coding for building, refactoring and debugging."
+        },
+        {
+          "label": "X Premium",
+          "text": "Upgraded X features with fewer ads, according to the active Premium tier."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Getting Started",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 10,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your ID, password and inbox access.",
+          "what": ""
+        },
+        {
+          "when": "Reset — Change the Grok password right after first login, as instructed, and store it safely.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "The bundle is covered for the full month. If access drops because of a supplier-side error, send screenshots on WhatsApp. Changing the linked email or breaking X, xAI or Cursor policies voids cover."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Reset the Grok password after first login.",
+        "Never change the linked email or recovery details.",
+        "Back up code with Git and save generated media locally.",
+        "Follow xAI, Cursor and X terms to avoid policy locks."
+      ],
+      "note": ""
+    },
+    {
+      "type": "fit",
+      "heading": "Bundle or Single Tool?",
+      "intro": "",
+      "yes": [
+        "You'll use at least three of the four tools",
+        "You build in public on X"
+      ],
+      "no": [
+        "You only need Grok. The standalone Grok plans are cheaper"
+      ]
+    }
+  ],
+  "faq_heading": "Bundle FAQ",
+  "faqs": [
+    {
+      "q": "What does the Grok, Cursor and X Premium bundle cost?",
+      "a": "Rs. 10,000 for one month at AI Digital Tools, including Grok AI, Grok Bot, Cursor AI and X Premium, with a 1-month warranty."
+    },
+    {
+      "q": "Can Grok make images and videos?",
+      "a": "Yes. The Grok access includes AI image generation and video creation, plus chat and voice mode."
+    },
+    {
+      "q": "Do I need to change any password?",
+      "a": "Yes. Reset the Grok password right after first login and keep it safe."
+    },
+    {
+      "q": "What voids the warranty?",
+      "a": "Changing the linked email or violating X, xAI or Cursor policies."
+    },
+    {
+      "q": "Grok aur Cursor ek saath kaise milega?",
+      "a": "Rs. 10,000 mein ek mahine ka 4-in-1 bundle. Login ke baad Grok password reset karein, email na badlein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "grok premium price pakistan",
+      "cursor and grok bundle"
+    ],
+    "Compare": [
+      "grok vs chatgpt",
+      "cursor vs github copilot"
+    ],
+    "How-to": [
+      "grok image generation how to",
+      "x premium benefits"
+    ],
+    "Local / Roman Urdu": [
+      "grok kaise lein",
+      "x premium pakistan"
+    ]
+  },
+  "entities": [
+    "xAI",
+    "Grok",
+    "Cursor",
+    "X Premium",
+    "AI coding",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "grok-cursor-x-premium-4-in-1-bundle.webp",
+      "alt": "Grok, Grok Bot, Cursor and X Premium 4-in-1 bundle, Rs 10,000"
+    }
+  ],
+  "share": {
+    "title": "Grok + Cursor + X Premium bundle – Rs. 10,000",
+    "description": "Four tools on one dedicated login for a month. Warranty included.",
+    "type": "product"
+  },
+  "schema_description": "One-month dedicated credential bundle with Grok AI, Grok Bot, Cursor AI and X Premium, with a 1-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Building in Public from Pakistan: Tools That Help",
+    "Grok vs ChatGPT for Everyday Work",
+    "Cursor for Beginners: Your First AI-Assisted Project"
+  ],
+  "howto": {
+    "name": "Getting Started",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 10,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your ID, password and inbox access."
+      },
+      {
+        "name": "Reset",
+        "text": "Change the Grok password right after first login, as instructed, and store it safely."
+      }
+    ]
+  }
+}

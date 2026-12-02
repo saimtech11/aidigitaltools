@@ -1,0 +1,175 @@
+{
+  "id": 133,
+  "name": "Kling AI Standard – 800 Credits",
+  "brand": "Kling AI",
+  "brand_owner": "",
+  "group": "kling-ai",
+  "category": "ai-video-image",
+  "hub_name": "Kling AI",
+  "hub_slug": "kling-ai",
+  "price_pkr": 1800,
+  "availability": "InStock",
+  "sku": "KLING-STD-800",
+  "slug": "kling-ai-standard-800-credits-budget",
+  "seo_title": "Kling Standard 800 Credits – Rs. 1,800 | Budget Batch",
+  "meta_description": "800 Kling AI Standard credits for Rs. 1,800: 1080p, no watermark, fast queue. 1-day warranty, so render your batch promptly. Dedicated account.",
+  "h1": "The Cheapest Way to Watermark-Free Kling",
+  "subheadline": "800 Standard credits on a dedicated account, with 1080p and no watermark.",
+  "one_line_answer": "Kling AI Standard with 800 credits costs Rs. 1,800 at AI Digital Tools. It's a dedicated account valid for 1 month with 1080p output, no watermark and a fast queue. The warranty is 1-day, and spent credits aren't refundable.",
+  "spec": {
+    "Price": "Rs. 1,800",
+    "Duration": "1 month (800 credits)",
+    "Warranty": "1-day (spent credits non-refundable)",
+    "Type": "Dedicated Standard account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why This Pack",
+      "paragraphs": [
+        "If you plan to render a batch of Reels or Shorts in the first few days, the short warranty doesn't matter and this is the lowest price for Standard perks."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Best for Batch Creators",
+      "intro": "",
+      "items": [
+        "Plan your prompts before delivery.",
+        "Verify credits within 24 hours.",
+        "Render your batch and download right away."
+      ],
+      "note": ""
+    },
+    {
+      "type": "labeled",
+      "heading": "Standard Perks",
+      "intro": "",
+      "items": [
+        {
+          "label": "1080p HD",
+          "text": "exports."
+        },
+        {
+          "label": "No watermark",
+          "text": "on your clips."
+        },
+        {
+          "label": "Fast-track queue",
+          "text": "instead of free-tier waits."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Creating",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,800 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Verify — Check login and credits as soon as it arrives.",
+          "what": ""
+        },
+        {
+          "when": "Render — Generate and download each clip.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the email, password or security settings.",
+        "Download finished videos right away.",
+        "Follow Kling's content policies."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Kling Standard FAQ",
+  "faqs": [
+    {
+      "q": "How much is Kling Standard 800 credits?",
+      "a": "Rs. 1,800 at AI Digital Tools with a 1-day warranty."
+    },
+    {
+      "q": "Are spent credits refundable?",
+      "a": "No. Credits used on renders can't be refunded."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No. Credential changes void the warranty."
+    },
+    {
+      "q": "How fast should I verify?",
+      "a": "Within 24 hours of delivery, because the warranty is 1 day."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "kling ai price pakistan",
+      "kling credits"
+    ],
+    "Compare": [
+      "kling vs runway",
+      "kling vs higgsfield"
+    ],
+    "How-to": [
+      "kling text to video prompts",
+      "kling image to video"
+    ],
+    "Local / Roman Urdu": [
+      "kling ai sasta",
+      "kling kaise use karein"
+    ]
+  },
+  "entities": [
+    "Kling AI",
+    "Kuaishou",
+    "text-to-video",
+    "image-to-video",
+    "AI video"
+  ],
+  "images": [
+    {
+      "file": "kling-ai-standard-800-credits-budget.webp",
+      "alt": "Kling AI Standard – 800 Credits, Rs 1,800"
+    }
+  ],
+  "share": {
+    "title": "Kling 800 credits – Rs. 1,800",
+    "description": "1080p, no watermark.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated Kling AI Standard account with 800 credits for 1 month, 1-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Batch-Rendering Reels With Kling",
+    "Kling Prompt Formulas for Product Ads",
+    "Getting Clean 1080p From AI Video"
+  ],
+  "howto": {
+    "name": "Start Creating",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,800 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Verify",
+        "text": "Check login and credits as soon as it arrives."
+      },
+      {
+        "name": "Render",
+        "text": "Generate and download each clip."
+      }
+    ]
+  }
+}

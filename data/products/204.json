@@ -1,0 +1,164 @@
+{
+  "id": 204,
+  "name": "Xbox Game Pass Ultimate (PC Edition) – 1 Year",
+  "brand": "Xbox",
+  "brand_owner": "",
+  "group": "xbox-game-pass",
+  "category": "streaming-entertainment",
+  "hub_name": "Xbox",
+  "hub_slug": "xbox-game-pass",
+  "price_pkr": 7000,
+  "availability": "InStock",
+  "sku": "XGP-PC-1Y",
+  "slug": "xbox-game-pass-pc-1-year-own-account",
+  "seo_title": "Xbox Game Pass PC 1 Year – Rs. 7,000 | 400+ PC Games",
+  "meta_description": "A year of Xbox Game Pass Ultimate (PC Edition) on your own Microsoft account: 400+ Windows games. PC only, some titles excluded. Rs. 7,000, 1-month warranty.",
+  "h1": "A Year of PC Games for Rs. 583 a Month",
+  "subheadline": "Game Pass on your own Microsoft account, activated with remote help, for Windows 10/11.",
+  "one_line_answer": "Xbox Game Pass Ultimate (PC Edition) for 1 year costs Rs. 7,000 at AI Digital Tools, about Rs. 583 a month. It's activated on your own Microsoft/Xbox account via UltraViewer remote support, giving access to 400+ eligible Windows PC games, with a 1-month warranty from activation and no refunds after purchase.",
+  "spec": {
+    "Price": "Rs. 7,000 (≈ Rs. 583 a month)",
+    "Duration": "12 months (Windows 10/11 PC only)",
+    "Warranty": "1 month from activation (no refunds)",
+    "Type": "Activation on your own Microsoft account (UltraViewer remote setup)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "One Game Costs More Than This",
+      "paragraphs": [
+        "A single new AAA release can cost more than this whole year. Game Pass PC opens a library of 400+ titles to download on your Windows PC."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Read Before Ordering",
+      "intro": "",
+      "items": [
+        "Windows 10/11 PC only, not Xbox consoles or phones.",
+        "No Xbox Cloud Gaming.",
+        "Excluded: games needing EA App, Ubisoft Connect, Battle.net, plus GTA and Minecraft.",
+        "No refunds after purchase."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Activation",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 7,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Install UltraViewer — For guided remote setup.",
+          "what": ""
+        },
+        {
+          "when": "Remote session — Support activates during 6 AM to 9 PM PKT.",
+          "what": ""
+        },
+        {
+          "when": "Uninstall — Close or remove UltraViewer afterwards.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "1 month from activation. Microsoft manages cloud saves independently."
+      ]
+    }
+  ],
+  "faq_heading": "Game Pass PC FAQ",
+  "faqs": [
+    {
+      "q": "How much is Xbox Game Pass PC for a year in Pakistan?",
+      "a": "Rs. 7,000 at AI Digital Tools on your own account."
+    },
+    {
+      "q": "Does it work on Xbox consoles?",
+      "a": "No. Windows 10/11 PC only."
+    },
+    {
+      "q": "Are EA and Ubisoft games included?",
+      "a": "No. Titles needing EA App, Ubisoft Connect or Battle.net are excluded, as are GTA and Minecraft."
+    },
+    {
+      "q": "Can I get a refund?",
+      "a": "No, so check the exclusions first."
+    },
+    {
+      "q": "Game Pass PC saal ka?",
+      "a": "Rs. 7,000, sirf PC, kuch games shamil nahi."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "xbox game pass pc price pakistan",
+      "game pass ultimate pc 1 year"
+    ],
+    "Compare": [
+      "game pass pc vs ultimate",
+      "game pass vs steam"
+    ],
+    "How-to": [
+      "game pass pc setup",
+      "game pass excluded games"
+    ],
+    "Local / Roman Urdu": [
+      "game pass sasta",
+      "pc games subscription"
+    ]
+  },
+  "entities": [
+    "Xbox Game Pass",
+    "Microsoft",
+    "PC gaming",
+    "Windows"
+  ],
+  "images": [
+    {
+      "file": "xbox-game-pass-pc-1-year-own-account.webp",
+      "alt": "Xbox Game Pass Ultimate (PC Edition) – 1 Year, Rs 7,000"
+    }
+  ],
+  "share": {
+    "title": "Game Pass PC 1 year – Rs. 7,000",
+    "description": "400+ PC games.",
+    "type": "product"
+  },
+  "schema_description": "Twelve-month Xbox Game Pass Ultimate PC Edition on the buyer's Microsoft account, 1-month warranty, no refunds.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Best Game Pass PC Games",
+    "Game Pass vs Buying Games",
+    "PC Gaming on a Budget in Pakistan"
+  ],
+  "howto": {
+    "name": "Activation",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 7,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Install UltraViewer",
+        "text": "For guided remote setup."
+      },
+      {
+        "name": "Remote session",
+        "text": "Support activates during 6 AM to 9 PM PKT."
+      },
+      {
+        "name": "Uninstall",
+        "text": "Close or remove UltraViewer afterwards."
+      }
+    ]
+  }
+}

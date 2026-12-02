@@ -1,0 +1,195 @@
+{
+  "id": 72,
+  "name": "Duolingo Super – 6 Months (Own Account)",
+  "brand": "Duolingo",
+  "brand_owner": "Duolingo, Inc",
+  "group": "duolingo",
+  "category": "online-learning",
+  "hub_name": "Duolingo",
+  "hub_slug": "duolingo",
+  "price_pkr": 2400,
+  "availability": "InStock",
+  "sku": "DUO-SUP-6M",
+  "slug": "duolingo-super-6-months-own-account",
+  "seo_title": "Duolingo Super 6 Months – Rs. 2,400 | Rs. 400 a Month",
+  "meta_description": "Half a year of Duolingo Super on your own account for Rs. 400 a month. No ads, unlimited hearts, Legendary attempts. 6-month warranty.",
+  "h1": "Six Months to Real Progress in a New Language",
+  "subheadline": "Rs. 400 a month for half a year of ad-free Duolingo Super on the account you already use.",
+  "one_line_answer": "Duolingo Super for 6 months costs Rs. 2,400 at AI Digital Tools. It is applied to your own email-and-password Duolingo account, giving ad-free lessons, unlimited hearts and Practice Hub features, with a 6-month warranty.",
+  "spec": {
+    "Price": "Rs. 2,400 (≈ Rs. 400 a month)",
+    "Duration": "6 months",
+    "Warranty": "6 months",
+    "Type": "Upgrade on your own email-and-password account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Language Learning Is a Long Game",
+      "paragraphs": [
+        "Moving to Germany for a Masters, preparing for a job in the Gulf or finally learning Japanese: real progress takes months, not weeks. Six months of Super keeps the momentum going with no ads, unlimited hearts and Practice Hub tools like Mistake Review. It works across every course, including German, English, French, Italian, Arabic, Spanish, Japanese and more."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Six-Month Plan",
+      "intro": "",
+      "items": [
+        {
+          "label": "Months 1–2",
+          "text": "Build the daily habit and core vocabulary."
+        },
+        {
+          "label": "Months 3–4",
+          "text": "Use Mistake Review to fix weak spots."
+        },
+        {
+          "label": "Months 5–6",
+          "text": "Push for Legendary levels and longer stories."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Before Ordering",
+      "intro": "",
+      "items": [
+        "Your account must use an email and password to log in.",
+        "Disconnect Facebook and Google login links in Duolingo settings first.",
+        "Note your current streak and progress, because third-party platforms manage stored account data."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Activation Steps",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 2,400 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Share privately — Send your Duolingo email and password to WhatsApp support only.",
+          "what": ""
+        },
+        {
+          "when": "Activate — Super is applied to your account.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your password as soon as Super is confirmed.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "Super status is covered for all 6 months. If it drops, send a screenshot on WhatsApp."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Email-and-password login only.",
+        "Change your password right after activation.",
+        "Keep your progress notes."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Duolingo Super FAQ",
+  "faqs": [
+    {
+      "q": "How much is Duolingo Super for 6 months?",
+      "a": "Rs. 2,400 at AI Digital Tools, applied to your own account with a 6-month warranty."
+    },
+    {
+      "q": "Will I keep my streak?",
+      "a": "Super is applied to your existing account. Note your streak and progress beforehand as a precaution."
+    },
+    {
+      "q": "Why disconnect Google or Facebook?",
+      "a": "Activation needs an email-and-password login, so remove social logins first."
+    },
+    {
+      "q": "Is it safe to share my password?",
+      "a": "Share it only with WhatsApp support, then change it immediately after Super is confirmed."
+    },
+    {
+      "q": "Duolingo Super 6 mahine ka?",
+      "a": "Pehle Google/Facebook link hatayein, Rs. 2,400 bhejein, email-password support ko dein. Super lagne ke baad foran password badlein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "duolingo super price pakistan",
+      "duolingo super 6 months"
+    ],
+    "Compare": [
+      "duolingo free vs super",
+      "duolingo super vs max"
+    ],
+    "How-to": [
+      "how to remove google login duolingo",
+      "unlimited hearts duolingo"
+    ],
+    "Local / Roman Urdu": [
+      "duolingo super kaise lein",
+      "duolingo sasta"
+    ]
+  },
+  "entities": [
+    "Duolingo",
+    "Duolingo Super",
+    "unlimited hearts",
+    "Practice Hub",
+    "language learning",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "duolingo-super-6-months-own-account.webp",
+      "alt": "Duolingo Super – 6 Months (Own Account), Rs 2,400"
+    }
+  ],
+  "share": {
+    "title": "Duolingo Super for 6 months – Rs. 2,400",
+    "description": "Your own account, no ads, unlimited hearts.",
+    "type": "product"
+  },
+  "schema_description": "Duolingo Super for 6 months applied to the buyer's own email-and-password account, with a 6-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Learning German for Study Abroad with Duolingo",
+    "Using Duolingo's Mistake Review Effectively",
+    "Six-Month Language Plans for Busy Professionals"
+  ],
+  "howto": {
+    "name": "Activation Steps",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 2,400 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Share privately",
+        "text": "Send your Duolingo email and password to WhatsApp support only."
+      },
+      {
+        "name": "Activate",
+        "text": "Super is applied to your account."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your password as soon as Super is confirmed."
+      }
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "id": 212,
+  "name": "iLovePDF Premium – 1 Year (2,000 AI Credits)",
+  "brand": "iLovePDF",
+  "brand_owner": "",
+  "group": "ilovepdf",
+  "category": "ai-productivity",
+  "hub_name": "iLovePDF",
+  "hub_slug": "ilovepdf",
+  "price_pkr": 1200,
+  "availability": "InStock",
+  "sku": "ILP-PREM-1Y",
+  "slug": "ilovepdf-premium-1-year-ai-credits",
+  "seo_title": "iLovePDF Premium 1 Year – Rs. 1,200 | Rs. 100 a Month",
+  "meta_description": "A year of iLovePDF Premium for Rs. 100 a month: unlimited merge, split, compress, edit and convert, plus 2,000 AI credits. Dedicated account, 24-hour warranty.",
+  "h1": "Every PDF Tool, No Limits, for a Year",
+  "subheadline": "Unlimited ad-free PDF tools plus 2,000 AI credits on a private account.",
+  "one_line_answer": "iLovePDF Premium for 1 year costs Rs. 1,200 at AI Digital Tools, about Rs. 100 a month. It's a dedicated ready account with unlimited ad-free PDF tools and 2,000 AI credits, with a 24-hour login and activation warranty.",
+  "spec": {
+    "Price": "Rs. 1,200 (Rs. 100 a month)",
+    "Duration": "12 months (2,000 AI credits)",
+    "Warranty": "24-hour login & activation",
+    "Type": "Dedicated ready account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Office Work Is Mostly PDFs",
+      "paragraphs": [
+        "Merging scanned CNIC copies, compressing a CV under 2 MB for a job portal, converting a client's PDF to Word. The free tier limits you at the worst moment. Premium removes the limits for a year."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Premium Toolkit",
+      "intro": "",
+      "items": [
+        {
+          "label": "Merge, split, compress",
+          "text": "with no file limits."
+        },
+        {
+          "label": "Edit, sign and watermark",
+          "text": "documents."
+        },
+        {
+          "label": "Convert",
+          "text": "to and from Word, Excel and PowerPoint."
+        },
+        {
+          "label": "2,000 AI credits",
+          "text": "for summaries and more."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Log in — Sign in straight away.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change the password and confirm Premium within 24 hours.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Keep the account email unchanged.",
+        "Download processed files."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "iLovePDF FAQ",
+  "faqs": [
+    {
+      "q": "How much is iLovePDF Premium for a year?",
+      "a": "Rs. 1,200 at AI Digital Tools."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "Yes, right away. Keep the email unchanged."
+    },
+    {
+      "q": "How long is the warranty?",
+      "a": "24 hours from delivery, so verify immediately."
+    },
+    {
+      "q": "Are AI credits included?",
+      "a": "Yes, 2,000."
+    },
+    {
+      "q": "PDF tool saal bhar ka?",
+      "a": "iLovePDF Rs. 1,200, sab tools unlimited."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "ilovepdf premium price pakistan",
+      "ilovepdf yearly"
+    ],
+    "Compare": [
+      "ilovepdf vs smallpdf",
+      "ilovepdf vs adobe acrobat"
+    ],
+    "How-to": [
+      "compress pdf under 2mb",
+      "merge scanned pdf"
+    ],
+    "Local / Roman Urdu": [
+      "pdf tool sasta",
+      "ilovepdf premium kaise"
+    ]
+  },
+  "entities": [
+    "iLovePDF",
+    "PDF tools",
+    "document conversion",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "ilovepdf-premium-1-year-ai-credits.webp",
+      "alt": "iLovePDF Premium – 1 Year (2,000 AI Credits), Rs 1,200"
+    }
+  ],
+  "share": {
+    "title": "iLovePDF 1 year – Rs. 1,200",
+    "description": "Unlimited PDF tools.",
+    "type": "product"
+  },
+  "schema_description": "Twelve-month iLovePDF Premium ready account with 2,000 AI credits and a 24-hour warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Compressing PDFs for Job Portals",
+    "iLovePDF vs Smallpdf",
+    "Signing PDFs Online"
+  ],
+  "howto": {
+    "name": "Start",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Log in",
+        "text": "Sign in straight away."
+      },
+      {
+        "name": "Secure",
+        "text": "Change the password and confirm Premium within 24 hours."
+      }
+    ]
+  }
+}

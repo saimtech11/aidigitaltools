@@ -1,0 +1,227 @@
+{
+  "id": 8,
+  "name": "CapCut Pro Team – 7 Days",
+  "brand": "CapCut",
+  "brand_owner": "",
+  "group": "capcut",
+  "category": "design-editing",
+  "hub_name": "CapCut",
+  "hub_slug": "capcut",
+  "price_pkr": 300,
+  "availability": "InStock",
+  "sku": "CPC-TEAM-7D",
+  "slug": "capcut-pro-team-7-days-full-warranty",
+  "seo_title": "CapCut Pro Team 7 Days – Rs. 300 | Warranty All Week",
+  "meta_description": "CapCut Pro Team for 7 days with warranty on every one of them. Templates, AI captions, slow-mo and background removal on 1–2 devices. Rs. 300 in PKR.",
+  "h1": "Seven Days of CapCut Pro, Covered From First Cut to Final Export",
+  "subheadline": "For Rs. 50 more than the basic week, the warranty covers all 7 days instead of 5.",
+  "one_line_answer": "CapCut Pro Team for 7 days costs Rs. 300 at AI Digital Tools. It is a ready email-and-password Team login for 1–2 devices with Pro templates, AI captions, slow motion and background removal, and a warranty covering Pro status for the full 7 days.",
+  "spec": {
+    "Price": "Rs. 300 (about Rs. 43 a day)",
+    "Duration": "7 days",
+    "Warranty": "7 days (loss of Pro status)",
+    "Type": "Ready Team login (email + password) · 1–2 devices, phone first",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Rs. 250 Week vs Rs. 300 Team Week",
+      "intro": "",
+      "note": "If your deadline falls on day 6 or 7, the extra Rs. 50 buys peace of mind.",
+      "head": [
+        "",
+        "CapCut Pro 7 Days",
+        "CapCut Pro Team 7 Days"
+      ],
+      "rows": [
+        [
+          "Price",
+          "Rs. 250",
+          "Rs. 300"
+        ],
+        [
+          "Warranty",
+          "5 days",
+          "Full 7 days"
+        ],
+        [
+          "Devices",
+          "1 phone + 1 PC",
+          "1–2 devices"
+        ],
+        [
+          "Sign-in order",
+          "Any",
+          "Phone first"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Your Pro Toolkit This Week",
+      "intro": "",
+      "items": [
+        {
+          "label": "Pro templates",
+          "text": "Drop your clips into ready-made trending edits."
+        },
+        {
+          "label": "AI captions",
+          "text": "Accurate subtitles without typing a word."
+        },
+        {
+          "label": "Smooth slow motion",
+          "text": "Turn a regular clip into a cinematic moment."
+        },
+        {
+          "label": "Background removal",
+          "text": "Cut yourself or your product out of any scene."
+        },
+        {
+          "label": "Clean exports",
+          "text": "No watermark on anything you render."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Editing Tonight",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Phone first — Sign in on your phone first using the email and password you receive.",
+          "what": ""
+        },
+        {
+          "when": "Add a second device — If needed, log in on one more phone or PC. That's the limit.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Common CapCut Mix-Ups",
+      "intro": "",
+      "items": [
+        {
+          "myth": "A third device won't hurt.",
+          "fact": "CapCut tracks devices closely. A third login triggers errors and voids the warranty."
+        },
+        {
+          "myth": "I can save the login and start next week.",
+          "fact": "Use it straight after delivery, because the 7 days are already running."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty Coverage",
+      "paragraphs": [
+        "If the account loses its Pro package at any point in the 7 days, we've got you covered. Logging in on more than 2 devices, causing repeated device-limit errors, or changing the email or password ends the warranty."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Do and Don't",
+      "intro": "",
+      "items": [
+        "Do sign in on your phone first.",
+        "Do export finished videos to local storage before day 7.",
+        "Don't exceed 2 devices.",
+        "Don't change the password, email or profile."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Team Plan Questions",
+  "faqs": [
+    {
+      "q": "How much is CapCut Pro Team for 7 days?",
+      "a": "Rs. 300 at AI Digital Tools, with a warranty covering Pro status for all 7 days on 1–2 devices."
+    },
+    {
+      "q": "Why sign in on my phone first?",
+      "a": "It's the recommended order for this Team login and helps avoid access errors. Add your PC after."
+    },
+    {
+      "q": "What's the difference from the Rs. 250 plan?",
+      "a": "This one covers all 7 days with warranty instead of 5, and allows 1–2 devices of any type."
+    },
+    {
+      "q": "What voids the warranty?",
+      "a": "More than 2 devices, repeated device-limit errors, or changing the email or password."
+    },
+    {
+      "q": "CapCut Team 7 din wala kya behtar hai?",
+      "a": "Haan, sirf Rs. 50 zyada mein poore 7 din ki warranty milti hai. Pehle phone par login karein aur 2 devices se zyada na chalayein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "capcut pro team 7 days price",
+      "capcut team plan pakistan"
+    ],
+    "Compare": [
+      "capcut pro vs capcut team",
+      "capcut 7 days 250 vs 300"
+    ],
+    "How-to": [
+      "how to log in capcut team account",
+      "capcut device limit error fix"
+    ],
+    "Local / Roman Urdu": [
+      "capcut team kaise use karein",
+      "capcut pro hafte ka"
+    ]
+  },
+  "entities": [
+    "CapCut",
+    "ByteDance",
+    "CapCut Pro Team",
+    "AI captions",
+    "background removal",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "capcut-pro-team-7-days-full-warranty.webp",
+      "alt": "CapCut Pro Team 7-day plan with full warranty, Rs 300"
+    }
+  ],
+  "share": {
+    "title": "CapCut Pro Team – 7 days fully covered",
+    "description": "Rs. 300, warranty every day, 1–2 devices. Templates, AI captions, no watermark.",
+    "type": "product"
+  },
+  "schema_description": "Seven-day CapCut Pro Team ready login for 1–2 devices with Pro templates, AI captions and watermark-free exports, warranty covering Pro status for all 7 days.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Why CapCut Logs You Out: Device Limits Explained",
+    "5 CapCut Templates That Work for Pakistani Small Businesses",
+    "Slow Motion in CapCut: Settings for Smooth Results"
+  ],
+  "howto": {
+    "name": "Start Editing Tonight",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Phone first",
+        "text": "Sign in on your phone first using the email and password you receive."
+      },
+      {
+        "name": "Add a second device",
+        "text": "If needed, log in on one more phone or PC. That's the limit."
+      }
+    ]
+  }
+}

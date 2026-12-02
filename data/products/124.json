@@ -1,0 +1,232 @@
+{
+  "id": 124,
+  "name": "JetBrains All Products Pack – 1 Year, Assisted Activation",
+  "brand": "JetBrains",
+  "brand_owner": "",
+  "group": "jetbrains",
+  "category": "developer-tools",
+  "hub_name": "JetBrains",
+  "hub_slug": "jetbrains",
+  "price_pkr": 1200,
+  "availability": "InStock",
+  "sku": "JB-ALL-1Y-ASSIST",
+  "slug": "jetbrains-pack-guided-setup-12-months",
+  "seo_title": "JetBrains Pack With Guided Setup – Rs. 1,200 for 12 Months",
+  "meta_description": "New to JetBrains? Get the All Products Pack for a year with step-by-step WhatsApp help through activation and Toolbox setup. Rs. 1,200, 1-year warranty.",
+  "h1": "Your First JetBrains Setup, With Someone Walking You Through It",
+  "subheadline": "The full IDE pack for 12 months, plus a human on WhatsApp who guides activation so you don't spend your evening fighting licence screens.",
+  "one_line_answer": "This is 12 months of the JetBrains All Products Pack for Rs. 1,200, activated with guided step-by-step help from WhatsApp support instead of a self-serve credential bundle, covering IntelliJ IDEA Ultimate, PyCharm Professional, WebStorm, Rider, CLion, DataGrip and more, with a 1-year warranty.",
+  "spec": {
+    "Price": "Rs. 1,200 (about Rs. 100 a month)",
+    "Duration": "1 year (12 months)",
+    "Warranty": "1 year · active All Products Pack licence",
+    "Type": "Guided assisted activation / account upgrade via WhatsApp",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "bullets",
+      "heading": "Is Hand-Holding Worth It for You?",
+      "intro": "**Guided activation suits you if**",
+      "items": [
+        "✅ You've only ever used VS Code or Code::Blocks",
+        "✅ Your bootcamp or FYP deadline leaves no time for licence troubleshooting",
+        "✅ You'd rather ask a person than read setup docs",
+        "✅ You're setting up two machines and want it done right the first time",
+        "❌ You already know Toolbox and just want login details",
+        "❌ You want to finish setup on your own at 3 a.m. without waiting for a reply"
+      ],
+      "note": "**The ready-account version suits you better if**"
+    },
+    {
+      "type": "text",
+      "heading": "Same Pack, Different Delivery",
+      "paragraphs": [
+        "The IDEs are identical to the ready-account option: IntelliJ IDEA Ultimate, PyCharm Professional, WebStorm, CLion, Rider, PhpStorm, GoLand, DataGrip, RubyMine, RustRover, plus ReSharper and the .NET tools. The price is the same Rs. 1,200. The difference is how you get there. Instead of a bundle of tokens to configure yourself, support takes you through registration, Toolbox installation and activation one step at a time on WhatsApp."
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "A Guided Activation, Step by Step",
+      "intro": "",
+      "items": [
+        {
+          "when": "Before you pay — Back up any custom keymaps, IDE settings and local repositories you care about.",
+          "what": ""
+        },
+        {
+          "when": "Checkout — Order and send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast.",
+          "what": ""
+        },
+        {
+          "when": "Straight after — Message WhatsApp with your receipt. Because this is guided, the walkthrough starts only when you make contact.",
+          "what": ""
+        },
+        {
+          "when": "Walkthrough — Follow the instructions for registration, Toolbox and activation as support sends them.",
+          "what": ""
+        },
+        {
+          "when": "Activation confirmed — If your own JetBrains login was used during setup, change its password right away.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "The Security Habit That Matters Most",
+      "intro": "",
+      "items": [
+        {
+          "label": "Share privately",
+          "text": "If temporary access to your own account is needed, share it only inside the WhatsApp support chat, never in a group or public post."
+        },
+        {
+          "label": "Change the password after",
+          "text": "Once activation is confirmed, set a new password so only you can sign in from then on."
+        },
+        {
+          "label": "Follow the rules you're given",
+          "text": "Support shares account and usage rules during onboarding. Keeping to them is what keeps the warranty valid."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "What Twelve Months of Cover Means",
+      "paragraphs": [
+        "The 1-year warranty covers an active All Products Pack licence for all 12 months. If access drops because of a problem on the supplier side, send a screenshot on WhatsApp and support will help. It depends on you following the guided usage and account rules shared during onboarding. Ignoring those rules can end the cover."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "JetBrains Words You'll Hear During Setup",
+      "intro": "",
+      "items": [
+        {
+          "label": "Toolbox App",
+          "text": "JetBrains' small launcher that installs, updates and manages all your IDEs from one window."
+        },
+        {
+          "label": "All Products Pack",
+          "text": "The JetBrains bundle that covers the full desktop IDE line-up instead of one tool."
+        },
+        {
+          "label": "Community Edition",
+          "text": "The free versions of IntelliJ and PyCharm, which leave out web, database and enterprise features."
+        },
+        {
+          "label": "Keymap",
+          "text": "Your keyboard shortcut layout. Export it before activation if you've customised it."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Small Prep That Saves a Big Headache",
+      "intro": "",
+      "items": [
+        "Push your projects to GitHub or GitLab before you start.",
+        "Note which IDEs you actually need so you don't download all ten at once on a slow connection.",
+        "Keep your phone handy for WhatsApp replies during the walkthrough."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "First-Timers Usually Ask",
+  "faqs": [
+    {
+      "q": "What does guided JetBrains activation cost?",
+      "a": "Rs. 1,200 at AI Digital Tools for 12 months of the All Products Pack with step-by-step WhatsApp setup help and a 1-year warranty."
+    },
+    {
+      "q": "Why choose this over the ready account at the same price?",
+      "a": "You get a person guiding you through registration, Toolbox and activation. It's meant for people who would rather not configure credentials on their own."
+    },
+    {
+      "q": "Do I have to give my own JetBrains password?",
+      "a": "Only if your own account is used during setup. Share it privately in the support chat, then change the password as soon as activation is confirmed."
+    },
+    {
+      "q": "When does setup actually begin?",
+      "a": "When you message WhatsApp with your receipt. Do that right after paying so onboarding isn't delayed."
+    },
+    {
+      "q": "JetBrains guided setup ke sath kaise lein?",
+      "a": "Rs. 1,200 bhej kar receipt foran WhatsApp karein. Support step by step activation karwayega. Agar apna account use hua ho to activation ke baad password zaroor badlein. 1 saal ki warranty hai."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "jetbrains activation service pakistan",
+      "intellij ultimate 1 year pakistan"
+    ],
+    "Compare": [
+      "jetbrains ready account vs assisted activation",
+      "clion vs code blocks for students"
+    ],
+    "How-to": [
+      "how to activate jetbrains all products pack",
+      "how to set up pycharm professional first time"
+    ],
+    "Local / Roman Urdu": [
+      "jetbrains activate kaise karein",
+      "pycharm pro setup madad"
+    ]
+  },
+  "entities": [
+    "JetBrains s.r.o.",
+    "JetBrains All Products Pack",
+    "IntelliJ IDEA Ultimate",
+    "PyCharm Professional",
+    "CLion",
+    "Rider",
+    "JetBrains Toolbox App",
+    "WhatsApp",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "jetbrains-pack-guided-setup-12-months.webp",
+      "alt": "WhatsApp chat guiding JetBrains All Products Pack activation, 12 months for Rs 1,200"
+    }
+  ],
+  "share": {
+    "title": "JetBrains for a year, set up with you – Rs. 1,200",
+    "description": "All Products Pack with step-by-step WhatsApp activation help. 1-year warranty, pay in PKR.",
+    "type": "product"
+  },
+  "schema_description": "Twelve-month JetBrains All Products Pack delivered through guided assisted activation over WhatsApp, with a 1-year warranty on an active licence.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "From Code::Blocks to CLion: A Gentle Upgrade Path for C++ Students",
+    "Backing Up Your IDE Settings Before Any Reinstall",
+    "The Bootcamp Developer's Guide to Picking the Right JetBrains IDE"
+  ],
+  "howto": {
+    "name": "A Guided Activation, Step by Step",
+    "steps": [
+      {
+        "name": "Before you pay",
+        "text": "Back up any custom keymaps, IDE settings and local repositories you care about."
+      },
+      {
+        "name": "Checkout",
+        "text": "Order and send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast."
+      },
+      {
+        "name": "Straight after",
+        "text": "Message WhatsApp with your receipt. Because this is guided, the walkthrough starts only when you make contact."
+      },
+      {
+        "name": "Walkthrough",
+        "text": "Follow the instructions for registration, Toolbox and activation as support sends them."
+      },
+      {
+        "name": "Activation confirmed",
+        "text": "If your own JetBrains login was used during setup, change its password right away."
+      }
+    ]
+  }
+}

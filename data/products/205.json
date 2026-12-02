@@ -1,0 +1,185 @@
+{
+  "id": 205,
+  "name": "Xingtu (醒图) SVIP – 7 Days (1 Device)",
+  "brand": "Xingtu",
+  "brand_owner": "",
+  "group": "xingtu",
+  "category": "design-editing",
+  "hub_name": "Xingtu",
+  "hub_slug": "xingtu",
+  "price_pkr": 700,
+  "availability": "InStock",
+  "sku": "XINGTU-SVIP-7D",
+  "slug": "xingtu-svip-7-days",
+  "seo_title": "Xingtu SVIP 7 Days – Rs. 700 | Every Viral Template",
+  "meta_description": "A week of Xingtu (醒图) SVIP on one phone: every SVIP filter, makeup look and viral template, with no Chinese payment app. iOS & Android. Rs. 700.",
+  "h1": "The Viral Photo Templates, Unlocked for a Week",
+  "subheadline": "ByteDance's Xingtu photo editor at SVIP level on one iOS or Android phone.",
+  "one_line_answer": "Xingtu (醒图) SVIP for 7 days costs Rs. 700 at AI Digital Tools. It's a ready account using a private +1 US phone number and OTP link, for 1 iOS or Android phone, with a 7-day warranty covering system-side SVIP drops only.",
+  "spec": {
+    "Price": "Rs. 700",
+    "Duration": "7 days",
+    "Warranty": "7-day (system-side drops only)",
+    "Type": "Ready account (+1 phone + OTP link), 1 phone",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why This Plan",
+      "paragraphs": [
+        "Those trending edits with Chinese app watermarks come from Xingtu. A week of SVIP unlocks every exclusive filter and template, which is ideal for an event or a photo dump."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Xingtu Options",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Plan",
+        "Price",
+        "Includes"
+      ],
+      "rows": [
+        [
+          "SVIP 7 days",
+          "Rs. 700",
+          "Everything"
+        ],
+        [
+          "VIP 30 days",
+          "Rs. 1,100",
+          "Standard VIP"
+        ],
+        [
+          "SVIP 30 days",
+          "Rs. 1,300",
+          "Everything"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ One Phone, Strictly",
+      "intro": "",
+      "items": [
+        "Log in on 1 iOS or Android phone only. A second device logs you out and voids the warranty.",
+        "Switch +86 to +1 before pasting the phone number.",
+        "Never log out, uninstall the app or edit account settings."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Log In",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Set +1 — Choose the +1 country code.",
+          "what": ""
+        },
+        {
+          "when": "Get OTP — Use the private OTP link to sign in.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Save edits to your gallery."
+      ]
+    }
+  ],
+  "faq_heading": "Xingtu FAQ",
+  "faqs": [
+    {
+      "q": "How much is Xingtu SVIP for 7 days?",
+      "a": "Rs. 700 at AI Digital Tools."
+    },
+    {
+      "q": "Do I need a Chinese payment app?",
+      "a": "No."
+    },
+    {
+      "q": "Which country code do I use?",
+      "a": "+1 (USA), with the OTP link we send."
+    },
+    {
+      "q": "What does the warranty cover?",
+      "a": "System-side drops only. A second-device login voids it."
+    },
+    {
+      "q": "Xingtu kaise chalayein?",
+      "a": "+1 code chunein, OTP link se login. Rs. 700, ek phone."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "xingtu svip price",
+      "xingtu vip pakistan"
+    ],
+    "Compare": [
+      "xingtu vs meitu",
+      "xingtu vip vs svip"
+    ],
+    "How-to": [
+      "xingtu templates",
+      "xingtu login +1"
+    ],
+    "Local / Roman Urdu": [
+      "xingtu app kya hai",
+      "xingtu sasta"
+    ]
+  },
+  "entities": [
+    "Xingtu",
+    "醒图",
+    "ByteDance",
+    "photo editing",
+    "templates"
+  ],
+  "images": [
+    {
+      "file": "xingtu-svip-7-days.webp",
+      "alt": "Xingtu (醒图) SVIP – 7 Days (1 Device), Rs 700"
+    }
+  ],
+  "share": {
+    "title": "Xingtu SVIP 7 days – Rs. 700",
+    "description": "Viral templates, one phone.",
+    "type": "product"
+  },
+  "schema_description": "Xingtu SVIP ready account for 7 days on one phone with a 7-day warranty covering system-side drops.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Xingtu vs Meitu",
+    "Recreating Viral Photo Edits",
+    "Using Chinese Creative Apps From Pakistan"
+  ],
+  "howto": {
+    "name": "Log In",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Set +1",
+        "text": "Choose the +1 country code."
+      },
+      {
+        "name": "Get OTP",
+        "text": "Use the private OTP link to sign in."
+      }
+    ]
+  }
+}

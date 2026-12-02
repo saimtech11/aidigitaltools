@@ -1,0 +1,283 @@
+---
+import { SITE } from '../../config/site';
+import { categoryOf } from '../../config/categories';
+import { getHubs, durationDays, hubPath } from '../../lib/catalog';
+import { hubCrumbs } from '../../lib/crumbs';
+import { serialise, organizationNode, websiteNode, collectionPageNode, breadcrumbNode, faqNode, webPageNode } from '../../lib/schema';
+import { formatPKR, shortDate, monthYear, fitTitle, truncate } from '../../lib/format';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PriceTable from '../../components/PriceTable.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import Faq from '../../components/Faq.astro';
+import PriceBlock from '../../components/PriceBlock.astro';
+
+export async function getStaticPaths() {
+  const hubs = await getHubs();
+  return hubs.map((hub) => ({ params: { hub: hub.slug }, props: { hub } }));
+}
+
+const hubs = await getHubs();
+
+const { hub } = Astro.props;
+const category = categoryOf(hub.category);
+const path = hubPath(hub.slug);
+const url = `${SITE.url}${path}`;
+const crumbs = hubCrumbs(hub.name, hub.slug, hub.category);
+const priced = hub.products.filter((p) => p.price_pkr !== null);
+const cheapest = priced[0] ?? null;
+const min = hub.minPrice;
+const max = hub.maxPrice;
+const longest = [...hub.products].sort((a, b) => durationDays(b) - durationDays(a) || b.id - a.id)[0];
+const checked = hub.products.map((p) => p.last_updated).sort().at(-1) ?? '';
+const siblings = hubs.filter((h) => h.category === hub.category && h.slug !== hub.slug).slice(0, 4);
+
+const priceHeadline = min === null ? 'Live PKR Quote' : `Plans from Rs. ${min}`;
+
+const title = fitTitle([
+  `${hub.name} Price in Pakistan – ${priceHeadline} | AI Digital Tools`,
+  `${hub.name} Price in Pakistan – ${priceHeadline}`,
+  `${hub.name} Price in Pakistan | AI Digital Tools`,
+  `${hub.name} Price in Pakistan`,
+]);
+const description = truncate(
+  min === null
+    ? `${hub.name} plans in Pakistan, quoted live in PKR. Pay with JazzCash or EasyPaisa and get delivery on WhatsApp.`
+    : `${hub.name} plans in Pakistan from Rs. ${new Intl.NumberFormat('en-PK').format(min)}. Compare ${hub.products.length} plans, pay with JazzCash or EasyPaisa, delivered on WhatsApp.`,
+  155,
+);
+
+const oneLine =
+  min === null
+    ? `${hub.name} plans at AI Digital Tools are quoted live in PKR. Tell us which plan you need on WhatsApp and we will share today's price. Payment is by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast, with delivery on WhatsApp.`
+    : `${hub.name} plans at AI Digital Tools start at ${formatPKR(min)} for ${cheapest?.spec.Duration ?? 'the entry plan'}. Pay with JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and get delivery on WhatsApp.`;
+
+const faqs = [
+  {
+    q: `How much does ${hub.name} cost in Pakistan?`,
+    a:
+      min === null
+        ? `${hub.name} plans are quote-priced in PKR. Message on WhatsApp with the plan you want and we will confirm today's price before you pay.`
+        : `${hub.name} plans start at ${formatPKR(min)} and go up to ${formatPKR(max as number)} across ${hub.products.length} options. The cheapest is ${cheapest?.name}, and USD figures on the site are approximate.`,
+  },
+  {
+    q: `Which ${hub.name} plan lasts the longest?`,
+    a: longest
+      ? `The longest plan in this hub is ${longest.name}, with ${longest.spec.Duration ?? 'the duration listed on its product page'}. You can compare every duration in the price table above.`
+      : `Plan lengths vary by product. The duration for each option is listed on its product page.`,
+  },
+  {
+    q: `Is there a warranty on ${hub.name} plans?`,
+    a: cheapest
+      ? `Yes. Warranty is stated on each plan; the entry plan includes ${cheapest.spec.Warranty ?? 'the warranty listed on its product page'}. If access stops working within the warranty window, message us with a screenshot and we will fix or replace it.`
+      : `Warranty terms are listed on each product page. Message us on WhatsApp if you want the details for a specific plan.`,
+  },
+  {
+    q: `How can I pay for ${hub.name} in Pakistan?`,
+    a: `You can pay in PKR with ${SITE.payments.join(', ')}. No international card is required for the plans listed here.`,
+  },
+  {
+    q: `How is ${hub.name} delivered?`,
+    a: `Delivery is on WhatsApp. After your payment is confirmed, we send the account details, licence key or access instructions for the plan you ordered.`,
+  },
+];
+
+const schema = serialise([
+  organizationNode(),
+  websiteNode(),
+  webPageNode({
+    url,
+    name: `${hub.name} Price in Pakistan`,
+    description,
+    dateModified: checked,
+  }),
+  collectionPageNode({
+    url,
+    name: `${hub.name} Price in Pakistan`,
+    description,
+    dateModified: checked,
+    items: hub.products.map((p) => ({ name: p.name, url: `${SITE.url}${hubPath(p.hub_slug)}${p.slug}/` })),
+  }),
+  breadcrumbNode(crumbs, url),
+  faqNode(faqs, url),
+]);
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  path={path}
+  ogImage={`/og/hub-${hub.slug}.png`}
+  schema={schema}
+>
+  <div class="wrap hub" data-pagefind-body data-pagefind-meta={`brand:${hub.name}`}>
+    <Breadcrumbs items={crumbs} />
+
+    <header class="hub__head">
+      <p class="eyebrow">{category.label}</p>
+      <h1>{hub.name} Price in Pakistan <span class="h1-note">(Updated {monthYear()})</span></h1>
+      <p class="answer" id="answer">
+        <span class="answer__label">Quick answer</span>
+        {oneLine}
+      </p>
+      <p class="small muted">
+        {hub.products.length} plans · {min === null ? 'Live PKR quote' : `From ${formatPKR(min)}`} · Prices checked {shortDate(checked)}
+      </p>
+    </header>
+
+    <section aria-labelledby="plans-heading">
+      <h2 id="plans-heading">{hub.name} Plans &amp; Prices in PKR</h2>
+      <PriceTable products={hub.products} caption={`${hub.name} plans compared by price`} />
+    </section>
+
+    <section class="hub__grid-section" aria-labelledby="all-plans">
+      <h2 id="all-plans">All {hub.name} plans</h2>
+      <div class="grid grid--cards">
+        {hub.products.map((product) => <ProductCard product={product} />)}
+      </div>
+    </section>
+
+    <section aria-labelledby="how-to-buy">
+      <h2 id="how-to-buy">How to buy {hub.name} in Pakistan</h2>
+      <ol class="steps">
+        <li>Pick the {hub.name} plan that matches your duration and budget from the table above.</li>
+        <li>Tap “Order on WhatsApp” and send us the plan name and SKU.</li>
+        <li>Pay in PKR with {SITE.payments.join(', ')}.</li>
+        <li>Receive your access details, key or account instructions on WhatsApp once payment is confirmed.</li>
+      </ol>
+      <p class="small muted">
+        Prices in this table were last checked {shortDate(checked)}. USD figures are approximate; you always pay in PKR.
+      </p>
+    </section>
+
+    <Faq heading={`${hub.name} buying questions`} faqs={faqs} id="hub-faq" />
+
+    {
+      siblings.length > 0 && (
+        <section aria-labelledby="siblings">
+          <h2 id="siblings">Other {category.label.toLowerCase()} brands</h2>
+          <div class="grid grid--hubs">
+            {siblings.map((sibling) => (
+              <a class="sibling" href={hubPath(sibling.slug)}>
+                <span class="sibling__name">{sibling.name}</span>
+                <span class="small muted">{sibling.products.length} plans</span>
+                <PriceBlock price={sibling.minPrice} compact />
+              </a>
+            ))}
+          </div>
+        </section>
+      )
+    }
+  </div>
+</BaseLayout>
+
+<style>
+  .hub {
+    padding-block: var(--s-5) var(--s-8);
+  }
+
+  .eyebrow {
+    font-size: var(--fs--1);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--brand);
+    font-weight: 600;
+    margin-bottom: var(--s-2);
+  }
+
+  .hub__head {
+    margin-block: 0 var(--s-6);
+  }
+
+  .h1-note {
+    display: block;
+    font-size: var(--fs-1);
+    font-weight: 500;
+    color: var(--muted);
+    letter-spacing: 0;
+  }
+
+  .answer {
+    max-width: var(--measure);
+    padding: var(--s-4) var(--s-5);
+    border: 1px solid color-mix(in srgb, var(--brand) 30%, var(--border));
+    border-left-width: 4px;
+    border-radius: var(--radius-sm);
+    background: color-mix(in srgb, var(--brand) 4%, var(--bg));
+    margin-block: var(--s-4);
+  }
+
+  .answer__label {
+    display: block;
+    font-family: 'Sora', system-ui, sans-serif;
+    font-size: var(--fs--1);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--brand);
+    margin-bottom: var(--s-1);
+  }
+
+  .hub__grid-section {
+    margin-block: var(--s-7);
+  }
+
+  section {
+    margin-block: var(--s-7);
+  }
+
+  h2 {
+    margin-bottom: var(--s-4);
+  }
+
+  .steps {
+    counter-reset: step;
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: var(--s-3);
+    max-width: var(--measure);
+  }
+
+  .steps li {
+    counter-increment: step;
+    position: relative;
+    padding-left: var(--s-7);
+  }
+
+  .steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--brand);
+    color: #fff;
+    font-family: 'Sora', system-ui, sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
+  .sibling {
+    display: grid;
+    gap: var(--s-1);
+    padding: var(--s-4);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    text-decoration: none;
+    background: var(--bg);
+  }
+
+  .sibling:hover {
+    border-color: var(--brand);
+  }
+
+  .sibling__name {
+    font-family: 'Sora', system-ui, sans-serif;
+    font-weight: 600;
+  }
+</style>

@@ -1,0 +1,27 @@
+---
+import type { Crumb } from '../lib/schema';
+
+interface Props {
+  items: Crumb[];
+}
+
+const { items } = Astro.props;
+const toPath = (url: string): string => url.replace(/^https?:\/\/[^/]+/, '') || '/';
+const trail = items.map((item, index) => ({
+  name: item.name,
+  href: toPath(item.url),
+  current: index === items.length - 1,
+}));
+---
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    {
+      trail.map((item) => (
+        <li>
+          {item.current ? <span aria-current="page">{item.name}</span> : <a href={item.href}>{item.name}</a>}
+        </li>
+      ))
+    }
+  </ol>
+</nav>

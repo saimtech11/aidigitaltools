@@ -1,0 +1,166 @@
+{
+  "id": 185,
+  "name": "Spotify Premium – 2 Months (Ready Account)",
+  "brand": "Spotify",
+  "brand_owner": "",
+  "group": "spotify",
+  "category": "streaming-entertainment",
+  "hub_name": "Spotify",
+  "hub_slug": "spotify",
+  "price_pkr": 1500,
+  "availability": "InStock",
+  "sku": "SPOT-2M-READY",
+  "slug": "spotify-premium-2-months-no-card",
+  "seo_title": "Spotify Premium 2 Months – Rs. 1,500 | No Card Needed",
+  "meta_description": "Two months of Spotify Premium on a private ready account with no debit card: ad-free, offline downloads and unlimited skips. Rs. 1,500, 2-month warranty.",
+  "h1": "Two Months of Ad-Free Spotify, No Card Needed",
+  "subheadline": "A ready Premium account you just sign into.",
+  "one_line_answer": "Spotify Premium for 2 months costs Rs. 1,500 at AI Digital Tools. It's a dedicated ready account with no personal card required, giving ad-free listening, offline downloads and unlimited skips, with a 2-month warranty.",
+  "spec": {
+    "Price": "Rs. 1,500 (Rs. 750 a month)",
+    "Duration": "2 months",
+    "Warranty": "2 months",
+    "Type": "Dedicated ready account (no card)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "No Card, No Problem",
+      "paragraphs": [
+        "Many people in Pakistan can't add an international card to Spotify. A ready account skips billing entirely: log in and listen."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Premium Gives You",
+      "intro": "",
+      "items": [
+        {
+          "label": "No ads",
+          "text": "on music or podcasts."
+        },
+        {
+          "label": "Offline downloads",
+          "text": "for flights and patchy signal."
+        },
+        {
+          "label": "Unlimited skips",
+          "text": "and higher audio quality."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Listening",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your login.",
+          "what": ""
+        },
+        {
+          "when": "Listen — Sign in on phone, desktop or web.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the email, password or billing.",
+        "Note your favourite playlist links before month 2 ends."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Spotify Ready FAQ",
+  "faqs": [
+    {
+      "q": "How much is Spotify Premium for 2 months?",
+      "a": "Rs. 1,500 at AI Digital Tools."
+    },
+    {
+      "q": "Do I need a card?",
+      "a": "No."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No. That voids the warranty."
+    },
+    {
+      "q": "Can I keep my playlists?",
+      "a": "Save the playlist links to move them later."
+    },
+    {
+      "q": "Spotify bina card?",
+      "a": "Rs. 1,500 mein 2 mahine, card ki zaroorat nahi."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "spotify premium price pakistan",
+      "spotify without card"
+    ],
+    "Compare": [
+      "spotify ready vs family slot",
+      "spotify vs youtube music"
+    ],
+    "How-to": [
+      "spotify offline download",
+      "transfer spotify playlists"
+    ],
+    "Local / Roman Urdu": [
+      "spotify sasta",
+      "spotify bina card"
+    ]
+  },
+  "entities": [
+    "Spotify",
+    "Spotify Premium",
+    "music streaming",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "spotify-premium-2-months-no-card.webp",
+      "alt": "Spotify Premium – 2 Months (Ready Account), Rs 1,500"
+    }
+  ],
+  "share": {
+    "title": "Spotify Premium 2M – Rs. 1,500",
+    "description": "No card, ad-free.",
+    "type": "product"
+  },
+  "schema_description": "Two-month Spotify Premium ready account with no card required, 2-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Spotify in Pakistan Without a Card",
+    "Spotify vs YouTube Music",
+    "Moving Playlists Between Accounts"
+  ],
+  "howto": {
+    "name": "Start Listening",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your login."
+      },
+      {
+        "name": "Listen",
+        "text": "Sign in on phone, desktop or web."
+      }
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": 120,
+  "name": "iCloud+ 2TB Family Sharing Slot – 12 Months",
+  "brand": "iCloud+",
+  "brand_owner": "Apple Inc",
+  "group": "apple-icloud",
+  "category": "software-cloud",
+  "hub_name": "iCloud+",
+  "hub_slug": "apple-icloud",
+  "price_pkr": 12000,
+  "availability": "InStock",
+  "sku": "ICLOUD-2TB-SLOT-12M",
+  "slug": "icloud-plus-2tb-family-slot-1-year",
+  "seo_title": "iCloud+ 2TB 1 Year – Rs. 12,000 | Family Sharing Slot",
+  "meta_description": "A full year of 2TB iCloud+ on your own Apple ID through Family Sharing, with no renewals and no password sharing. Photos, backups and Private Relay. Rs. 12,000.",
+  "h1": "A Year of 2TB iCloud, Set Once and Forgotten",
+  "subheadline": "2TB iCloud+ added to your own Apple ID through a Family Sharing invite. No password needed.",
+  "one_line_answer": "An iCloud+ 2TB Family Sharing slot for 12 months costs Rs. 12,000 at AI Digital Tools. You're invited into a Family Sharing group on your own Apple ID, with no password shared, giving 2TB storage and iCloud+ features, and a 12-month warranty.",
+  "spec": {
+    "Price": "Rs. 12,000",
+    "Duration": "12 months",
+    "Warranty": "12 months",
+    "Type": "Family Sharing invite on your own Apple ID",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why Now",
+      "paragraphs": [
+        "Storage shouldn't be something you think about every month. One payment gives your iPhone, iPad and Mac a year of 2TB backups and the iCloud+ privacy features."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Is My Data Private?",
+      "paragraphs": [
+        "Yes. In Apple Family Sharing, each member's photos, files and backups stay in their own Apple ID. Others in the group share the storage pool, not your content."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Also Included With iCloud+",
+      "intro": "",
+      "items": [
+        {
+          "label": "Private Relay",
+          "text": "for Safari browsing."
+        },
+        {
+          "label": "Hide My Email",
+          "text": "for sign-ups."
+        },
+        {
+          "label": "Device backups",
+          "text": "including WhatsApp chat history."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Before You Order",
+      "intro": "",
+      "items": [
+        "Check your Apple ID: Settings → Messages → iMessage ON → Send & Receive, then send that exact email or number.",
+        "Make sure you're not already in another Family Sharing group.",
+        "Never share your Apple ID password. Activation is by Family Sharing invite."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Join",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 12,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Send Apple ID — Share your verified Apple ID email or number.",
+          "what": ""
+        },
+        {
+          "when": "Accept — Accept the Family Sharing invite on your device.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "Covers 2TB access for all 12 months. Don't leave the Family group during your term."
+      ]
+    }
+  ],
+  "faq_heading": "iCloud+ Slot FAQ",
+  "faqs": [
+    {
+      "q": "How much is iCloud+ 2TB for 12 months in Pakistan?",
+      "a": "Rs. 12,000 at AI Digital Tools via a Family Sharing slot."
+    },
+    {
+      "q": "Do you need my Apple ID password?",
+      "a": "No. Only your Apple ID email or number for the invite."
+    },
+    {
+      "q": "Can others see my photos?",
+      "a": "No. Each member's data stays private."
+    },
+    {
+      "q": "What if I'm already in a family group?",
+      "a": "Leave it first. You can only be in one group."
+    },
+    {
+      "q": "iCloud saal bhar ka?",
+      "a": "2TB iCloud slot Rs. 12,000 mein 12 mahine. Password nahi chahiye, sirf Apple ID."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "icloud 2tb price pakistan",
+      "icloud plus 12 months"
+    ],
+    "Compare": [
+      "icloud vs google one",
+      "icloud 200gb vs 2tb"
+    ],
+    "How-to": [
+      "icloud family sharing invite",
+      "fix icloud storage full"
+    ],
+    "Local / Roman Urdu": [
+      "icloud storage full",
+      "icloud sasta"
+    ]
+  },
+  "entities": [
+    "iCloud+",
+    "Apple",
+    "Family Sharing",
+    "iPhone backup",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "icloud-plus-2tb-family-slot-1-year.webp",
+      "alt": "iCloud+ 2TB Family Sharing Slot – 12 Months, Rs 12,000"
+    }
+  ],
+  "share": {
+    "title": "iCloud+ 2TB 12M – Rs. 12,000",
+    "description": "Family Sharing slot, no password.",
+    "type": "product"
+  },
+  "schema_description": "iCloud+ 2TB Family Sharing slot for 12 months on the buyer's own Apple ID with a 12-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Fixing 'iCloud Storage Full' for Good",
+    "iCloud vs Google One for iPhone Users",
+    "Backing Up WhatsApp to iCloud"
+  ],
+  "howto": {
+    "name": "Join",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 12,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Send Apple ID",
+        "text": "Share your verified Apple ID email or number."
+      },
+      {
+        "name": "Accept",
+        "text": "Accept the Family Sharing invite on your device."
+      }
+    ]
+  }
+}

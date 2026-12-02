@@ -1,0 +1,219 @@
+{
+  "id": 10,
+  "name": "CapCut Pro Space Upgrade on Your Own Account – 30 Days",
+  "brand": "CapCut",
+  "brand_owner": "",
+  "group": "capcut",
+  "category": "design-editing",
+  "hub_name": "CapCut",
+  "hub_slug": "capcut",
+  "price_pkr": 900,
+  "availability": "InStock",
+  "sku": "CPC-SPACE-30D",
+  "slug": "capcut-pro-own-account-space-invite-30-days",
+  "seo_title": "CapCut Pro on Your Own Account – 30 Days, Rs. 900",
+  "meta_description": "Keep your own CapCut login and add Pro through a private Space invite. No password shared, watermark-free exports, 28-day warranty. Rs. 900 for 30 days.",
+  "h1": "Keep Your CapCut. Just Make It Pro.",
+  "subheadline": "No new email to remember and no password to share. Click an invite link and your own account joins a Pro Space for 30 days.",
+  "one_line_answer": "The CapCut Pro Space Upgrade costs Rs. 900 for 30 days at AI Digital Tools. A private invite link adds your own CapCut account to a Pro Space, with no password needed, unlocking Pro effects, auto-captions and watermark-free exports, with a 28-day warranty.",
+  "spec": {
+    "Price": "Rs. 900 (Rs. 30 a day)",
+    "Duration": "30 days",
+    "Warranty": "28 days from activation",
+    "Type": "Your own account, upgraded via private Space invite link · no password",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Your Login, Your Drafts, Your Followers",
+      "paragraphs": [
+        "Ready-made logins work, but they mean juggling two accounts and remembering which one has which draft. If your CapCut is tied to your TikTok habits and your project history, you probably want to keep it. This plan does exactly that. We send a private Space invite link, you open it while signed into your own account, and Pro features appear inside the Space. Nobody ever asks for your password."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Own-Account Upgrade vs Ready Login",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "Space Upgrade (this)",
+        "Personal ready login"
+      ],
+      "rows": [
+        [
+          "Account used",
+          "Your own",
+          "One we provide"
+        ],
+        [
+          "Password shared",
+          "Never",
+          "Not applicable"
+        ],
+        [
+          "Price for 30 days",
+          "Rs. 900",
+          "Rs. 700"
+        ],
+        [
+          "Warranty",
+          "28 days",
+          "30 days"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Joining the Pro Space",
+      "intro": "",
+      "items": [
+        {
+          "when": "Back up — Save your existing drafts locally before joining any Space.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Send Rs. 900 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Click the link — Open the private invite while signed into your CapCut and join the Space.",
+          "what": ""
+        },
+        {
+          "when": "Edit — Pro effects, transitions, auto-captions, AI cutout and clean exports are live.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "What Spaces Do and Don't Do",
+      "intro": "",
+      "items": [
+        {
+          "myth": "My drafts will move automatically and safely.",
+          "fact": "We can't guarantee how CapCut syncs drafts across Spaces, so back them up first."
+        },
+        {
+          "myth": "Everything in the Space is completely private.",
+          "fact": "Projects are private by default, but Space admins may have visibility. Avoid uploading sensitive media there and export finished clips straight to your device."
+        },
+        {
+          "myth": "I can leave and rejoin whenever.",
+          "fact": "Leaving removes Pro immediately and ends the warranty."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "28-Day Warranty",
+      "paragraphs": [
+        "From activation, if your Pro access inside the Space drops because of a supplier-side issue, send a screenshot on WhatsApp. Leaving the Space yourself removes Pro and voids the warranty."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Four Rules",
+      "intro": "",
+      "items": [
+        "Back up drafts locally before joining or leaving any Space.",
+        "Don't leave the invited Space during your term.",
+        "Don't store private, sensitive media in shared Space folders.",
+        "Never share your password. Activation is by link only."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Space Upgrade Questions",
+  "faqs": [
+    {
+      "q": "Can I get CapCut Pro on my existing account in Pakistan?",
+      "a": "Yes. The Space Upgrade from AI Digital Tools costs Rs. 900 for 30 days and adds Pro to your own account through an invite link, with a 28-day warranty."
+    },
+    {
+      "q": "Do you need my CapCut password?",
+      "a": "No. You click the invite link while logged in yourself."
+    },
+    {
+      "q": "Can the Space admin see my videos?",
+      "a": "Projects are private by default, but admins may have visibility into the shared Space. Keep sensitive media out of it and export finished clips to your device."
+    },
+    {
+      "q": "What if I leave the Space by mistake?",
+      "a": "Pro is removed immediately and the warranty ends, so stay in the Space for the whole term."
+    },
+    {
+      "q": "Apne CapCut account par Pro kaise lagayein?",
+      "a": "Pehle drafts backup karein, Rs. 900 bhejein, phir invite link apne account se kholein. Password ki zaroorat nahi. Space leave na karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "capcut pro own account upgrade pakistan",
+      "capcut pro space invite"
+    ],
+    "Compare": [
+      "capcut space upgrade vs ready account",
+      "capcut team space vs personal"
+    ],
+    "How-to": [
+      "how to join capcut space",
+      "capcut pro without sharing password"
+    ],
+    "Local / Roman Urdu": [
+      "apne account par capcut pro",
+      "capcut space kya hai"
+    ]
+  },
+  "entities": [
+    "CapCut",
+    "ByteDance",
+    "CapCut Space",
+    "auto-captions",
+    "AI cutout",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "capcut-pro-own-account-space-invite-30-days.webp",
+      "alt": "CapCut Pro upgrade on your own account via Space invite, Rs 900"
+    }
+  ],
+  "share": {
+    "title": "CapCut Pro on your own account – Rs. 900",
+    "description": "Private invite link, no password. 30 days of Pro, 28-day warranty.",
+    "type": "product"
+  },
+  "schema_description": "Thirty-day CapCut Pro upgrade on the buyer's own account via a private Space invite link, no password required, with a 28-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "CapCut Spaces Explained: Privacy, Drafts and Admins",
+    "How to Back Up CapCut Drafts Before Switching Accounts",
+    "Own Account or Ready Login? Choosing a CapCut Pro Plan"
+  ],
+  "howto": {
+    "name": "Joining the Pro Space",
+    "steps": [
+      {
+        "name": "Back up",
+        "text": "Save your existing drafts locally before joining any Space."
+      },
+      {
+        "name": "Pay",
+        "text": "Send Rs. 900 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Click the link",
+        "text": "Open the private invite while signed into your CapCut and join the Space."
+      },
+      {
+        "name": "Edit",
+        "text": "Pro effects, transitions, auto-captions, AI cutout and clean exports are live."
+      }
+    ]
+  }
+}

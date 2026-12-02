@@ -1,0 +1,168 @@
+{
+  "id": 191,
+  "name": "Surfshark One – 7 Days (5 Devices)",
+  "brand": "Surfshark",
+  "brand_owner": "",
+  "group": "surfshark",
+  "category": "vpn-security",
+  "hub_name": "Surfshark",
+  "hub_slug": "surfshark",
+  "price_pkr": 350,
+  "availability": "InStock",
+  "sku": "SURF-ONE-7D",
+  "slug": "surfshark-one-7-days-security-bundle",
+  "seo_title": "Surfshark One 7 Days – Rs. 350 | VPN + Security Bundle",
+  "meta_description": "A week of Surfshark One, the VPN plus security bundle, on up to 5 devices: 4,500+ RAM-only 10Gbps servers in 100 countries, with an OTP webmail link. Rs. 350.",
+  "h1": "More Than a VPN for a Week",
+  "subheadline": "Surfshark One bundles the VPN with its security extras. Try the whole package on five devices.",
+  "one_line_answer": "Surfshark One for 7 days costs Rs. 350 at AI Digital Tools. It's a ready login with a private OTP webmail link for up to 5 devices, with 4,500+ RAM-only servers in 100 countries and a 7-day login warranty.",
+  "spec": {
+    "Price": "Rs. 350",
+    "Duration": "7 days",
+    "Warranty": "7 days (login)",
+    "Type": "Ready login + OTP webmail link, up to 5 devices",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The Bundle, Not Just the Tunnel",
+      "paragraphs": [
+        "Surfshark One adds security tools on top of the VPN. A week lets you see whether the extras are worth it before committing to anything longer."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Included",
+      "intro": "",
+      "items": [
+        {
+          "label": "4,500+ RAM-only servers",
+          "text": "at 10Gbps."
+        },
+        {
+          "label": "100 countries",
+          "text": "across 130+ locations."
+        },
+        {
+          "label": "OTP webmail link",
+          "text": "for your own login codes."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Connect",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 350 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get the login and webmail link.",
+          "what": ""
+        },
+        {
+          "when": "Sign in — Use up to 5 devices.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "5 devices maximum.",
+        "Don't log in and out rapidly. Repeated attempts can trigger a Surfshark lock, which voids the warranty.",
+        "Don't change the email, password or security settings.",
+        "Don't save permanent personal data in temporary account tools."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Surfshark One FAQ",
+  "faqs": [
+    {
+      "q": "How much is Surfshark One for a week?",
+      "a": "Rs. 350 at AI Digital Tools for 5 devices."
+    },
+    {
+      "q": "How do I get login codes?",
+      "a": "From the private OTP webmail link."
+    },
+    {
+      "q": "What locks the account?",
+      "a": "Rapid repeated logins. Avoid them."
+    },
+    {
+      "q": "How many devices?",
+      "a": "Up to 5."
+    },
+    {
+      "q": "Surfshark hafte ka?",
+      "a": "Rs. 350, 5 devices, baar baar login na karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "surfshark price pakistan",
+      "surfshark one"
+    ],
+    "Compare": [
+      "surfshark vs nordvpn",
+      "surfshark one vs starter"
+    ],
+    "How-to": [
+      "surfshark alternative id",
+      "surfshark camouflage mode"
+    ],
+    "Local / Roman Urdu": [
+      "surfshark sasta",
+      "vpn hafte ka"
+    ]
+  },
+  "entities": [
+    "Surfshark",
+    "Surfshark One",
+    "VPN",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "surfshark-one-7-days-security-bundle.webp",
+      "alt": "Surfshark One – 7 Days (5 Devices), Rs 350"
+    }
+  ],
+  "share": {
+    "title": "Surfshark One 7 days – Rs. 350",
+    "description": "VPN + security, 5 devices.",
+    "type": "product"
+  },
+  "schema_description": "Seven-day Surfshark One login with OTP webmail link for up to 5 devices, 7-day login warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Is Surfshark One Worth It?",
+    "RAM-Only VPN Servers",
+    "Avoiding VPN Account Locks"
+  ],
+  "howto": {
+    "name": "Connect",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 350 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get the login and webmail link."
+      },
+      {
+        "name": "Sign in",
+        "text": "Use up to 5 devices."
+      }
+    ]
+  }
+}

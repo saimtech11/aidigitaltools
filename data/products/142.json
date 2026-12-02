@@ -1,0 +1,182 @@
+{
+  "id": 142,
+  "name": "Manus AI Pro – 4,000 Credits (1 Month)",
+  "brand": "Manus",
+  "brand_owner": "",
+  "group": "manus-ai",
+  "category": "ai-productivity",
+  "hub_name": "Manus AI",
+  "hub_slug": "manus-ai",
+  "price_pkr": 4500,
+  "availability": "InStock",
+  "sku": "MANUS-PRO-4K",
+  "slug": "manus-ai-pro-4000-credits-agent-mode",
+  "seo_title": "Manus AI Pro 1 Month – Rs. 4,500 | 4,000 Agent Credits",
+  "meta_description": "Manus Pro with 4,000 credits: Manus 2.0 Max in Agent Mode, 20 concurrent tasks and 20 scheduled automations. Own-account upgrade in 1–2 hours. Rs. 4,500.",
+  "h1": "Hand Manus a Real Task, Not a Chat",
+  "subheadline": "4,000 credits and the full Manus 2.0 model suite for autonomous, multi-step work.",
+  "one_line_answer": "Manus AI Pro for 1 month costs Rs. 4,500 at AI Digital Tools, with 4,000 credits, Manus 2.0 Max, 2.0 and Lite in Agent Mode, and up to 20 concurrent tasks and 20 scheduled automations. It's upgraded on your own account (or a dedicated account on request) within 1–2 business hours, with a 15-day warranty.",
+  "spec": {
+    "Price": "Rs. 4,500",
+    "Duration": "1 month (4,000 credits, no rollover)",
+    "Warranty": "15 days (subscription access)",
+    "Type": "Own-account upgrade (email + password) or dedicated account on request",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Free Manus Is a Demo. Pro Does the Job.",
+      "paragraphs": [
+        "The free tier limits you to Lite and burns out after a task or two. Pro unlocks Manus 2.0 Max for hard problems: market research reports, multi-site data collection or building a small web app end to end."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Pro Unlocks",
+      "intro": "",
+      "items": [
+        {
+          "label": "Manus 2.0 Max",
+          "text": "plus 2.0 and Lite in Agent Mode."
+        },
+        {
+          "label": "20 concurrent tasks",
+          "text": "running in parallel."
+        },
+        {
+          "label": "20 scheduled automations",
+          "text": "for recurring jobs."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Google-Login Users",
+      "intro": "",
+      "items": [
+        "Log out and set a direct Manus password on that email first.",
+        "Or ask for a dedicated pre-provided account at checkout."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Upgrade",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 4,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Share privately — Send your Manus email and password.",
+          "what": ""
+        },
+        {
+          "when": "Wait 1–2 hours — Processed during business hours.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your password once Pro is confirmed.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "15-Day Warranty",
+      "paragraphs": [
+        "Covers subscription access for the first 15 days. Unused credits don't roll over, and policy-violation restrictions aren't covered."
+      ]
+    }
+  ],
+  "faq_heading": "Manus Pro FAQ",
+  "faqs": [
+    {
+      "q": "How much is Manus AI Pro in Pakistan?",
+      "a": "Rs. 4,500 for 1 month at AI Digital Tools with 4,000 credits."
+    },
+    {
+      "q": "Do unused credits roll over?",
+      "a": "No. They reset at the end of the cycle."
+    },
+    {
+      "q": "I signed up with Google. What do I do?",
+      "a": "Set a direct Manus password first, or request a dedicated account."
+    },
+    {
+      "q": "How long does activation take?",
+      "a": "1–2 hours during business hours."
+    },
+    {
+      "q": "Manus AI kya karta hai?",
+      "a": "Khud se multi-step kaam karta hai, jaise research report ya data collection. Pro Rs. 4,500 mahina."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "manus ai pro price pakistan",
+      "manus ai credits"
+    ],
+    "Compare": [
+      "manus vs chatgpt agent",
+      "manus vs kimi"
+    ],
+    "How-to": [
+      "manus agent mode tutorial",
+      "manus scheduled tasks"
+    ],
+    "Local / Roman Urdu": [
+      "manus ai kya hai",
+      "manus pro sasta"
+    ]
+  },
+  "entities": [
+    "Manus",
+    "Manus AI",
+    "AI agent",
+    "Agent Mode",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "manus-ai-pro-4000-credits-agent-mode.webp",
+      "alt": "Manus AI Pro – 4,000 Credits (1 Month), Rs 4,500"
+    }
+  ],
+  "share": {
+    "title": "Manus Pro – Rs. 4,500",
+    "description": "4,000 credits, 20 parallel tasks.",
+    "type": "product"
+  },
+  "schema_description": "One-month Manus AI Pro with 4,000 credits on the buyer's own or a dedicated account, 15-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "What Autonomous AI Agents Can Actually Do",
+    "Scheduling Recurring Research With Manus",
+    "Manus vs ChatGPT Agent Mode"
+  ],
+  "howto": {
+    "name": "Upgrade",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 4,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Share privately",
+        "text": "Send your Manus email and password."
+      },
+      {
+        "name": "Wait 1–2 hours",
+        "text": "Processed during business hours."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your password once Pro is confirmed."
+      }
+    ]
+  }
+}

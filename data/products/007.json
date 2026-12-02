@@ -1,0 +1,194 @@
+{
+  "id": 7,
+  "name": "CapCut Pro – 7 Days",
+  "brand": "CapCut",
+  "brand_owner": "",
+  "group": "capcut",
+  "category": "design-editing",
+  "hub_name": "CapCut",
+  "hub_slug": "capcut",
+  "price_pkr": 250,
+  "availability": "InStock",
+  "sku": "CPC-PRO-7D",
+  "slug": "capcut-pro-weekend-7-day-login",
+  "seo_title": "CapCut Pro 7 Days – Rs. 250 | Watermark-Free Weekend",
+  "meta_description": "Got one wedding reel or product video to finish? CapCut Pro for 7 days on a ready login, phone plus PC, no watermark. Rs. 250 with a 5-day warranty.",
+  "h1": "One Week of CapCut Pro for Less Than a Burger",
+  "subheadline": "A ready-made CapCut Pro login for that one video you need to look professional this week.",
+  "one_line_answer": "CapCut Pro for 7 days costs Rs. 250 at AI Digital Tools. You get a ready email-and-password login that works on 1 phone and 1 PC, with watermark-free exports, auto-captions and Pro effects, and a 5-day warranty.",
+  "spec": {
+    "Price": "Rs. 250 (about Rs. 36 a day)",
+    "Duration": "7 days",
+    "Warranty": "5 days from delivery",
+    "Type": "Ready login (email + password) · 1 phone + 1 PC",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "That CapCut Logo at the End of Your Video",
+      "paragraphs": [
+        "You spent three hours on your cousin's mehndi highlights, and the free export stamps a logo on the end. Or your product reel needs the Pro transition that's locked behind a crown icon. For Rs. 250 you get a full week of CapCut Pro on a login we hand you. It's long enough for a weekend shoot and an edit, and cheap enough that you won't think twice."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What Opens Up for Seven Days",
+      "intro": "",
+      "items": [
+        {
+          "label": "Clean exports",
+          "text": "No CapCut watermark on your finished video."
+        },
+        {
+          "label": "Auto-captions",
+          "text": "Subtitles generated automatically, a must for Reels watched on mute."
+        },
+        {
+          "label": "Pro effects",
+          "text": "Trending effects, filters, transitions and voice enhancement."
+        },
+        {
+          "label": "Two screens",
+          "text": "Edit on your phone, then finish the long timeline on CapCut Desktop."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Pay at Night, Edit by Morning",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 250 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast.",
+          "what": ""
+        },
+        {
+          "when": "Receipt — Share it on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Login — Receive the email and password and sign in on your phone and/or PC.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "About the 5-Day Warranty",
+      "paragraphs": [
+        "Pro status is covered for the first 5 days after delivery, as long as the rules are followed. Logging in on more devices than 1 phone and 1 PC causes access errors and ends cover, as does changing the login details."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules of the Login",
+      "intro": "",
+      "items": [
+        "Exactly 1 phone and 1 PC, no more.",
+        "Don't change the email, password or profile.",
+        "Save every finished video to your gallery or PC before day 7."
+      ],
+      "note": ""
+    },
+    {
+      "type": "fit",
+      "heading": "Weekly Pass or Something Longer?",
+      "intro": "",
+      "yes": [
+        "One event video, one product reel, one school project",
+        "You want to try CapCut Pro before committing to a month"
+      ],
+      "no": [
+        "You post daily. The 30-day plans are better value",
+        "You want warranty cover for all 7 days. The Team 7-day plan offers that for Rs. 300"
+      ]
+    }
+  ],
+  "faq_heading": "CapCut Weekly FAQ",
+  "faqs": [
+    {
+      "q": "What does CapCut Pro cost for one week?",
+      "a": "Rs. 250 at AI Digital Tools for a 7-day ready login on 1 phone + 1 PC, with a 5-day warranty."
+    },
+    {
+      "q": "Will my exports have a watermark?",
+      "a": "No. CapCut Pro exports come without the watermark."
+    },
+    {
+      "q": "Why is the warranty 5 days when the plan is 7?",
+      "a": "That's how this entry plan is structured. If you want cover for the full week, the CapCut Pro Team 7-day plan includes a 7-day warranty."
+    },
+    {
+      "q": "Can I use it on my tablet too?",
+      "a": "No. The limit is 1 phone and 1 PC, and extra devices cause errors and void the warranty."
+    },
+    {
+      "q": "CapCut Pro hafte ke liye kaise lein?",
+      "a": "Rs. 250 bhejein, receipt WhatsApp karein aur login le lein. Sirf 1 phone aur 1 PC par chalayein, password na badlein. Videos din 7 se pehle save kar lein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "capcut pro 7 days price pakistan",
+      "capcut pro weekly buy"
+    ],
+    "Compare": [
+      "capcut free vs pro watermark",
+      "capcut pro 7 days vs team"
+    ],
+    "How-to": [
+      "how to remove capcut watermark",
+      "capcut pro on pc and phone"
+    ],
+    "Local / Roman Urdu": [
+      "capcut pro kaise lein",
+      "capcut pro sasta"
+    ]
+  },
+  "entities": [
+    "CapCut",
+    "ByteDance",
+    "CapCut Desktop",
+    "auto-captions",
+    "watermark-free export",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "capcut-pro-weekend-7-day-login.webp",
+      "alt": "CapCut Pro 7-day login for phone and PC, Rs 250"
+    }
+  ],
+  "share": {
+    "title": "CapCut Pro for a week – Rs. 250",
+    "description": "No watermark, auto-captions, phone + PC. 5-day warranty.",
+    "type": "product"
+  },
+  "schema_description": "Seven-day CapCut Pro ready login for 1 phone and 1 PC with watermark-free exports and Pro effects, with a 5-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Editing an Event Highlight Reel in CapCut in One Evening",
+    "CapCut Auto-Captions: Why Silent Viewers Matter",
+    "Which CapCut Pro Plan Fits You? Week, Month or Year"
+  ],
+  "howto": {
+    "name": "Pay at Night, Edit by Morning",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 250 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast."
+      },
+      {
+        "name": "Receipt",
+        "text": "Share it on WhatsApp."
+      },
+      {
+        "name": "Login",
+        "text": "Receive the email and password and sign in on your phone and/or PC."
+      }
+    ]
+  }
+}

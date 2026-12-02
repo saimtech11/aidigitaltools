@@ -1,0 +1,204 @@
+{
+  "id": 60,
+  "name": "CHINESE AI MODELS API – 100M TOKENS, 4 DAYS",
+  "brand": "DeepSeek",
+  "brand_owner": "",
+  "group": "chinese-ai-models-api",
+  "category": "ai-api-credits",
+  "hub_name": "Chinese AI Models API",
+  "hub_slug": "chinese-ai-models-api",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-060",
+  "slug": "chinese-llm-api-100m-tokens-4-days",
+  "seo_title": "Chinese AI Models API – 100M Tokens, 4 Days | One Endpoint",
+  "meta_description": "100M tokens over 4 days across DeepSeek V4, Qwen 3.8, Kimi K3, GLM 5.3 and Hunyuan on one OpenAI-compatible key, for a multi-day project. Quote on WhatsApp.",
+  "h1": "Four Days, Six Models, 100 Million Tokens",
+  "subheadline": "Enough room for a real multi-day project, not just a benchmark.",
+  "one_line_answer": "This Chinese AI Models API pack from AI Digital Tools gives 100M tokens valid for 4 days on one OpenAI-compatible endpoint covering deepseek-v4-pro, deepseek-v4-flash, qwen3.8-max, kimi-k3, glm-5.3-flash and hy3. The price is quoted live on WhatsApp, and warranty terms are confirmed before payment.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "4 days",
+    "Warranty": "Confirmed on WhatsApp before payment",
+    "Type": "Unified multi-model API key + base URL · 100M tokens · self-setup",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Past Testing, Into Building",
+      "paragraphs": [
+        "Once you know which Chinese model suits your work, you need runway to actually build: a coding project, a data-extraction pipeline, a multilingual content job. This 4-day pack gives you 100 million tokens (about 25 million a day) on the same unified endpoint, so you can still switch models mid-project with a single line of code."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "The Six Models on Your Key",
+      "intro": "",
+      "items": [
+        {
+          "label": "DeepSeek",
+          "text": "deepseek-v4-pro for reasoning and code, deepseek-v4-flash for speed."
+        },
+        {
+          "label": "Qwen",
+          "text": "qwen3.8-max for broad, capable generation."
+        },
+        {
+          "label": "Kimi",
+          "text": "kimi-k3 for long-context work."
+        },
+        {
+          "label": "GLM and Hunyuan",
+          "text": "glm-5.3-flash and hy3 as fast, low-cost options."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Per-Day Budget",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Window",
+        "Tokens"
+      ],
+      "rows": [
+        [
+          "Per day",
+          "≈ 25M"
+        ],
+        [
+          "Per hour",
+          "≈ 1.04M"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Confirm Warranty Before Paying",
+      "intro": "",
+      "items": [
+        "Warranty terms vary by batch and are confirmed on WhatsApp before you pay.",
+        "Once confirmed, claims follow our store policy."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Getting Your Endpoint",
+      "intro": "",
+      "items": [
+        {
+          "when": "Ask — Get today's PKR quote and warranty terms on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Configure — Set the base URL, key and model strings from the private quick-start guide.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Unused tokens expire after 4 days.",
+        "This is a self-setup developer item.",
+        "Keep the key in backend .env files, never in frontend code or public repos."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Multi-Model API FAQ",
+  "faqs": [
+    {
+      "q": "How much is the 100M Chinese AI models API pack?",
+      "a": "AI Digital Tools quotes the PKR price live on WhatsApp. It includes 100M tokens for 4 days across six Chinese models on one key."
+    },
+    {
+      "q": "Which models are included?",
+      "a": "deepseek-v4-pro, deepseek-v4-flash, qwen3.8-max, kimi-k3, glm-5.3-flash and hy3."
+    },
+    {
+      "q": "Is it OpenAI-compatible?",
+      "a": "Yes. You use a base URL and key with OpenAI-style requests and switch models by name."
+    },
+    {
+      "q": "What warranty do I get?",
+      "a": "Warranty terms are confirmed on WhatsApp before payment because they vary by batch."
+    },
+    {
+      "q": "4 din ka Chinese models API?",
+      "a": "100M tokens, 4 din, 6 models ek key par. Warranty pehle WhatsApp par confirm karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "deepseek api pakistan",
+      "qwen kimi glm api key"
+    ],
+    "Compare": [
+      "deepseek vs qwen vs kimi",
+      "chinese llm vs claude cost"
+    ],
+    "How-to": [
+      "openai compatible base url setup",
+      "benchmark llm models"
+    ],
+    "Local / Roman Urdu": [
+      "deepseek api kaise lein",
+      "chinese ai models pakistan"
+    ]
+  },
+  "entities": [
+    "DeepSeek",
+    "Qwen",
+    "Kimi",
+    "GLM",
+    "Hunyuan",
+    "OpenAI-compatible API",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "chinese-llm-api-100m-tokens-4-days.webp",
+      "alt": "Chinese AI models API with 100M tokens for 4 days"
+    }
+  ],
+  "share": {
+    "title": "Four Days, Six Models, 100 Million Tokens",
+    "description": "100M tokens, six Chinese models, one key. Quote on WhatsApp.",
+    "type": "product"
+  },
+  "schema_description": "Unified OpenAI-compatible API key with 100M tokens for 4 days across DeepSeek, Qwen, Kimi, GLM and Hunyuan models, warranty confirmed before purchase.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "DeepSeek vs Qwen vs Kimi: A Practical Comparison",
+    "Why OpenAI-Compatible Endpoints Make Model Switching Easy",
+    "Cutting AI Costs with Chinese Flash Models"
+  ],
+  "howto": {
+    "name": "Getting Your Endpoint",
+    "steps": [
+      {
+        "name": "Ask",
+        "text": "Get today's PKR quote and warranty terms on WhatsApp."
+      },
+      {
+        "name": "Pay",
+        "text": "Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Configure",
+        "text": "Set the base URL, key and model strings from the private quick-start guide."
+      }
+    ]
+  }
+}

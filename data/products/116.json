@@ -1,0 +1,191 @@
+{
+  "id": 116,
+  "name": "HMA VPN Full Account + Key – iOS, Android & PC (1 Month)",
+  "brand": "HMA VPN",
+  "brand_owner": "",
+  "group": "hma-vpn",
+  "category": "vpn-security",
+  "hub_name": "HMA VPN",
+  "hub_slug": "hma-vpn",
+  "price_pkr": 700,
+  "availability": "InStock",
+  "sku": "HMA-ACC-1M",
+  "slug": "hma-vpn-full-account-iphone-android-pc",
+  "seo_title": "HMA VPN 1 Month for iPhone, Android & PC – Rs. 700",
+  "meta_description": "HMA VPN for a month on every platform, including iPhone and iPad: email and password plus an activation key. Rs. 700. Warranty confirmed before payment.",
+  "h1": "HMA VPN That Works on Your iPhone Too",
+  "subheadline": "Email and password for iOS, plus a key for Android and desktop. One plan for the whole family's devices.",
+  "one_line_answer": "The HMA VPN full account plan costs Rs. 700 at AI Digital Tools for 1 month. It covers iOS, Android, Windows and macOS with email, password and an activation key. Warranty coverage for each batch is confirmed on WhatsApp before payment.",
+  "spec": {
+    "Price": "Rs. 700",
+    "Duration": "1 month",
+    "Warranty": "Confirmed on WhatsApp before payment",
+    "Type": "Ready account + key (iOS, Android & PC)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Mixed Devices, One VPN",
+      "paragraphs": [
+        "An iPhone in one pocket and a Windows laptop in the bag. The key-only plan can't help on the iPhone, but this one can: sign in on iOS with email and password and use the key everywhere else."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Which Credential Where",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Device",
+        "Use"
+      ],
+      "rows": [
+        [
+          "iPhone / iPad",
+          "Email + password"
+        ],
+        [
+          "Android",
+          "Key or login"
+        ],
+        [
+          "Windows / Mac",
+          "Key or login"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "HMA Features",
+      "intro": "",
+      "items": [
+        {
+          "label": "3,400+ servers",
+          "text": "in 65+ countries."
+        },
+        {
+          "label": "Privacy tools",
+          "text": "AES-256, no-log policy, Leak Shield and kill switch."
+        },
+        {
+          "label": "Streaming and P2P servers",
+          "text": "where available."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Setup",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Confirm — Ask about this batch's warranty before paying.",
+          "what": ""
+        },
+        {
+          "when": "Sign in — Email and password on iOS, key on other devices.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Ask about the warranty window before paying.",
+        "Don't change the account email, password or billing settings."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "HMA Full Account FAQ",
+  "faqs": [
+    {
+      "q": "How much is HMA VPN for iPhone?",
+      "a": "Rs. 700 at AI Digital Tools for 1 month on iOS, Android and PC."
+    },
+    {
+      "q": "Why both a login and a key?",
+      "a": "The iOS app needs email and password. Android and desktop accept either."
+    },
+    {
+      "q": "What warranty is included?",
+      "a": "It's confirmed on WhatsApp before payment for each batch."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No. Changes void any warranty."
+    },
+    {
+      "q": "iPhone par HMA VPN?",
+      "a": "Haan, full account plan Rs. 700 mahina, email aur password se login."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "hma vpn iphone price",
+      "hma vpn 1 month pakistan"
+    ],
+    "Compare": [
+      "hma key vs full account",
+      "best vpn for iphone pakistan"
+    ],
+    "How-to": [
+      "hma vpn ios setup",
+      "hma vpn on mac"
+    ],
+    "Local / Roman Urdu": [
+      "iphone vpn sasta",
+      "hma account price"
+    ]
+  },
+  "entities": [
+    "HMA VPN",
+    "HideMyAss",
+    "iOS",
+    "VPN",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "hma-vpn-full-account-iphone-android-pc.webp",
+      "alt": "HMA VPN Full Account + Key – iOS, Android & PC (1 Month), Rs 700"
+    }
+  ],
+  "share": {
+    "title": "HMA VPN all devices – Rs. 700",
+    "description": "iPhone, Android and PC for a month.",
+    "type": "product"
+  },
+  "schema_description": "One-month HMA VPN account plus activation key for iOS, Android and PC, warranty confirmed before purchase.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Setting Up a VPN on iPhone",
+    "Why Some VPN Keys Don't Work on iOS",
+    "One VPN for a Mixed-Device Household"
+  ],
+  "howto": {
+    "name": "Setup",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Confirm",
+        "text": "Ask about this batch's warranty before paying."
+      },
+      {
+        "name": "Sign in",
+        "text": "Email and password on iOS, key on other devices."
+      }
+    ]
+  }
+}

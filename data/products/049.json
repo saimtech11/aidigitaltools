@@ -1,0 +1,205 @@
+{
+  "id": 49,
+  "name": "Coursera Premium – 12 Months",
+  "brand": "Coursera",
+  "brand_owner": "Coursera Inc",
+  "group": "coursera",
+  "category": "online-learning",
+  "hub_name": "Coursera",
+  "hub_slug": "coursera",
+  "price_pkr": 2500,
+  "availability": "InStock",
+  "sku": "CRS-PREM-12M",
+  "slug": "coursera-premium-full-year-account",
+  "seo_title": "Coursera Premium 1 Year – Rs. 2,500 | Courses + Certificates",
+  "meta_description": "A year of Coursera Premium on a private account: AI, Python, data science, UI/UX and more, with shareable certificates. Rs. 2,500, about Rs. 208 a month.",
+  "h1": "A Year of World-Class Courses for Rs. 2,500",
+  "subheadline": "Pick a skill, earn the certificate, add it to LinkedIn, then do it again. Twelve months to upskill.",
+  "one_line_answer": "Coursera Premium for 12 months costs Rs. 2,500 at AI Digital Tools. It is a dedicated pre-activated account with email, password and 2FA, giving access to included courses, specializations, guided projects and shareable certificates, with a 1-month warranty from purchase.",
+  "spec": {
+    "Price": "Rs. 2,500 (≈ Rs. 208 a month)",
+    "Duration": "12 months",
+    "Warranty": "First month from purchase",
+    "Type": "Dedicated pre-activated account · email, password + 2FA",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Your CV Needs More Than a Degree",
+      "paragraphs": [
+        "Recruiters in Pakistan and abroad increasingly look for proof of practical skills: a data analytics certificate, a UX portfolio project, a Python specialization. Coursera is where many people earn that proof, but paying monthly in dollars quickly adds up. This plan gives you a full year on a private account for about Rs. 208 a month, enough time to finish two or three serious specializations."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Learning Paths to Start With",
+      "intro": "",
+      "items": [
+        {
+          "label": "Freshers",
+          "text": "Python, data analysis and Excel to get a foot in the door."
+        },
+        {
+          "label": "Freelancers",
+          "text": "UI/UX design, digital marketing and SEO for higher-paying gigs."
+        },
+        {
+          "label": "IT professionals",
+          "text": "Cloud computing and cybersecurity for promotions and job switches."
+        },
+        {
+          "label": "Everyone",
+          "text": "AI fundamentals to stay relevant."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "From Payment to First Lesson",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 2,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Login — Receive the email, password, 2FA and OTP instructions.",
+          "what": ""
+        },
+        {
+          "when": "Verify immediately — Check the login, 2FA and course enrolment straight away while the warranty is active.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ The Warranty Is One Month, Not Twelve",
+      "intro": "",
+      "items": [
+        "Warranty covers login and Premium access for the first month from purchase.",
+        "After month one, no replacement or refund applies.",
+        "Changing the linked email or making security changes that break access voids the warranty."
+      ],
+      "note": ""
+    },
+    {
+      "type": "labeled",
+      "heading": "Get the Most Out of a Year",
+      "intro": "",
+      "items": [
+        {
+          "label": "Download every certificate",
+          "text": "as a PDF to your own Google Drive or PC as soon as you finish a course."
+        },
+        {
+          "label": "Set a weekly schedule",
+          "text": "Three to four hours a week finishes most specializations in a few months."
+        },
+        {
+          "label": "Share on LinkedIn",
+          "text": "as you complete each one."
+        }
+      ]
+    },
+    {
+      "type": "fit",
+      "heading": "Is It for You?",
+      "intro": "",
+      "yes": [
+        "Students and fresh graduates building a CV",
+        "Professionals planning a career switch"
+      ],
+      "no": [
+        "You need full-year warranty cover. Note it's one month"
+      ]
+    }
+  ],
+  "faq_heading": "Coursera Questions",
+  "faqs": [
+    {
+      "q": "How much is Coursera Premium for a year in Pakistan?",
+      "a": "Rs. 2,500 at AI Digital Tools for a dedicated 12-month account with a 1-month warranty from purchase."
+    },
+    {
+      "q": "Do I get certificates?",
+      "a": "Yes. Included courses and specializations come with shareable completion certificates."
+    },
+    {
+      "q": "What does the warranty cover?",
+      "a": "Login and Premium access during the first month after purchase. After that, no replacement or refund applies."
+    },
+    {
+      "q": "Can I change the email to my own?",
+      "a": "No. Changing the linked email voids the warranty."
+    },
+    {
+      "q": "Coursera saal bhar ka kaise milega?",
+      "a": "Rs. 2,500 bhejein, login lein aur foran check karein. Warranty pehle mahine tak hai. Certificates apne drive par save karte rahein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "coursera premium price pakistan",
+      "coursera 1 year account"
+    ],
+    "Compare": [
+      "coursera vs udemy pakistan",
+      "coursera plus vs free audit"
+    ],
+    "How-to": [
+      "how to get coursera certificate cheap",
+      "best coursera courses for jobs"
+    ],
+    "Local / Roman Urdu": [
+      "coursera kaise lein",
+      "coursera certificate pakistan"
+    ]
+  },
+  "entities": [
+    "Coursera",
+    "Coursera Premium",
+    "certificates",
+    "Python",
+    "data science",
+    "UI/UX",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "coursera-premium-full-year-account.webp",
+      "alt": "Coursera Premium 12-month account, Rs 2,500"
+    }
+  ],
+  "share": {
+    "title": "Coursera Premium for a year – Rs. 2,500",
+    "description": "Courses, specializations and certificates. Private account.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated pre-activated Coursera Premium account for 12 months with access to included courses and certificates, 1-month warranty from purchase.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "The Best Coursera Certificates for Pakistani Job Seekers",
+    "A 12-Month Upskilling Plan on Coursera",
+    "Coursera vs Udemy: Which Is Better for Freelancers?"
+  ],
+  "howto": {
+    "name": "From Payment to First Lesson",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 2,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Login",
+        "text": "Receive the email, password, 2FA and OTP instructions."
+      },
+      {
+        "name": "Verify immediately",
+        "text": "Check the login, 2FA and course enrolment straight away while the warranty is active."
+      }
+    ]
+  }
+}

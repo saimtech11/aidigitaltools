@@ -1,0 +1,147 @@
+{
+  "id": 262,
+  "name": "Bigo Live Diamonds – 100 Diamonds Top-Up",
+  "brand": "Bigo Live",
+  "brand_owner": "",
+  "group": "bigo-live",
+  "category": "social-growth",
+  "hub_name": "Bigo Live",
+  "hub_slug": "bigo-live",
+  "price_pkr": 1200,
+  "availability": "InStock",
+  "sku": "BIGO-LIVE-100",
+  "slug": "bigo-live-100-diamonds-top-up",
+  "seo_title": "Bigo Live 100 Diamonds – Rs. 1,200 | Bigo ID Top-Up",
+  "meta_description": "100 Bigo Live Diamonds credited using only your Bigo ID, with no password or OTP. Gift hosts, join PK battles and level up badges. Pay in PKR. Rs. 1,200.",
+  "h1": "Diamonds for Bigo LIVE, Using Only Your ID",
+  "subheadline": "100 Diamonds credited to your own account. No password.",
+  "one_line_answer": "100 Diamonds of Bigo Live Diamonds cost Rs. 1,200 at AI Digital Tools, credited to your own account (direct bigo id top-up (no password)). Support stays with you until the balance arrives, and issues before crediting are replaced.",
+  "spec": {
+    "Price": "Rs. 1,200",
+    "Duration": "One-time balance (100 Diamonds)",
+    "Warranty": "Delivery and replacement support before crediting",
+    "Type": "Direct Bigo ID top-up (no password)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "What It's For",
+      "paragraphs": [
+        "Bigo Live hosts run on gifts. Diamonds let you send them, join PK battles and level up your badge, topped up using only your Bigo ID."
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Top Up",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Get ready — Copy your exact Bigo ID from under your nickname.",
+          "what": ""
+        },
+        {
+          "when": "Credit — Support completes the top-up and you confirm 100 Diamonds in the app.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Never share your password or SMS OTP.",
+        "Check your ID or QR scan carefully. Top-ups are final once credited.",
+        "Gift currency doesn't buy views, followers or reach."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Bigo Live Diamonds FAQ",
+  "faqs": [
+    {
+      "q": "How much are 100 Diamonds diamonds?",
+      "a": "Rs. 1,200 at AI Digital Tools."
+    },
+    {
+      "q": "Do you need my password?",
+      "a": "No."
+    },
+    {
+      "q": "What if something goes wrong?",
+      "a": "Issues before crediting are replaced."
+    },
+    {
+      "q": "Are top-ups refundable?",
+      "a": "No, once credited."
+    },
+    {
+      "q": "Bigo diamonds kaise lein?",
+      "a": "Rs. 1,200 mein 100 Diamonds, password ki zaroorat nahi."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "bigo diamonds price pakistan",
+      "bigo live recharge"
+    ],
+    "Compare": [
+      "bigo-live top-up vs in-app",
+      "live gifting apps compared"
+    ],
+    "How-to": [
+      "how live gifts work",
+      "safe app top-ups"
+    ],
+    "Local / Roman Urdu": [
+      "bigo-live sasta",
+      "live gift kaise bhejein"
+    ]
+  },
+  "entities": [
+    "Bigo Live Diamonds",
+    "live gifting",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "bigo-live-100-diamonds-top-up.webp",
+      "alt": "Bigo Live Diamonds – 100 Diamonds Top-Up, Rs 1,200"
+    }
+  ],
+  "share": {
+    "title": "100 Diamonds – Rs. 1,200",
+    "description": "No password needed.",
+    "type": "product"
+  },
+  "schema_description": "100 Diamonds Bigo Live Diamonds top-up to the buyer's own account with no password.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "How Live Gifting Works",
+    "Staying Safe When Topping Up Apps",
+    "Supporting Your Favourite Hosts"
+  ],
+  "howto": {
+    "name": "Top Up",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Get ready",
+        "text": "Copy your exact Bigo ID from under your nickname."
+      },
+      {
+        "name": "Credit",
+        "text": "Support completes the top-up and you confirm 100 Diamonds in the app."
+      }
+    ]
+  }
+}

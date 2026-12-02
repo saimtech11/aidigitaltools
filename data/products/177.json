@@ -1,0 +1,185 @@
+{
+  "id": 177,
+  "name": "MULTI-MODEL API GATEWAY – $10 CREDIT (1 MONTH)",
+  "brand": "Qwen",
+  "brand_owner": "",
+  "group": "multi-model-api-gateway",
+  "category": "ai-api-credits",
+  "hub_name": "Multi-Model API Gateway",
+  "hub_slug": "multi-model-api-gateway",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-177",
+  "slug": "multi-model-api-gateway-10-dollar",
+  "seo_title": "Multi-Model API $10 Credit – 1 Month | Qwen + Claude + GPT",
+  "meta_description": "A $10 wallet on a relay gateway led by Qwen 3.8 Flash, with Claude, GPT, DeepSeek and GLM on the same balance. About 10M–20M tokens. Quote on WhatsApp.",
+  "h1": "Every Major Model on One $10 Wallet",
+  "subheadline": "A $10 wallet on a third-party relay gateway with many models on one balance.",
+  "one_line_answer": "The $10 Multi-Model API pack from AI Digital Tools is a single-use wallet code for a third-party relay gateway, giving about 10M–20M tokens depending on model, valid for 1 month. It covers Qwen 3.8 Flash as the lead engine, plus Claude (Opus, Sonnet, Fable, Haiku), GPT-6 and GPT-5.x, DeepSeek V4.1 Flash, GLM 5.3 Flash and GPT Image 2.5. The price is quoted live on WhatsApp, with a 1-month warranty on the wallet and gateway.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "1 month ($10, ~10M–20M tokens)",
+    "Warranty": "1 month (wallet + gateway)",
+    "Type": "Single-use wallet code, relay gateway (self-setup)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why This Pack",
+      "paragraphs": [
+        "Testing Claude against GPT against Qwen normally means three accounts and three cards. This relay gateway puts them all on one balance. $10 is enough to compare them on your real prompts."
+      ]
+    },
+    {
+      "type": "fit",
+      "heading": "$10 Fit",
+      "intro": "",
+      "yes": [
+        "Developers comparing models",
+        "Students learning API integration"
+      ],
+      "no": [
+        "Production traffic (choose $50 or more)"
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Honest Notes",
+      "intro": "",
+      "items": [
+        {
+          "myth": "This is an official Anthropic or OpenAI account.",
+          "fact": "No. It's a third-party relay gateway that routes to these models."
+        },
+        {
+          "myth": "$10 always equals the top of the token range.",
+          "fact": "Flagship and image models use balance much faster than Qwen Flash."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "From Quote to API Key",
+      "intro": "",
+      "items": [
+        {
+          "when": "Ask — Get today's PKR quote on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Redeem — Apply the single-use wallet code in the private portal, signed into the right account.",
+          "what": ""
+        },
+        {
+          "when": "Create keys — Generate API keys and store them in backend .env files.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "The $10 balance expires after 1 month.",
+        "Single-use code: check your portal login first.",
+        "Keep keys private."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Multi-Model API FAQ",
+  "faqs": [
+    {
+      "q": "How much is the $10 multi-model API pack?",
+      "a": "AI Digital Tools quotes the PKR price live on WhatsApp."
+    },
+    {
+      "q": "Which models can I call?",
+      "a": "Qwen 3.8 Flash as the lead engine, plus Claude (Opus, Sonnet, Fable, Haiku), GPT-6 and GPT-5.x, DeepSeek V4.1 Flash, GLM 5.3 Flash and GPT Image 2.5."
+    },
+    {
+      "q": "Is this an official provider account?",
+      "a": "No. It's a third-party relay gateway."
+    },
+    {
+      "q": "How many tokens do I get?",
+      "a": "Roughly 10M–20M, depending on which models you use."
+    },
+    {
+      "q": "Ek wallet mein sab AI models?",
+      "a": "$10 ka wallet, Qwen, Claude, GPT sab. Qeemat WhatsApp par."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "multi model api pakistan",
+      "qwen api key"
+    ],
+    "Compare": [
+      "api gateway vs direct api",
+      "qwen vs claude cost"
+    ],
+    "How-to": [
+      "llm model routing",
+      "openai compatible gateway setup"
+    ],
+    "Local / Roman Urdu": [
+      "sab ai models ek api",
+      "api sasta"
+    ]
+  },
+  "entities": [
+    "Qwen",
+    "Claude",
+    "GPT",
+    "DeepSeek",
+    "API gateway",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "multi-model-api-gateway-10-dollar.webp",
+      "alt": "Multi-Model API Gateway – $10 Credit (1 Month)"
+    }
+  ],
+  "share": {
+    "title": "Multi-model API $10",
+    "description": "Qwen, Claude, GPT on one wallet.",
+    "type": "product"
+  },
+  "schema_description": "Single-use $10 wallet code for a third-party multi-model relay gateway valid 1 month, 1-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Routing Requests to Cheaper Models",
+    "What an API Relay Gateway Is",
+    "Managing Team API Keys Safely"
+  ],
+  "howto": {
+    "name": "From Quote to API Key",
+    "steps": [
+      {
+        "name": "Ask",
+        "text": "Get today's PKR quote on WhatsApp."
+      },
+      {
+        "name": "Pay",
+        "text": "Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Redeem",
+        "text": "Apply the single-use wallet code in the private portal, signed into the right account."
+      },
+      {
+        "name": "Create keys",
+        "text": "Generate API keys and store them in backend .env files."
+      }
+    ]
+  }
+}

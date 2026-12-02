@@ -1,0 +1,180 @@
+{
+  "id": 182,
+  "name": "Replit Core – $300 Credit Account (1 Month)",
+  "brand": "Replit",
+  "brand_owner": "Replit, Inc",
+  "group": "replit",
+  "category": "developer-tools",
+  "hub_name": "Replit",
+  "hub_slug": "replit",
+  "price_pkr": 17500,
+  "availability": "InStock",
+  "sku": "REPLIT-CORE-300",
+  "slug": "replit-core-300-dollar-credit-account",
+  "seo_title": "Replit Core $300 Credits – Rs. 17,500 | Heavy Agent Use",
+  "meta_description": "A Replit Core account loaded with $300 of credits for agencies and heavy Agent users: many apps, parallel agents and hosted databases. Rs. 17,500.",
+  "h1": "Agency-Scale Replit: $300 of Agent and Hosting",
+  "subheadline": "A dedicated Core account preloaded with $300 in usage credits.",
+  "one_line_answer": "Replit Core with $300 of credits costs Rs. 17,500 at AI Digital Tools. It's a dedicated account for 1 month with Replit Agent, the cloud IDE, hosting and databases. The warranty runs up to 20 days or until the $300 is used, whichever comes first.",
+  "spec": {
+    "Price": "Rs. 17,500",
+    "Duration": "1 month ($300 credits)",
+    "Warranty": "Up to 20 days or until $300 is used",
+    "Type": "Dedicated Core account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why This Pack",
+      "paragraphs": [
+        "Agent-heavy development burns credits quickly. $300 lets an agency or power user build and host several client apps in a month without hitting the wall."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Core Includes",
+      "intro": "",
+      "items": [
+        {
+          "label": "Replit Agent",
+          "text": "with 2 parallel agents."
+        },
+        {
+          "label": "Cloud IDE",
+          "text": "with unlimited workspaces and 5 collaborators."
+        },
+        {
+          "label": "Hosting and databases",
+          "text": "for live apps."
+        },
+        {
+          "label": "Free Mode",
+          "text": "for routine edits without using credits."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Keep Ownership of Your Code",
+      "intro": "",
+      "items": [
+        "Push every project to your own GitHub.",
+        "Export database dumps regularly.",
+        "The account is for one month, so your apps must live somewhere you control."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Building",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 17,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Log in — Use the account details.",
+          "what": ""
+        },
+        {
+          "when": "Connect GitHub — Link your own repo before building.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change billing or recovery settings."
+      ]
+    }
+  ],
+  "faq_heading": "Replit Core FAQ",
+  "faqs": [
+    {
+      "q": "How much is Replit Core with $300 credits?",
+      "a": "Rs. 17,500 at AI Digital Tools for 1 month."
+    },
+    {
+      "q": "What happens to my apps after a month?",
+      "a": "Keep them in your own GitHub and export databases."
+    },
+    {
+      "q": "How long is the warranty?",
+      "a": "Up to 20 days or until the $300 is used."
+    },
+    {
+      "q": "Can I use Free Mode?",
+      "a": "Yes, for routine edits without using credits."
+    },
+    {
+      "q": "Replit Agent kya hai?",
+      "a": "Prompt se poori app banata aur deploy karta hai. $300 credits Rs. 17,500 mein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "replit core price pakistan",
+      "replit agent"
+    ],
+    "Compare": [
+      "replit vs cursor",
+      "replit vs bolt"
+    ],
+    "How-to": [
+      "replit agent tutorial",
+      "deploy app on replit"
+    ],
+    "Local / Roman Urdu": [
+      "replit sasta",
+      "app banane wala ai"
+    ]
+  },
+  "entities": [
+    "Replit",
+    "Replit Agent",
+    "cloud IDE",
+    "web apps",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "replit-core-300-dollar-credit-account.webp",
+      "alt": "Replit Core – $300 Credit Account (1 Month), Rs 17,500"
+    }
+  ],
+  "share": {
+    "title": "Replit Core $300 – Rs. 17,500",
+    "description": "Agent, hosting, databases.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated Replit Core account with $300 usage credits for 1 month, credit-linked warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Building Your First App With Replit Agent",
+    "Replit vs Cursor vs Bolt",
+    "Keeping Ownership of AI-Built Apps"
+  ],
+  "howto": {
+    "name": "Start Building",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 17,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Log in",
+        "text": "Use the account details."
+      },
+      {
+        "name": "Connect GitHub",
+        "text": "Link your own repo before building."
+      }
+    ]
+  }
+}

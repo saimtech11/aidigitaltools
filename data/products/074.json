@@ -1,0 +1,199 @@
+{
+  "id": 74,
+  "name": "Duolingo Max – 12 Months (Own Account)",
+  "brand": "Duolingo",
+  "brand_owner": "Duolingo, Inc",
+  "group": "duolingo",
+  "category": "online-learning",
+  "hub_name": "Duolingo",
+  "hub_slug": "duolingo",
+  "price_pkr": 11000,
+  "availability": "InStock",
+  "sku": "DUO-MAX-12M",
+  "slug": "duolingo-max-ai-tutor-one-year",
+  "seo_title": "Duolingo Max 1 Year – Rs. 11,000 | AI Roleplay & Explanations",
+  "meta_description": "Duolingo's AI tier for a year on your own account: Explain My Answer, Roleplay speaking practice and everything in Super. Rs. 11,000, 12-month warranty.",
+  "h1": "A Year With an AI Language Tutor in Your Pocket",
+  "subheadline": "Duolingo Max adds AI explanations and conversation practice on top of everything in Super.",
+  "one_line_answer": "Duolingo Max for 12 months costs Rs. 11,000 at AI Digital Tools. It is applied to your own email-and-password account, adding AI features such as Explain My Answer and Roleplay conversation practice (where supported by course and device) to all Super benefits, with a 12-month warranty.",
+  "spec": {
+    "Price": "Rs. 11,000 (≈ Rs. 917 a month)",
+    "Duration": "12 months",
+    "Warranty": "12 months",
+    "Type": "Upgrade on your own email-and-password account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Speaking Is Where Most Learners Get Stuck",
+      "paragraphs": [
+        "You can read German menus and pass Spanish quizzes, but freeze when someone actually talks to you. Duolingo Max targets that gap with AI Roleplay conversations and explanations of why your answer was wrong."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Check This First",
+      "intro": "",
+      "items": [
+        {
+          "myth": "Every Max feature works in every language.",
+          "fact": "Duolingo rolls out Max AI features by course and operating system. Confirm your target language supports the features you want before buying."
+        },
+        {
+          "myth": "Max replaces Super.",
+          "fact": "Max includes every Super benefit too: no ads, unlimited hearts and Practice Hub."
+        }
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Max on Top of Super",
+      "intro": "",
+      "items": [
+        {
+          "label": "Explain My Answer",
+          "text": "AI explains your mistakes."
+        },
+        {
+          "label": "Roleplay",
+          "text": "Practise real conversations with AI characters."
+        },
+        {
+          "label": "All Super perks",
+          "text": "No ads, unlimited hearts and Practice Hub."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Activation",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 11,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Prepare — Disconnect Facebook and Google login links.",
+          "what": ""
+        },
+        {
+          "when": "Share privately — Send your email and password on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your password once Max is confirmed.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "12-Month Warranty",
+      "paragraphs": [
+        "Max status is covered all year. Specific AI features depend on Duolingo's live course and device availability, which isn't a warranty issue."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Email-and-password login only.",
+        "Confirm language support for Max features before buying.",
+        "Change your password right after activation."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Duolingo Max FAQ",
+  "faqs": [
+    {
+      "q": "How much is Duolingo Max for a year?",
+      "a": "Rs. 11,000 at AI Digital Tools, applied to your own account with a 12-month warranty."
+    },
+    {
+      "q": "What's the difference between Max and Super?",
+      "a": "Max adds AI features like Explain My Answer and Roleplay on top of all Super benefits."
+    },
+    {
+      "q": "Does Max work for every language?",
+      "a": "Not always. Duolingo rolls out Max features by course and device, so check your language first."
+    },
+    {
+      "q": "Is my account safe?",
+      "a": "Share details only with WhatsApp support and change your password after activation."
+    },
+    {
+      "q": "Duolingo Max kya hai?",
+      "a": "AI tutor wala plan, Roleplay aur Explain My Answer ke saath. Rs. 11,000 saal ka. Pehle check karein ke aapki language support karti hai."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "duolingo max price pakistan",
+      "duolingo max 1 year"
+    ],
+    "Compare": [
+      "duolingo max vs super",
+      "is duolingo max worth it"
+    ],
+    "How-to": [
+      "duolingo roleplay feature",
+      "duolingo explain my answer"
+    ],
+    "Local / Roman Urdu": [
+      "duolingo max kya hai",
+      "duolingo ai tutor"
+    ]
+  },
+  "entities": [
+    "Duolingo",
+    "Duolingo Max",
+    "Explain My Answer",
+    "Roleplay",
+    "AI tutor",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "duolingo-max-ai-tutor-one-year.webp",
+      "alt": "Duolingo Max – 12 Months (Own Account), Rs 11,000"
+    }
+  ],
+  "share": {
+    "title": "Duolingo Max for a year – Rs. 11,000",
+    "description": "AI explanations and Roleplay, plus all Super perks.",
+    "type": "product"
+  },
+  "schema_description": "Twelve-month Duolingo Max upgrade on the buyer's own account with AI features where supported and a 12-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Duolingo Max Roleplay: Practising Real Conversations",
+    "Super vs Max: Which Duolingo Plan Do You Need?",
+    "Overcoming Speaking Anxiety in a New Language"
+  ],
+  "howto": {
+    "name": "Activation",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 11,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Prepare",
+        "text": "Disconnect Facebook and Google login links."
+      },
+      {
+        "name": "Share privately",
+        "text": "Send your email and password on WhatsApp."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your password once Max is confirmed."
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": 215,
+  "name": "Studocu Premium – 1 Month (Dedicated Account)",
+  "brand": "Studocu",
+  "brand_owner": "",
+  "group": "studocu",
+  "category": "online-learning",
+  "hub_name": "Studocu",
+  "hub_slug": "studocu",
+  "price_pkr": 750,
+  "availability": "InStock",
+  "sku": "STUDOCU-1M",
+  "slug": "studocu-premium-unblurred-notes-1-month",
+  "seo_title": "Studocu Premium 1 Month – Rs. 750 | Unblurred Notes",
+  "meta_description": "A month of Studocu Premium on a private account: unblurred lecture notes, summaries and past papers, with no uploading to earn days. Rs. 750, 1-month warranty.",
+  "h1": "See the Whole Page, Not the Blur",
+  "subheadline": "Full access to notes and past papers, without uploading your own documents for temporary days.",
+  "one_line_answer": "Studocu Premium for 1 month costs Rs. 750 at AI Digital Tools. It's a dedicated ready account with unblurred notes, summaries and past papers, plus downloads, and a 1-month warranty.",
+  "spec": {
+    "Price": "Rs. 750",
+    "Duration": "1 month",
+    "Warranty": "1 month",
+    "Type": "Dedicated ready account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Exam Week and the Notes Are Blurred",
+      "paragraphs": [
+        "You found the exact course summary, and it's blurred past page one. Premium unblurs everything for a month, so you can study and download the notes you need."
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 750 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Log in — Use the delivered Mail|Pass.",
+          "what": ""
+        },
+        {
+          "when": "Download — Save needed PDFs to your PC or Drive.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change billing or security settings.",
+        "Download what you need before the month ends."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Studocu FAQ",
+  "faqs": [
+    {
+      "q": "How much is Studocu Premium?",
+      "a": "Rs. 750 a month at AI Digital Tools."
+    },
+    {
+      "q": "Do I need to upload documents?",
+      "a": "No."
+    },
+    {
+      "q": "Can I download notes?",
+      "a": "Yes, save what you need."
+    },
+    {
+      "q": "Is it my own account?",
+      "a": "It's a dedicated account provisioned for you."
+    },
+    {
+      "q": "Studocu blur kaise hataein?",
+      "a": "Premium Rs. 750 mahina, sab notes saaf."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "studocu premium price pakistan",
+      "studocu unblur"
+    ],
+    "Compare": [
+      "studocu vs course hero",
+      "studocu vs scribd"
+    ],
+    "How-to": [
+      "studocu download notes",
+      "past papers online"
+    ],
+    "Local / Roman Urdu": [
+      "studocu sasta",
+      "notes download"
+    ]
+  },
+  "entities": [
+    "Studocu",
+    "lecture notes",
+    "past papers",
+    "students"
+  ],
+  "images": [
+    {
+      "file": "studocu-premium-unblurred-notes-1-month.webp",
+      "alt": "Studocu Premium – 1 Month (Dedicated Account), Rs 750"
+    }
+  ],
+  "share": {
+    "title": "Studocu Premium – Rs. 750",
+    "description": "Unblurred notes for a month.",
+    "type": "product"
+  },
+  "schema_description": "One-month Studocu Premium dedicated account with a 1-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Finding Past Papers Online",
+    "Studocu vs Course Hero",
+    "Making Revision Notes Faster"
+  ],
+  "howto": {
+    "name": "Start",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 750 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Log in",
+        "text": "Use the delivered Mail|Pass."
+      },
+      {
+        "name": "Download",
+        "text": "Save needed PDFs to your PC or Drive."
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "id": 93,
+  "name": "FPT Play V.VIP1 – 12 Months (Full Premier League Season)",
+  "brand": "FPT Play",
+  "brand_owner": "",
+  "group": "fpt-play",
+  "category": "streaming-entertainment",
+  "hub_name": "FPT Play",
+  "hub_slug": "fpt-play",
+  "price_pkr": 6500,
+  "availability": "InStock",
+  "sku": "FPT-VVIP1-12M",
+  "slug": "fpt-play-vvip1-annual-epl-season-pass-12-months",
+  "seo_title": "FPT Play V.VIP1 for a Whole Year – Rs. 6,500 | EPL All Season",
+  "meta_description": "One payment, every matchweek: FPT Play V.VIP1 activated on your own number for 12 months. Live EPL, about 120 channels, 12-month warranty. Rs. 6,500 in PKR.",
+  "h1": "Thirty-Eight Matchweeks, One Rs. 6,500 Payment",
+  "subheadline": "A year of V.VIP1 on your own FPT Play number, so August to May is sorted before the first whistle.",
+  "one_line_answer": "FPT Play V.VIP1 for 12 months costs Rs. 6,500 (about Rs. 542 a month). It is activated directly on your own phone-registered FPT Play account, gives live English Premier League with highlights, nearly 120 TV channels and on-demand movies, and carries a 12-month warranty.",
+  "spec": {
+    "Price": "Rs. 6,500 (about Rs. 542 a month, under Rs. 18 a day)",
+    "Duration": "12 months",
+    "Warranty": "12 months · active V.VIP1 status on your number",
+    "Type": "Upgrade on your own FPT Play phone number · up to 5 devices, 1 stream for live EPL",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The Saturday Scramble Ends Here",
+      "paragraphs": [
+        "Every football fan in Pakistan knows the routine. Kick-off is at 7:30, the link that worked last week is dead, the next one opens three betting pop-ups and freezes the moment someone shoots. By the time you find a stream that holds, you've missed the goal everyone is shouting about in the family WhatsApp group. The annual V.VIP1 plan is for people who are done with that. You pay once, the upgrade lands on your own FPT Play number, and the whole season (title race, derbies, the final-day drama) runs on one app with highlights and match reviews waiting when you can't watch live."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "What a Year Costs When You Break It Down",
+      "intro": "Rs. 6,500 looks big on its own. Spread over a season, it looks different.",
+      "note": "That per-matchweek figure is less than a cup of chai and a samosa at most football cafés.",
+      "head": [
+        "Way of looking at it",
+        "Cost"
+      ],
+      "rows": [
+        [
+          "Per month",
+          "≈ Rs. 542"
+        ],
+        [
+          "Per week",
+          "≈ Rs. 125"
+        ],
+        [
+          "Per day",
+          "Under Rs. 18"
+        ],
+        [
+          "Per Premier League matchweek (38 in a season)",
+          "≈ Rs. 171"
+        ],
+        [
+          "Renewal charges",
+          "None, it simply ends after 12 months"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Beyond the Ninety Minutes",
+      "intro": "",
+      "items": [
+        {
+          "label": "Live EPL",
+          "text": "Premier League matches live through the season, plus highlights and on-demand reviews for games you missed."
+        },
+        {
+          "label": "About 120 channels",
+          "text": "Live TV running alongside the football for the rest of the household."
+        },
+        {
+          "label": "Films, series, anime",
+          "text": "An on-demand library for the long international breaks and the summer gap."
+        },
+        {
+          "label": "Screens",
+          "text": "Smart TV, phone, tablet, TV box, PC and web. Up to 5 devices can be signed in."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Is a Full Year the Right Call for You?",
+      "intro": "**Go annual if**",
+      "items": [
+        "✅ You follow one club week in, week out and hate missing a fixture",
+        "✅ You'd rather pay once than remember a renewal every few months",
+        "✅ Your household also watches the channels and movies between matches",
+        "❌ You only care about the last few months of the title race",
+        "❌ Two people in the house want to watch different live EPL games at the same moment",
+        "❌ You don't yet have an FPT Play account registered to a phone number"
+      ],
+      "note": "**Pick a shorter plan if**"
+    },
+    {
+      "type": "timeline",
+      "heading": "From Payment to Kick-Off",
+      "intro": "",
+      "items": [
+        {
+          "when": "Before you pay — Make sure you already have an FPT Play account registered to a phone number, and a Vietnam VPN ready if you'll stream from Pakistan.",
+          "what": ""
+        },
+        {
+          "when": "Step 1 — Place the order and send Rs. 6,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast.",
+          "what": ""
+        },
+        {
+          "when": "Step 2 — On WhatsApp, send your receipt and only your FPT Play registered phone number. Double-check every digit.",
+          "what": ""
+        },
+        {
+          "when": "Within minutes — V.VIP1 is activated on your number. Open the app, confirm the status and set up your TV for the weekend.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Myths Football Fans Bring Us",
+      "intro": "",
+      "items": [
+        {
+          "myth": "Five devices means five people can watch live EPL at once.",
+          "fact": "Up to 5 devices can stay signed in, but live Premier League plays on only 1 device at a time on V.VIP1."
+        },
+        {
+          "myth": "You'll need to hand over your password.",
+          "fact": "Only your registered phone number is needed. Never share your password with anyone, us included."
+        },
+        {
+          "myth": "FPT Play works in Pakistan like any local app.",
+          "fact": "It's a Vietnam-based service. Some live matches and channels are geo-restricted, so a Vietnam VPN may be needed here."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Warranty Terms and the Rules That Keep Them",
+      "intro": "The 12-month warranty covers active V.VIP1 status on your upgraded number for the full year.",
+      "items": [
+        "Send the correct FPT Play phone number. An activation sent to a wrong number that you supplied cannot be reversed.",
+        "Share only the phone number, never your password.",
+        "Stick to 1 screen for live Premier League; other devices can stay signed in up to the 5-device limit.",
+        "Arrange your own Vietnam VPN if a match or channel is geo-blocked. The VPN is not part of this plan."
+      ],
+      "note": "AI Digital Tools is an independent reseller and is not affiliated with FPT Telecom or FPT Play."
+    }
+  ],
+  "faq_heading": "Season-Ticket Questions",
+  "faqs": [
+    {
+      "q": "How much is a full year of FPT Play V.VIP1?",
+      "a": "Rs. 6,500 at AI Digital Tools, roughly Rs. 542 a month. It's activated on your own FPT Play number and comes with a 12-month warranty."
+    },
+    {
+      "q": "Can my brother watch one match on the TV while I watch another on my phone?",
+      "a": "Not for live Premier League. V.VIP1 allows 1 simultaneous stream for live EPL, even though up to 5 devices can stay signed in."
+    },
+    {
+      "q": "I typed my number wrong. Can it be moved?",
+      "a": "No. Activations sent to a wrong buyer-supplied number cannot be reversed, so check the number carefully before you send it."
+    },
+    {
+      "q": "Do I get anything besides football?",
+      "a": "Yes. The plan includes nearly 120 live TV channels plus on-demand movies, series and anime, along with EPL highlights and match reviews."
+    },
+    {
+      "q": "Poore saal ka Premier League FPT Play pe kaise milega?",
+      "a": "Rs. 6,500 JazzCash ya EasyPaisa se bhejein, receipt aur sirf apna FPT Play registered number WhatsApp karein. Minutes mein V.VIP1 lag jata hai. Password kabhi share na karein, live EPL ek hi screen par chalega, aur Pakistan se Vietnam VPN ki zaroorat par sakti hai."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "fpt play vvip1 12 months price pakistan",
+      "premier league full season subscription pakistan"
+    ],
+    "Compare": [
+      "fpt play 6 months vs 12 months",
+      "fpt play vs free football streaming sites"
+    ],
+    "How-to": [
+      "how to watch epl on smart tv in pakistan",
+      "how to activate fpt play on phone number"
+    ],
+    "Local / Roman Urdu": [
+      "premier league poora season kaise dekhein",
+      "fpt play saal ka package"
+    ]
+  },
+  "entities": [
+    "FPT Play",
+    "FPT Telecom",
+    "V.VIP1",
+    "English Premier League",
+    "Vietnam VPN",
+    "Smart TV",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "fpt-play-vvip1-annual-epl-season-pass.webp",
+      "alt": "FPT Play V.VIP1 12-month plan on a Smart TV showing a Premier League match, Rs 6,500"
+    }
+  ],
+  "share": {
+    "title": "A whole EPL season on FPT Play V.VIP1 – Rs. 6,500",
+    "description": "12 months on your own FPT Play number, about 120 channels, 12-month warranty. Pay once in PKR.",
+    "type": "product"
+  },
+  "schema_description": "Twelve-month FPT Play V.VIP1 activation on the buyer's own phone-registered account with live English Premier League, nearly 120 TV channels and on-demand content, up to 5 devices with 1 live EPL stream, and a 12-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Planning Your Premier League Season Around Pakistan Kick-Off Times",
+    "Setting Up FPT Play on an Android TV Box: A Step-by-Step Walkthrough",
+    "Football Café on a Budget: What a Legit Annual Stream Really Costs"
+  ],
+  "howto": {
+    "name": "From Payment to Kick-Off",
+    "steps": [
+      {
+        "name": "Before you pay",
+        "text": "Make sure you already have an FPT Play account registered to a phone number, and a Vietnam VPN ready if you'll stream from Pakistan."
+      },
+      {
+        "name": "Step 1",
+        "text": "Place the order and send Rs. 6,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast."
+      },
+      {
+        "name": "Step 2",
+        "text": "On WhatsApp, send your receipt and only your FPT Play registered phone number. Double-check every digit."
+      },
+      {
+        "name": "Within minutes",
+        "text": "V.VIP1 is activated on your number. Open the app, confirm the status and set up your TV for the weekend."
+      }
+    ]
+  }
+}

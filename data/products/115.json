@@ -1,0 +1,182 @@
+{
+  "id": 115,
+  "name": "HMA VPN Activation Key – Android & PC (20–30 Days)",
+  "brand": "HMA VPN",
+  "brand_owner": "",
+  "group": "hma-vpn",
+  "category": "vpn-security",
+  "hub_name": "HMA VPN",
+  "hub_slug": "hma-vpn",
+  "price_pkr": 400,
+  "availability": "InStock",
+  "sku": "HMA-KEY-AND-PC",
+  "slug": "hma-vpn-key-android-windows-mac",
+  "seo_title": "HMA VPN Key for Android & PC – Rs. 400 | 20–30 Days",
+  "meta_description": "A low-cost HMA (HideMyAss) VPN activation key for Android, Windows and Mac, valid 20–30 days. Not for iPhone. Rs. 400 with warranty for the active cycle.",
+  "h1": "A Rs. 400 VPN Key for Android Phones and Laptops",
+  "subheadline": "Just a key: paste it into the HMA app on Android or desktop. iPhone users need the full account plan.",
+  "one_line_answer": "The HMA VPN activation key costs Rs. 400 at AI Digital Tools. It runs 20–30 days on Android, Windows and macOS (not iOS), with a warranty covering the active cycle.",
+  "spec": {
+    "Price": "Rs. 400",
+    "Duration": "20–30 days",
+    "Warranty": "Active cycle (20–30 days)",
+    "Type": "Activation key only (Android & PC, no iOS)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The Budget VPN for Non-Apple Users",
+      "paragraphs": [
+        "Most Pakistani users run Android phones and Windows laptops. If that's you, there's no reason to pay for iOS support. This key-only plan is the cheapest way onto HMA's full server network."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Check Your Device First",
+      "intro": "",
+      "items": [
+        {
+          "myth": "A key works everywhere.",
+          "fact": "Keys can't be redeemed on iPhone or iPad. iOS incompatibility isn't refundable."
+        },
+        {
+          "myth": "Every key lasts 30 days.",
+          "fact": "Validity runs 20–30 days depending on the batch."
+        }
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "HMA Features",
+      "intro": "",
+      "items": [
+        {
+          "label": "3,400+ servers",
+          "text": "in 65+ countries."
+        },
+        {
+          "label": "Privacy tools",
+          "text": "AES-256, no-log policy, Leak Shield and kill switch."
+        },
+        {
+          "label": "Streaming and P2P servers",
+          "text": "where available."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Activate",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 400 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your key on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Paste — Enter it in the HMA app on Android or PC.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Android and PC only.",
+        "Keep your key private."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "HMA Key FAQ",
+  "faqs": [
+    {
+      "q": "How much is an HMA VPN key in Pakistan?",
+      "a": "Rs. 400 at AI Digital Tools for 20–30 days on Android and PC."
+    },
+    {
+      "q": "Does it work on iPhone?",
+      "a": "No. iPhone users should choose the HMA full account + key plan."
+    },
+    {
+      "q": "How long does it last?",
+      "a": "20–30 days depending on the key batch."
+    },
+    {
+      "q": "Is there a warranty?",
+      "a": "Yes, for the key's active cycle."
+    },
+    {
+      "q": "HMA VPN sasta Android ke liye?",
+      "a": "Rs. 400 ki key, Android aur PC par. iPhone par nahi chalti."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "hma vpn price pakistan",
+      "hma vpn key"
+    ],
+    "Compare": [
+      "hma vs expressvpn",
+      "cheap vpn pakistan"
+    ],
+    "How-to": [
+      "hma activation key android",
+      "hma vpn kill switch"
+    ],
+    "Local / Roman Urdu": [
+      "hma vpn sasta",
+      "vpn key android"
+    ]
+  },
+  "entities": [
+    "HMA VPN",
+    "HideMyAss",
+    "VPN",
+    "Android",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "hma-vpn-key-android-windows-mac.webp",
+      "alt": "HMA VPN Activation Key – Android & PC (20–30 Days), Rs 400"
+    }
+  ],
+  "share": {
+    "title": "HMA VPN key – Rs. 400",
+    "description": "Android & PC, 20–30 days.",
+    "type": "product"
+  },
+  "schema_description": "HMA VPN activation key for Android and PC, valid 20–30 days, warranty covering the active cycle.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Cheapest Safe VPN Options for Android",
+    "What Is a VPN Kill Switch?",
+    "VPN Keys vs Full Accounts"
+  ],
+  "howto": {
+    "name": "Activate",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 400 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your key on WhatsApp."
+      },
+      {
+        "name": "Paste",
+        "text": "Enter it in the HMA app on Android or PC."
+      }
+    ]
+  }
+}

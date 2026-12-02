@@ -1,0 +1,166 @@
+{
+  "id": 256,
+  "name": "Avira Phantom VPN – 3 Months",
+  "brand": "Avira Phantom VPN",
+  "brand_owner": "",
+  "group": "avira-phantom-vpn",
+  "category": "vpn-security",
+  "hub_name": "Avira Phantom VPN",
+  "hub_slug": "avira-phantom-vpn",
+  "price_pkr": 700,
+  "availability": "InStock",
+  "sku": "AVIRA-VPN-3M",
+  "slug": "avira-phantom-vpn-3-months-budget",
+  "seo_title": "Avira Phantom VPN 3 Months – Rs. 700 | ~Rs. 233 a Month",
+  "meta_description": "Three months of Avira Phantom VPN for about Rs. 233 a month: encrypted browsing on campus, café and mobile networks, with global servers. Rs. 700.",
+  "h1": "The Lowest-Cost Quarter of VPN Protection",
+  "subheadline": "Avira's VPN for three months, at a price that suits students.",
+  "one_line_answer": "Avira Phantom VPN for 3 months costs Rs. 700 at AI Digital Tools, about Rs. 233 a month. It's a subscription account (device and login format confirmed on WhatsApp) with encrypted browsing and global servers, and replacement support for the full term.",
+  "spec": {
+    "Price": "Rs. 700",
+    "Duration": "3 months (90 days)",
+    "Warranty": "Replacement support for the full term",
+    "Type": "Subscription account (format confirmed on WhatsApp)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Basic Privacy on a Student Budget",
+      "paragraphs": [
+        "University Wi-Fi, hostel networks and cafés are all shared networks. Avira Phantom gives three months of encrypted browsing for about the price of one month elsewhere."
+      ]
+    },
+    {
+      "type": "fit",
+      "heading": "Avira Fit",
+      "intro": "",
+      "yes": [
+        "Students on shared Wi-Fi",
+        "Light browsing and privacy"
+      ],
+      "no": [
+        "Heavy streaming or gaming (try NordVPN or Hotspot Shield)"
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Get Started",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Confirm details — Check device, VPN or login rules on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your access and start.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Replacement Support",
+      "paragraphs": [
+        "Replacement support for the whole term: if the account has an issue, it's replaced. Keep your WhatsApp receipt."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the email, password or subscription settings.",
+        "Confirm the device count before logging into several devices."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Avira Phantom VPN FAQ",
+  "faqs": [
+    {
+      "q": "How much is Avira Phantom VPN for 3 months?",
+      "a": "Rs. 700 at AI Digital Tools."
+    },
+    {
+      "q": "How many devices?",
+      "a": "Confirm the device count for your batch on WhatsApp."
+    },
+    {
+      "q": "What if it stops working?",
+      "a": "It's replaced during your 3 months."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No."
+    },
+    {
+      "q": "Sasta VPN 3 mahine?",
+      "a": "Avira Rs. 700, yani Rs. 233 mahina."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "avira phantom vpn price",
+      "avira vpn pakistan"
+    ],
+    "Compare": [
+      "avira vs nordvpn",
+      "cheap vpn 3 months"
+    ],
+    "How-to": [
+      "vpn on university wifi",
+      "avira vpn setup"
+    ],
+    "Local / Roman Urdu": [
+      "sasta vpn",
+      "avira vpn kitne ka"
+    ]
+  },
+  "entities": [
+    "Avira Phantom VPN",
+    "VPN",
+    "students",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "avira-phantom-vpn-3-months-budget.webp",
+      "alt": "Avira Phantom VPN – 3 Months, Rs 700"
+    }
+  ],
+  "share": {
+    "title": "Avira VPN 3M – Rs. 700",
+    "description": "Rs. 233 a month.",
+    "type": "product"
+  },
+  "schema_description": "Three-month Avira Phantom VPN subscription account with replacement support.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "VPN Basics for Students",
+    "Is a Cheap VPN Safe?",
+    "Avira vs NordVPN"
+  ],
+  "howto": {
+    "name": "Get Started",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Confirm details",
+        "text": "Check device, VPN or login rules on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your access and start."
+      }
+    ]
+  }
+}

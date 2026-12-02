@@ -1,0 +1,177 @@
+{
+  "id": 226,
+  "name": "GOOGLE VEO 3 ULTRA – 45,000 CREDITS (1 MONTH)",
+  "brand": "Google Veo",
+  "brand_owner": "",
+  "group": "google-veo",
+  "category": "ai-video-image",
+  "hub_name": "Google Veo",
+  "hub_slug": "google-veo",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-226",
+  "slug": "google-veo-3-ultra-45000-credits",
+  "seo_title": "Google Veo 3 Ultra 45,000 Credits – 1 Month | Studio Volume",
+  "meta_description": "45,000 Veo 3 and 3.1 video credits for a month: lifelike visuals with native synchronised audio, for studios and agencies. Desktop extension access.",
+  "h1": "Veo 3 With Sound, at Studio Volume",
+  "subheadline": "45,000 credits on Google's Veo 3 and 3.1, generating video with dialogue and sound effects built in.",
+  "one_line_answer": "Google Veo 3 Ultra with 45,000 credits is quoted live on WhatsApp by AI Digital Tools. It's private access activated on your personal email via a desktop browser extension (Chrome on PC or Mac), valid 1 month, with Veo 3 and 3.1 quality and fast modes and a 25-day warranty.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "1 month (45,000 credits)",
+    "Warranty": "25 days (plan access)",
+    "Type": "Private access on your email via desktop extension",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Video That Already Has Sound",
+      "paragraphs": [
+        "Most AI video comes out silent, and you add voice and effects later. Veo 3 generates spoken dialogue, ambience and effects synced to the picture. For agencies making ads, that removes an entire step."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What 45,000 Credits Cover",
+      "intro": "",
+      "items": [
+        {
+          "label": "Veo 3 and 3.1 quality",
+          "text": "for final shots."
+        },
+        {
+          "label": "Fast modes",
+          "text": "for drafts and iteration."
+        },
+        {
+          "label": "Native audio",
+          "text": "with dialogue and sound effects."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Desktop Only",
+      "intro": "",
+      "items": [
+        "Works through a private extension in a desktop browser such as Chrome.",
+        "Not for mobile-only editing.",
+        "Share only your personal email, and never share the extension credentials."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Getting Access",
+      "intro": "",
+      "items": [
+        {
+          "when": "Ask — Get today's PKR quote on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Install — Add the private extension and sign in with your email.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't alter linked account settings.",
+        "Download every render."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Veo 3 Ultra FAQ",
+  "faqs": [
+    {
+      "q": "How much is Veo 3 Ultra in Pakistan?",
+      "a": "AI Digital Tools quotes the PKR price live on WhatsApp."
+    },
+    {
+      "q": "Does Veo 3 make audio?",
+      "a": "Yes, synchronised dialogue, ambience and effects."
+    },
+    {
+      "q": "Can I use it on my phone?",
+      "a": "No. It needs a desktop browser extension."
+    },
+    {
+      "q": "How long is the warranty?",
+      "a": "25 days of plan access."
+    },
+    {
+      "q": "Veo 3 kaise lein?",
+      "a": "WhatsApp par qeemat, desktop Chrome extension se chalta hai."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "veo 3 price pakistan",
+      "google veo 3 ultra"
+    ],
+    "Compare": [
+      "veo 3 vs kling",
+      "veo 3 vs sora"
+    ],
+    "How-to": [
+      "veo 3 audio prompts",
+      "veo 3.1 fast mode"
+    ],
+    "Local / Roman Urdu": [
+      "veo 3 kaise use karein",
+      "google ai video"
+    ]
+  },
+  "entities": [
+    "Google Veo 3",
+    "Veo 3.1",
+    "AI video",
+    "native audio"
+  ],
+  "images": [
+    {
+      "file": "google-veo-3-ultra-45000-credits.webp",
+      "alt": "Google Veo 3 Ultra – 45,000 Credits (1 Month)"
+    }
+  ],
+  "share": {
+    "title": "Veo 3 Ultra 45K credits",
+    "description": "Studio volume, native audio.",
+    "type": "product"
+  },
+  "schema_description": "Google Veo 3 Ultra access with 45,000 credits for 1 month via desktop extension, 25-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Writing Veo 3 Prompts With Dialogue",
+    "Veo 3 vs Kling vs Sora",
+    "AI Video Ads With Built-In Sound"
+  ],
+  "howto": {
+    "name": "Getting Access",
+    "steps": [
+      {
+        "name": "Ask",
+        "text": "Get today's PKR quote on WhatsApp."
+      },
+      {
+        "name": "Pay",
+        "text": "Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Install",
+        "text": "Add the private extension and sign in with your email."
+      }
+    ]
+  }
+}

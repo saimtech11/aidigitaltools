@@ -1,0 +1,242 @@
+{
+  "id": 2,
+  "name": "Adobe Creative Cloud Pro + 100GB – 4 Months",
+  "brand": "Adobe",
+  "brand_owner": "Adobe Inc",
+  "group": "adobe",
+  "category": "design-editing",
+  "hub_name": "Adobe",
+  "hub_slug": "adobe",
+  "price_pkr": 8500,
+  "availability": "InStock",
+  "sku": "ADB-PRO-4M",
+  "slug": "adobe-cc-pro-100gb-four-month-plan",
+  "seo_title": "Adobe CC Pro + 100GB for 4 Months – Rs. 8,500",
+  "meta_description": "A whole season of Photoshop, Premiere, After Effects and 100GB of cloud storage on a dedicated account. Rs. 8,500 for 4 months, about Rs. 71 a day.",
+  "h1": "One Season of Serious Creative Work, Paid Once",
+  "subheadline": "Four months of Adobe Creative Cloud Pro and 100GB of cloud space for the stretch of the year when the projects keep coming.",
+  "one_line_answer": "For Rs. 8,500 you get a dedicated Adobe Creative Cloud Pro account with 100GB of storage for 4 months, usable on 2 devices. The full validity shows upfront, and a 1-month warranty covers plan drops.",
+  "spec": {
+    "Price": "Rs. 8,500 (about Rs. 71 a day)",
+    "Duration": "4 months, full validity visible upfront",
+    "Warranty": "1 month from delivery",
+    "Type": "Dedicated account (email, email password, Adobe password) · up to 2 devices",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Built for the Busy Quarter, Not the Whole Year",
+      "paragraphs": [
+        "Wedding season. The run-up to Ramadan and Eid campaigns. A semester of design studio. For many creatives the heavy work comes in waves of three or four months, followed by a quieter stretch. This plan matches that rhythm. You get four months of the Creative Cloud Pro suite on an account set up only for you, plus 100GB of cloud space for libraries, fonts and drafts. When the season ends, you choose what comes next."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Week Pass, Season Plan or Full Year?",
+      "intro": "",
+      "note": "Per day, this is the lowest-cost Adobe option in the range.",
+      "head": [
+        "",
+        "7-day pass",
+        "This 4-month plan",
+        "1-year plan"
+      ],
+      "rows": [
+        [
+          "Price",
+          "Rs. 1,400",
+          "Rs. 8,500",
+          "Rs. 35,000"
+        ],
+        [
+          "Cost per day",
+          "≈ Rs. 200",
+          "≈ Rs. 71",
+          "≈ Rs. 96"
+        ],
+        [
+          "Cloud storage",
+          "None",
+          "100GB",
+          "100GB"
+        ],
+        [
+          "Best for",
+          "One urgent job",
+          "A busy season",
+          "Full-time studio work"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What Sits Inside Your Account",
+      "intro": "",
+      "items": [
+        {
+          "label": "The full Pro app line-up",
+          "text": "Photoshop, Illustrator, Premiere Pro, After Effects, Lightroom, InDesign, Media Encoder, Audition and Acrobat Pro."
+        },
+        {
+          "label": "100GB of Creative Cloud storage",
+          "text": "Sync brand assets, libraries, fonts and work-in-progress files between machines."
+        },
+        {
+          "label": "Your own login",
+          "text": "Email, email password and Adobe password, for use on up to 2 devices."
+        },
+        {
+          "label": "No guessing",
+          "text": "The full 4-month expiry shows in the account from day one."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Getting Set Up",
+      "intro": "",
+      "items": [
+        {
+          "when": "Step 1 — Pay Rs. 8,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast.",
+          "what": ""
+        },
+        {
+          "when": "Step 2 — Send the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Step 3 — Receive the email, email password and Adobe password.",
+          "what": ""
+        },
+        {
+          "when": "Step 4 — Sign in, change only the Adobe password if you like, and install your apps.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "How the 1-Month Warranty Works",
+      "paragraphs": [
+        "For the first month after delivery, if the Pro plan drops, message WhatsApp and you'll be moved to a replacement account carrying your remaining validity. After that first month, warranty cover ends. Changing the account email or signing in on more than 2 devices cancels the warranty."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules for a Smooth Four Months",
+      "intro": "",
+      "items": [
+        "You may change the Adobe password. Never change the account email.",
+        "Two devices is the hard limit.",
+        "Keep offline copies of large Premiere and After Effects projects alongside the 100GB cloud."
+      ],
+      "note": ""
+    },
+    {
+      "type": "fit",
+      "heading": "Is the Season Plan Your Match?",
+      "intro": "",
+      "yes": [
+        "You have three to four months of steady client or study work",
+        "You want cloud storage for syncing between office and home",
+        "You want the lowest daily cost without paying for a full year"
+      ],
+      "no": [
+        "You need warranty cover for the whole term. The 1-year plan covers all 12 months",
+        "You only have one project this week. The 7-day pass is cheaper"
+      ]
+    }
+  ],
+  "faq_heading": "Season Plan Questions",
+  "faqs": [
+    {
+      "q": "How much is Adobe Creative Cloud Pro for 4 months?",
+      "a": "Rs. 8,500 at AI Digital Tools for a dedicated Creative Cloud Pro account with 100GB of storage, usable on 2 devices, with a 1-month warranty."
+    },
+    {
+      "q": "Will I see the 4-month expiry date in my account?",
+      "a": "Yes. The full 4-month validity is visible in the account from the start."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "You can change the Adobe password. Changing the account email is not allowed and cancels the warranty."
+    },
+    {
+      "q": "What happens if the plan drops in month three?",
+      "a": "Warranty cover lasts for the first month after delivery. After that, plan drops are not covered, which is why the 1-year plan exists for people who want full-term protection."
+    },
+    {
+      "q": "Adobe 4 mahine ka plan kaise milega?",
+      "a": "Rs. 8,500 JazzCash ya EasyPaisa se bhejein, receipt WhatsApp karein aur login details le lein. Sirf Adobe password badal sakte hain, email nahi. Pehle mahine ki warranty hai."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "adobe creative cloud 4 months price pakistan",
+      "adobe cc pro 100gb buy"
+    ],
+    "Compare": [
+      "adobe 4 month vs 1 year plan",
+      "adobe pro vs all apps pakistan"
+    ],
+    "How-to": [
+      "how to get adobe creative cloud without card",
+      "adobe cloud storage 100gb setup"
+    ],
+    "Local / Roman Urdu": [
+      "adobe 4 mahine ka package",
+      "adobe sasta plan pakistan"
+    ]
+  },
+  "entities": [
+    "Adobe Inc.",
+    "Adobe Creative Cloud Pro",
+    "Photoshop",
+    "Premiere Pro",
+    "After Effects",
+    "Creative Cloud storage",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "adobe-cc-pro-100gb-four-month-plan.webp",
+      "alt": "Adobe Creative Cloud Pro with 100GB storage for 4 months, Rs 8,500"
+    }
+  ],
+  "share": {
+    "title": "Adobe CC Pro + 100GB for a full season – Rs. 8,500",
+    "description": "4 months, dedicated account, 2 devices. About Rs. 71 a day, paid in PKR.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated Adobe Creative Cloud Pro account with 100GB storage for 4 months on up to 2 devices, with a 1-month warranty against plan drops.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Planning Your Creative Year Around Busy Seasons: Which Adobe Plan When",
+    "Using Creative Cloud Libraries to Keep Brand Assets Consistent",
+    "Backing Up Premiere Pro Projects: A Simple System for Freelancers"
+  ],
+  "howto": {
+    "name": "Getting Set Up",
+    "steps": [
+      {
+        "name": "Step 1",
+        "text": "Pay Rs. 8,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast."
+      },
+      {
+        "name": "Step 2",
+        "text": "Send the receipt on WhatsApp."
+      },
+      {
+        "name": "Step 3",
+        "text": "Receive the email, email password and Adobe password."
+      },
+      {
+        "name": "Step 4",
+        "text": "Sign in, change only the Adobe password if you like, and install your apps."
+      }
+    ]
+  }
+}

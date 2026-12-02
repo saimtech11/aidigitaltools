@@ -1,0 +1,177 @@
+{
+  "id": 192,
+  "name": "Surfshark One (Android, PC & iOS) – 7 Days",
+  "brand": "Surfshark",
+  "brand_owner": "",
+  "group": "surfshark",
+  "category": "vpn-security",
+  "hub_name": "Surfshark",
+  "hub_slug": "surfshark",
+  "price_pkr": 350,
+  "availability": "InStock",
+  "sku": "SURF-ONE-7D-X",
+  "slug": "surfshark-one-7-days-iphone-android-windows",
+  "seo_title": "Surfshark One 7 Days for iPhone, Android & PC – Rs. 350",
+  "meta_description": "Surfshark One for a week on iPhone, iPad, Android, Windows and Mac across 5 devices. Cross-platform login with OTP inbox link. Rs. 350, 7-day package warranty.",
+  "h1": "One Week, Every Platform: Surfshark on iPhone and PC",
+  "subheadline": "The cross-platform version, checked for iOS as well as Android and desktop.",
+  "one_line_answer": "Surfshark One (Android, PC & iOS) for 7 days costs Rs. 350 at AI Digital Tools. It's a cross-platform login with a private OTP inbox link for up to 5 devices on Android, iOS, Windows and macOS, with a 7-day subscription package warranty.",
+  "spec": {
+    "Price": "Rs. 350",
+    "Duration": "7 days",
+    "Warranty": "7 days (package)",
+    "Type": "Cross-platform login + OTP inbox link, 5 devices",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "When the Family Has iPhones and Androids",
+      "paragraphs": [
+        "Mixed households need a login that works everywhere. This batch is set up for iOS as well as Android and desktop, so the iPhone in the house isn't left out."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Device Mix Example",
+      "intro": "",
+      "note": "Five devices in total, the maximum.",
+      "head": [
+        "Device",
+        "Count"
+      ],
+      "rows": [
+        [
+          "iPhone",
+          "1"
+        ],
+        [
+          "Android phones",
+          "2"
+        ],
+        [
+          "Laptop",
+          "1"
+        ],
+        [
+          "iPad",
+          "1"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Connect",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 350 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get the login and OTP inbox link.",
+          "what": ""
+        },
+        {
+          "when": "Install — Sign in once on each device.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "5 devices maximum.",
+        "Don't log in and out rapidly. Repeated attempts can trigger a Surfshark lock, which voids the warranty.",
+        "Don't change the email, password or billing."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Cross-Platform FAQ",
+  "faqs": [
+    {
+      "q": "Does this Surfshark plan work on iPhone?",
+      "a": "Yes, on iOS as well as Android, Windows and macOS."
+    },
+    {
+      "q": "How much is it?",
+      "a": "Rs. 350 for 7 days at AI Digital Tools."
+    },
+    {
+      "q": "What voids the warranty?",
+      "a": "Going over 5 devices, triggering a lock with repeated logins, or changing credentials."
+    },
+    {
+      "q": "How do I get codes?",
+      "a": "From the private OTP inbox link."
+    },
+    {
+      "q": "iPhone par Surfshark?",
+      "a": "Haan, Rs. 350 hafte ka, 5 devices."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "surfshark price pakistan",
+      "surfshark one"
+    ],
+    "Compare": [
+      "surfshark vs nordvpn",
+      "surfshark one vs starter"
+    ],
+    "How-to": [
+      "surfshark alternative id",
+      "surfshark camouflage mode"
+    ],
+    "Local / Roman Urdu": [
+      "surfshark sasta",
+      "vpn hafte ka"
+    ]
+  },
+  "entities": [
+    "Surfshark",
+    "Surfshark One",
+    "iOS",
+    "VPN",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "surfshark-one-7-days-iphone-android-windows.webp",
+      "alt": "Surfshark One (Android, PC & iOS) – 7 Days, Rs 350"
+    }
+  ],
+  "share": {
+    "title": "Surfshark One all platforms – Rs. 350",
+    "description": "iPhone, Android, PC, Mac.",
+    "type": "product"
+  },
+  "schema_description": "Seven-day cross-platform Surfshark One login for up to 5 devices with a 7-day package warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "VPN for a Mixed iPhone and Android Family",
+    "Surfshark on iPad",
+    "How VPN Device Limits Work"
+  ],
+  "howto": {
+    "name": "Connect",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 350 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get the login and OTP inbox link."
+      },
+      {
+        "name": "Install",
+        "text": "Sign in once on each device."
+      }
+    ]
+  }
+}

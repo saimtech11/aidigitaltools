@@ -1,0 +1,197 @@
+{
+  "id": 67,
+  "name": "Dreamina AI US – 8,600 Credits, 7 Days",
+  "brand": "Dreamina",
+  "brand_owner": "",
+  "group": "dreamina",
+  "category": "ai-video-image",
+  "hub_name": "Dreamina",
+  "hub_slug": "dreamina",
+  "price_pkr": 11000,
+  "availability": "InStock",
+  "sku": "DRM-US-8600-7D",
+  "slug": "dreamina-us-8600-credits-seedance-week",
+  "seo_title": "Dreamina US 8,600 Credits – 7 Days | Rs. 11,000 | Seedance",
+  "meta_description": "A US-region Dreamina account with 8,600 credits for a week: about 34 fifteen-second Seedance 2.0 clips, plus Seedream images. Rs. 11,000, 3-day warranty.",
+  "h1": "A Week of Seedance Video on a US Dreamina Account",
+  "subheadline": "8,600 credits for cinematic AI video and Seedream images, for a short, intense campaign.",
+  "one_line_answer": "Dreamina AI US with 8,600 credits for 7 days costs Rs. 11,000 at AI Digital Tools. It is a dedicated US-region account with Seedance 2.0/2.5 video and Seedream image tools (about 34 fifteen-second 720p clips on Seedance 2.0), with a 3-day warranty from purchase.",
+  "spec": {
+    "Price": "Rs. 11,000 (≈ Rs. 323 per 15-sec clip)",
+    "Duration": "7 days · 8,600 credits",
+    "Warranty": "3 days from purchase",
+    "Type": "Dedicated US-region Dreamina account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Turn a Product Photo Into a Video Ad by Friday",
+      "paragraphs": [
+        "Seedance is ByteDance's video model inside Dreamina, and it can turn a single product photo or a text prompt into a cinematic clip. For an Eid campaign, a product launch or a client's ad set, a week of focused generation is often all you need. This US-region account comes loaded with 8,600 credits, enough for roughly 34 fifteen-second 720p clips on Seedance 2.0, plus Seedream images for thumbnails and posters."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "What 8,600 Credits Buys",
+      "intro": "",
+      "note": "Heavier models and settings use credits faster.",
+      "head": [
+        "Output",
+        "Approx. quantity"
+      ],
+      "rows": [
+        [
+          "15-sec 720p clips (Seedance 2.0)",
+          "≈ 34"
+        ],
+        [
+          "Per day over 7 days",
+          "≈ 1,230 credits"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Tools on the Account",
+      "intro": "",
+      "items": [
+        {
+          "label": "Seedance 2.0 / 2.5",
+          "text": "Text-to-video and image-to-video."
+        },
+        {
+          "label": "Seedream",
+          "text": "Image generation and editing for ad creatives."
+        },
+        {
+          "label": "US region",
+          "text": "The account is set up in the US region."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Order to First Render",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 11,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Verify now — Log in and confirm the 8,600-credit balance straight away, within the 3-day warranty.",
+          "what": ""
+        },
+        {
+          "when": "Render — Generate, then download each video as it finishes.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "3-Day Warranty",
+      "paragraphs": [
+        "Login and package status are covered for 3 days from purchase. Spent credits aren't refundable. Changing the linked email or breaking Dreamina's terms voids cover."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Prepare prompts and reference images before you start.",
+        "Don't change the email or billing settings.",
+        "Download every finished video and image right away."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Dreamina US FAQ",
+  "faqs": [
+    {
+      "q": "How much is Dreamina with 8,600 credits?",
+      "a": "Rs. 11,000 at AI Digital Tools for a 7-day US-region account with 8,600 credits and a 3-day warranty."
+    },
+    {
+      "q": "How many videos can I make?",
+      "a": "About 34 fifteen-second 720p clips on Seedance 2.0. Other models and settings use different amounts."
+    },
+    {
+      "q": "Why is the warranty only 3 days?",
+      "a": "It covers the setup period. Verify your balance immediately, and the credits stay usable for 7 days."
+    },
+    {
+      "q": "Are spent credits refundable?",
+      "a": "No. Only login and package issues within 3 days are covered."
+    },
+    {
+      "q": "Dreamina se video ad kaise banayein?",
+      "a": "Rs. 11,000 mein 8,600 credits, 7 din. Product photo se Seedance video banayein aur foran download karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "dreamina credits price pakistan",
+      "seedance video generator buy"
+    ],
+    "Compare": [
+      "dreamina vs kling",
+      "seedance 2.0 vs 2.5"
+    ],
+    "How-to": [
+      "image to video ai ad",
+      "seedance prompt tips"
+    ],
+    "Local / Roman Urdu": [
+      "dreamina kaise lein",
+      "ai video sasta pakistan"
+    ]
+  },
+  "entities": [
+    "Dreamina",
+    "ByteDance",
+    "Seedance 2.0",
+    "Seedance 2.5",
+    "Seedream",
+    "AI video",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "dreamina-us-8600-credits-seedance-week.webp",
+      "alt": "Dreamina AI US – 8,600 Credits, 7 Days, Rs 11,000"
+    }
+  ],
+  "share": {
+    "title": "Dreamina US – 8,600 credits for a week",
+    "description": "≈34 Seedance clips. Rs. 11,000, 3-day warranty.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated US-region Dreamina account with 8,600 credits for 7 days, Seedance video and Seedream image tools, 3-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Making Product Video Ads from a Single Photo with Seedance",
+    "Seedance Prompt Writing for Beginners",
+    "How Many Clips Do Dreamina Credits Make?"
+  ],
+  "howto": {
+    "name": "Order to First Render",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 11,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Verify now",
+        "text": "Log in and confirm the 8,600-credit balance straight away, within the 3-day warranty."
+      },
+      {
+        "name": "Render",
+        "text": "Generate, then download each video as it finishes."
+      }
+    ]
+  }
+}

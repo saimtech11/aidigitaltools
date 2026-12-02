@@ -1,0 +1,265 @@
+{
+  "id": 123,
+  "name": "JetBrains All Products Pack – 1 Year, Ready Account",
+  "brand": "JetBrains",
+  "brand_owner": "",
+  "group": "jetbrains",
+  "category": "developer-tools",
+  "hub_name": "JetBrains",
+  "hub_slug": "jetbrains",
+  "price_pkr": 1200,
+  "availability": "InStock",
+  "sku": "JB-ALL-1Y-READY",
+  "slug": "jetbrains-every-ide-1-year-ready-login",
+  "seo_title": "Every JetBrains IDE for a Year – Rs. 1,200 Ready Login",
+  "meta_description": "IntelliJ Ultimate, PyCharm Pro, WebStorm, Rider, DataGrip and the rest for 12 months on a ready account. Rs. 1,200 once, 1-year warranty, pay by JazzCash.",
+  "h1": "One Login, Every JetBrains IDE, Twelve Months",
+  "subheadline": "A ready-made All Products Pack account for developers who want to sign in tonight and start coding, at about Rs. 100 a month.",
+  "one_line_answer": "For Rs. 1,200 you get a ready JetBrains All Products Pack account for 1 year, delivered with email, password, refresh token, client ID and mailbox password, giving you IntelliJ IDEA Ultimate, PyCharm Professional, WebStorm, Rider, CLion, DataGrip and the other desktop IDEs, with a 1-year warranty.",
+  "spec": {
+    "Price": "Rs. 1,200 (about Rs. 100 a month, Rs. 3.3 a day)",
+    "Duration": "1 year (12 months)",
+    "Warranty": "1 year · active All Products Pack licence",
+    "Type": "Ready account prepared for you · email, password, refresh token, client ID, mailbox password",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Community Edition Was Fine Until Your FYP Needed a Database",
+      "paragraphs": [
+        "Every Pakistani CS student hits the same wall. PyCharm Community handles your first scripts, then the final-year project needs a Django backend, a Postgres console and a React frontend, and suddenly half the features you want say \"Professional only\". This pack removes the wall for a full year. You get one ready account that signs into the whole JetBrains desktop line-up, so you can jump from PyCharm to WebStorm to DataGrip without asking which one you're allowed to open."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Which IDE Handles Which Part of Your Stack",
+      "intro": "All of these are included in the pack:",
+      "note": "Everything installs through the JetBrains Toolbox App on Windows, macOS or Linux.",
+      "head": [
+        "If you write…",
+        "Open this"
+      ],
+      "rows": [
+        [
+          "Java, Kotlin, Spring Boot",
+          "IntelliJ IDEA Ultimate"
+        ],
+        [
+          "Python, Django, FastAPI",
+          "PyCharm Professional"
+        ],
+        [
+          "React, Vue, TypeScript",
+          "WebStorm"
+        ],
+        [
+          "Laravel, WordPress, PHP",
+          "PhpStorm"
+        ],
+        [
+          "C# and .NET, Unity scripts",
+          "Rider, plus ReSharper"
+        ],
+        [
+          "C and C++",
+          "CLion"
+        ],
+        [
+          "Go, Ruby, Rust",
+          "GoLand, RubyMine, RustRover"
+        ],
+        [
+          "SQL queries and schemas",
+          "DataGrip"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What Lands on WhatsApp After You Pay",
+      "intro": "Test every one of these the moment they arrive. Checking early is part of keeping the warranty clean.",
+      "items": [
+        {
+          "label": "Email and password",
+          "text": "The account login you use inside Toolbox or any IDE."
+        },
+        {
+          "label": "Refresh token and client ID",
+          "text": "Part of the ready delivery bundle, kept with your credentials."
+        },
+        {
+          "label": "Mailbox password",
+          "text": "Access to the account's mailbox, in case a sign-in code or email check is ever needed."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Order Tonight, Refactor Tomorrow Morning",
+      "intro": "",
+      "items": [
+        {
+          "when": "Before ordering — Install the JetBrains Toolbox App, or any JetBrains IDE, on your machine.",
+          "what": ""
+        },
+        {
+          "when": "Payment — Send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast.",
+          "what": ""
+        },
+        {
+          "when": "Receipt — Share the payment receipt on WhatsApp so the credential bundle can be sent to you.",
+          "what": ""
+        },
+        {
+          "when": "Delivery — Check the email, password, token, client ID and mailbox password straight away.",
+          "what": ""
+        },
+        {
+          "when": "First session — Sign in through Toolbox and install only the IDEs you actually need.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Keep the Licence Alive: The Ground Rules",
+      "intro": "Follow these and the 1-year warranty covers an active All Products Pack licence for all 12 months. Changing the email or licence bindings ends that cover.",
+      "items": [
+        "Verify all delivered credentials as soon as you receive them.",
+        "Never change the account email address.",
+        "Don't alter the account's core licence settings or bindings.",
+        "Keep your code in Git and on your own disk. The account is a licence, not a backup."
+      ],
+      "note": ""
+    },
+    {
+      "type": "myths",
+      "heading": "Myths That Keep Developers Stuck on Free Editions",
+      "intro": "",
+      "items": [
+        {
+          "myth": "VS Code with extensions is the same thing.",
+          "fact": "Extensions get you far, but JetBrains IDEs build refactoring, debugging, database tools and inspections into one place. Many people only feel the difference after a week of using both."
+        },
+        {
+          "myth": "A year of JetBrains has to cost dollars.",
+          "fact": "This pack is a single Rs. 1,200 payment in PKR with no card or renewal."
+        },
+        {
+          "myth": "I'll need ten separate logins for ten IDEs.",
+          "fact": "One account signs into the whole desktop line-up through Toolbox."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Ready Account or the Guided Option?",
+      "intro": "**Pick this ready account if**",
+      "items": [
+        "✅ You're comfortable signing into Toolbox yourself",
+        "✅ You want access without waiting on a walkthrough",
+        "✅ You switch between several languages and IDEs",
+        "❌ You'd rather have support guide you through registration and setup",
+        "❌ This is your first time installing any JetBrains tool and you want a human on the other end"
+      ],
+      "note": "**Look at the assisted version if**"
+    }
+  ],
+  "faq_heading": "Things Coders Ask Us About the Pack",
+  "faqs": [
+    {
+      "q": "How much is a year of every JetBrains IDE here?",
+      "a": "Rs. 1,200 at AI Digital Tools for a ready All Products Pack account lasting 12 months, with a 1-year warranty. That works out to about Rs. 100 a month."
+    },
+    {
+      "q": "Can I use it on my Windows desktop and my Ubuntu laptop?",
+      "a": "The Toolbox App runs on Windows, macOS and Linux, and you sign in with the delivered account. Install the IDEs you need on the machines you work from."
+    },
+    {
+      "q": "Does it include Rider and DataGrip or just IntelliJ?",
+      "a": "It covers the desktop line-up: IntelliJ IDEA Ultimate, PyCharm Professional, WebStorm, CLion, Rider, PhpStorm, GoLand, DataGrip, RubyMine, RustRover, plus ReSharper and the .NET tools."
+    },
+    {
+      "q": "What would cancel my warranty?",
+      "a": "Changing the account email or tampering with the licence bindings. Also check every credential right after delivery so any problem is caught early."
+    },
+    {
+      "q": "JetBrains ka ready account 1 saal ke liye kaise milega?",
+      "a": "Rs. 1,200 JazzCash ya EasyPaisa se bhejein aur receipt WhatsApp karein. Email, password, token aur mailbox password mil jayega. Foran check karein aur email kabhi change na karein, 1 saal ki warranty hai."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "jetbrains all products pack price pakistan",
+      "buy pycharm professional pakistan"
+    ],
+    "Compare": [
+      "pycharm community vs professional",
+      "jetbrains vs vs code for django"
+    ],
+    "How-to": [
+      "how to install jetbrains toolbox",
+      "jetbrains license without credit card pakistan"
+    ],
+    "Local / Roman Urdu": [
+      "jetbrains sasta kaise milay",
+      "intellij ultimate kitne ka hai"
+    ]
+  },
+  "entities": [
+    "JetBrains s.r.o.",
+    "JetBrains All Products Pack",
+    "IntelliJ IDEA Ultimate",
+    "PyCharm Professional",
+    "WebStorm",
+    "DataGrip",
+    "JetBrains Toolbox App",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "jetbrains-every-ide-1-year-ready-login.webp",
+      "alt": "JetBrains Toolbox listing IntelliJ, PyCharm, WebStorm and Rider, one year for Rs 1,200"
+    }
+  ],
+  "share": {
+    "title": "Every JetBrains IDE for a year – Rs. 1,200",
+    "description": "Ready account for IntelliJ, PyCharm, WebStorm, Rider and more. 1-year warranty, pay in PKR.",
+    "type": "product"
+  },
+  "schema_description": "Ready one-year JetBrains All Products Pack account with email, password, refresh token, client ID and mailbox password, covering the JetBrains desktop IDEs, with a 1-year warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Your FYP Stack in JetBrains: PyCharm, WebStorm and DataGrip Working Together",
+    "Toolbox App Tricks: Keeping Five IDEs Updated Without Filling Your SSD",
+    "Moving From VS Code to IntelliJ: The First Week Survival Guide"
+  ],
+  "howto": {
+    "name": "Order Tonight, Refactor Tomorrow Morning",
+    "steps": [
+      {
+        "name": "Before ordering",
+        "text": "Install the JetBrains Toolbox App, or any JetBrains IDE, on your machine."
+      },
+      {
+        "name": "Payment",
+        "text": "Send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast."
+      },
+      {
+        "name": "Receipt",
+        "text": "Share the payment receipt on WhatsApp so the credential bundle can be sent to you."
+      },
+      {
+        "name": "Delivery",
+        "text": "Check the email, password, token, client ID and mailbox password straight away."
+      },
+      {
+        "name": "First session",
+        "text": "Sign in through Toolbox and install only the IDEs you actually need."
+      }
+    ]
+  }
+}

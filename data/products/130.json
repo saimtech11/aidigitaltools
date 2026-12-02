@@ -1,0 +1,214 @@
+{
+  "id": 130,
+  "name": "Kimi AI Pro – 1 Month (Own Account)",
+  "brand": "Kimi",
+  "brand_owner": "",
+  "group": "kimi-ai",
+  "category": "ai-chat-assistants",
+  "hub_name": "Kimi AI",
+  "hub_slug": "kimi-ai",
+  "price_pkr": 9000,
+  "availability": "InStock",
+  "sku": "KIMI-PRO-1M",
+  "slug": "kimi-ai-pro-kimi-claw-goal-mode",
+  "seo_title": "Kimi AI Pro 1 Month – Rs. 9,000 | 4x Credits + Kimi Claw",
+  "meta_description": "Kimi Pro on your own account: 4x agent credits, Goal Mode and Kimi Claw, Moonshot's cloud computer-use agent. Upgraded in 1–2 hours. Rs. 9,000.",
+  "h1": "Give Kimi a Goal and Let It Use a Computer",
+  "subheadline": "Kimi Pro on your existing account through iOS in-app billing, processed in 1–2 hours.",
+  "one_line_answer": "Kimi AI Pro for 1 month costs Rs. 9,000 at AI Digital Tools. It's applied to your own Kimi account through iOS in-app billing within 1–2 business hours. Your email, password and 2FA key are needed, and you change them afterwards. A 15-day package warranty excludes policy violations.",
+  "spec": {
+    "Price": "Rs. 9,000",
+    "Duration": "1 month",
+    "Warranty": "15 days (excludes policy violations)",
+    "Type": "Upgrade on your own Kimi account (email, password + 2FA key)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why Kimi Pro",
+      "paragraphs": [
+        "Pro is Moonshot's agentic tier. Goal Mode plans and completes multi-step objectives, and Kimi Claw operates a cloud-hosted browser and computer to carry them out, with four times the agent credits."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Kimi Pro Includes",
+      "intro": "",
+      "items": [
+        {
+          "label": "4x agent credits",
+          "text": "for continuous automation."
+        },
+        {
+          "label": "Goal Mode",
+          "text": "for autonomous multi-step execution."
+        },
+        {
+          "label": "Kimi Claw",
+          "text": "cloud computer-use and browser agent."
+        },
+        {
+          "label": "Everything in Plus",
+          "text": "including Kimi Code."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Plus vs Pro",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "Plus",
+        "Pro"
+      ],
+      "rows": [
+        [
+          "Price",
+          "Rs. 7,500",
+          "Rs. 9,000"
+        ],
+        [
+          "Agent credits",
+          "2x",
+          "4x"
+        ],
+        [
+          "Kimi Claw + Goal Mode",
+          "No",
+          "Yes"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Upgrade",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 9,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Share privately — Send your Kimi email, password and 2FA secret on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Wait 1–2 hours — Processed during business hours.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your password and reset 2FA immediately.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "Covers Pro status for the first 15 days. Restrictions caused by policy violations aren't covered."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Back up important projects first.",
+        "Reset credentials right after activation."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Kimi Pro FAQ",
+  "faqs": [
+    {
+      "q": "How much is Kimi Pro in Pakistan?",
+      "a": "Rs. 9,000 for 1 month at AI Digital Tools on your own account."
+    },
+    {
+      "q": "How long does activation take?",
+      "a": "1–2 hours during business hours."
+    },
+    {
+      "q": "Why do you need my 2FA key?",
+      "a": "To complete the in-app upgrade. Reset it immediately afterwards."
+    },
+    {
+      "q": "How long is the warranty?",
+      "a": "15 days, excluding policy violations."
+    },
+    {
+      "q": "Kimi Pro aur Plus mein farq?",
+      "a": "Kimi Pro Rs. 9,000 mahina apne account par, 1–2 ghante mein activate."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "kimi pro price pakistan",
+      "kimi ai subscription"
+    ],
+    "Compare": [
+      "kimi plus vs pro",
+      "kimi vs chatgpt agent"
+    ],
+    "How-to": [
+      "kimi agent swarm",
+      "kimi claw computer use"
+    ],
+    "Local / Roman Urdu": [
+      "kimi ai kya hai",
+      "kimi kaise lein"
+    ]
+  },
+  "entities": [
+    "Kimi",
+    "Moonshot AI",
+    "Kimi Pro",
+    "AI agents",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "kimi-ai-pro-kimi-claw-goal-mode.webp",
+      "alt": "Kimi AI Pro – 1 Month (Own Account), Rs 9,000"
+    }
+  ],
+  "share": {
+    "title": "Kimi Pro – Rs. 9,000",
+    "description": "Your own account, 1–2 hour activation.",
+    "type": "product"
+  },
+  "schema_description": "One-month Kimi AI Pro upgrade on the buyer's own account with a 15-day package warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "What Kimi Agent Swarm Can Do",
+    "Computer-Use Agents Explained",
+    "Kimi vs Manus vs ChatGPT Agent"
+  ],
+  "howto": {
+    "name": "Upgrade",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 9,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Share privately",
+        "text": "Send your Kimi email, password and 2FA secret on WhatsApp."
+      },
+      {
+        "name": "Wait 1–2 hours",
+        "text": "Processed during business hours."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your password and reset 2FA immediately."
+      }
+    ]
+  }
+}

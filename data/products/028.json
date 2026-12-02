@@ -1,0 +1,205 @@
+{
+  "id": 28,
+  "name": "CLAUDE API 20M CREDITS (VIP 3) – 1 DAY",
+  "brand": "Claude",
+  "brand_owner": "",
+  "group": "claude-api",
+  "category": "ai-api-credits",
+  "hub_name": "Claude API",
+  "hub_slug": "claude-api",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-028",
+  "slug": "claude-api-vip3-20m-tokens-hackathon-day",
+  "seo_title": "Claude API 20M Tokens, 24 Hours (VIP 3) – Hackathon Pass",
+  "meta_description": "Twenty million Claude tokens for one intense day on VIP 3. Built for hackathons, demo days and all-night builds. Pro-rated refund if the key fails.",
+  "h1": "The Hackathon Pass: 20 Million Tokens Between Sunrise and Sunrise",
+  "subheadline": "Enough headroom to build, break and rebuild an AI prototype in a single day.",
+  "one_line_answer": "Claude API 20M credits for 1 day (VIP 3) from AI Digital Tools is a third-party relay API key with 20 million tokens valid for 24 hours across listed Claude Opus, Sonnet, Haiku and Fable models. Price is quoted on WhatsApp, and a 1-day warranty refunds unused tokens pro-rata if the key fails.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "24 hours",
+    "Warranty": "1 day · pro-rated refund for unused tokens if the key fails",
+    "Type": "VIP 3 relay API key via CDK code · 20M tokens",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Built for Deadline Days",
+      "paragraphs": [
+        "University hackathons, startup demo days and a client presentation tomorrow morning all have the same shape: a fixed window and an AI-heavy prototype that needs to work by the end of it. Twenty million tokens gives your team room to iterate quickly, retry failed prompts and run the final demo without worrying about the balance."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "How 20M Splits Across a Day",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Window",
+        "Tokens available"
+      ],
+      "rows": [
+        [
+          "Per hour (even pace)",
+          "≈ 833K"
+        ],
+        [
+          "Per 8-hour sprint",
+          "≈ 6.7M"
+        ],
+        [
+          "Whole day",
+          "20M"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "A Sample Hackathon Plan",
+      "intro": "",
+      "items": [
+        {
+          "label": "Hours 1–3",
+          "text": "Prototype prompts on Sonnet and settle the architecture."
+        },
+        {
+          "label": "Hours 4–12",
+          "text": "Build features and let Opus handle the hard reasoning steps."
+        },
+        {
+          "label": "Hours 13–20",
+          "text": "Test, fix and polish the demo flow."
+        },
+        {
+          "label": "Final hours",
+          "text": "Live demo and judging, with tokens still to spare."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Get Your Key Before the Clock Starts",
+      "intro": "",
+      "items": [
+        {
+          "when": "The night before — Ask for a PKR quote on WhatsApp and have your code ready.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Redeem — Convert the CDK code and set the base URL when you're ready to start.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "If the key fails within the 24 hours, you get a PKR refund in proportion to your unused tokens. Used tokens and balances left after 24 hours aren't refundable."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules for the Day",
+      "intro": "",
+      "items": [
+        "Have your codebase and prompts ready before redeeming.",
+        "Follow the private setup guide for the base URL and key.",
+        "Keep the key in local environment files, never shared or public."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Hackathon Pass FAQ",
+  "faqs": [
+    {
+      "q": "What does the Claude API 20M one-day pass cost?",
+      "a": "AI Digital Tools gives a live PKR quote on WhatsApp. The pass includes 20 million tokens for 24 hours on the VIP 3 relay tier."
+    },
+    {
+      "q": "Can my whole team use one key?",
+      "a": "Keep the key private and store it securely. Share it only inside your own project environment, never publicly."
+    },
+    {
+      "q": "When should I redeem the code?",
+      "a": "Only when you're ready to start, because the 24 hours begin then and unused tokens expire."
+    },
+    {
+      "q": "Is it the official Anthropic API?",
+      "a": "No. It's a third-party relay endpoint serving the listed Claude models."
+    },
+    {
+      "q": "Hackathon ke liye Claude API kaunsa lein?",
+      "a": "20M tokens wala 1 din ka pass. Pehle code tayar rakhein, phir CDK redeem karein. Price WhatsApp par milegi."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "claude api 20m tokens 1 day",
+      "claude api for hackathon"
+    ],
+    "Compare": [
+      "claude api 10m vs 20m",
+      "claude api daily vs monthly"
+    ],
+    "How-to": [
+      "build ai prototype in 24 hours",
+      "claude api demo day setup"
+    ],
+    "Local / Roman Urdu": [
+      "hackathon ke liye ai api",
+      "claude api 20m price"
+    ]
+  },
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Claude Opus",
+    "Claude Sonnet",
+    "hackathon",
+    "API key",
+    "tokens"
+  ],
+  "images": [
+    {
+      "file": "claude-api-vip3-20m-tokens-hackathon-day.webp",
+      "alt": "Claude API 20M token 24-hour VIP 3 pass for hackathons"
+    }
+  ],
+  "share": {
+    "title": "20M Claude tokens for your hackathon day",
+    "description": "24 hours on VIP 3, pro-rated refund if the key fails. Quote on WhatsApp.",
+    "type": "product"
+  },
+  "schema_description": "Third-party relay API key with 20 million Claude tokens valid for 24 hours on the VIP 3 tier, 1-day warranty with pro-rated refund for unused tokens.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Winning a Hackathon with an AI API: Planning Your 24 Hours",
+    "Choosing Between Opus and Sonnet Under Time Pressure",
+    "Demo-Day Checklist for AI Prototypes"
+  ],
+  "howto": {
+    "name": "Get Your Key Before the Clock Starts",
+    "steps": [
+      {
+        "name": "The night before",
+        "text": "Ask for a PKR quote on WhatsApp and have your code ready."
+      },
+      {
+        "name": "Pay",
+        "text": "Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Redeem",
+        "text": "Convert the CDK code and set the base URL when you're ready to start."
+      }
+    ]
+  }
+}

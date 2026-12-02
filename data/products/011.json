@@ -1,0 +1,199 @@
+{
+  "id": 11,
+  "name": "CapCut Pro Team – 1 Month",
+  "brand": "CapCut",
+  "brand_owner": "",
+  "group": "capcut",
+  "category": "design-editing",
+  "hub_name": "CapCut",
+  "hub_slug": "capcut",
+  "price_pkr": 1200,
+  "availability": "InStock",
+  "sku": "CPC-TEAM-1M",
+  "slug": "capcut-pro-team-space-slot-monthly",
+  "seo_title": "CapCut Pro Team 1 Month – Rs. 1,200 | Laptop + Phone",
+  "meta_description": "A CapCut Pro Team workspace slot for 28–30 days on your laptop and phone. Noise reduction, keyframes, captions, no watermark. Rs. 1,200 with full warranty.",
+  "h1": "A Steady Month of CapCut Pro, Desk to Pocket",
+  "subheadline": "Start the edit on your laptop, tweak captions on your phone in the rickshaw, and export clean.",
+  "one_line_answer": "CapCut Pro Team for 1 month costs Rs. 1,200 at AI Digital Tools. It is a Team workspace slot for 28–30 days on up to 2 devices (PC and phone) with auto-captions, noise reduction, keyframes and watermark-free exports, covered by warranty for the full period.",
+  "spec": {
+    "Price": "Rs. 1,200 (about Rs. 40 a day)",
+    "Duration": "28–30 days",
+    "Warranty": "Full 28–30 day period",
+    "Type": "CapCut Pro Team workspace slot · up to 2 devices (PC / phone)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "labeled",
+      "heading": "The Month-Long Toolkit",
+      "intro": "",
+      "items": [
+        {
+          "label": "Noise reduction",
+          "text": "Tame background hum from fans and traffic."
+        },
+        {
+          "label": "Keyframe presets",
+          "text": "Smooth zooms and pans without manual fiddling."
+        },
+        {
+          "label": "Auto-captions",
+          "text": "Subtitles in a click."
+        },
+        {
+          "label": "Cutout and slow motion",
+          "text": "Pro-looking product and B-roll shots."
+        },
+        {
+          "label": "Watermark-free exports",
+          "text": "Every render is clean."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Why a Team Slot?",
+      "paragraphs": [
+        "A Team slot puts you inside a CapCut Pro workspace (a Space). It's a dependable way to keep Pro running for a whole cycle on two devices, with our support for the full 28 to 30 days. One thing to know: files inside a shared Space are private by default, but workspace admins may have visibility. Export finished work straight to your own device."
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "How You Get In",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your Team slot details.",
+          "what": ""
+        },
+        {
+          "when": "Connect — Use it on your laptop and phone, a maximum of 2 devices.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "fit",
+      "heading": "Match Check",
+      "intro": "",
+      "yes": [
+        "You edit on both PC and phone",
+        "You want a full month with support all the way through"
+      ],
+      "no": [
+        "You want to share access with a friend. That's not allowed and voids the warranty",
+        "You need the absolute lowest price. The Personal 30-day plan is Rs. 700"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty for the Whole Cycle",
+      "paragraphs": [
+        "If Pro disconnects because of a supplier-side issue while you're following the rules, send a screenshot on WhatsApp. More than 2 devices, leaving the Space, sharing access or changing the username ends cover immediately."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules That Keep You Covered",
+      "intro": "",
+      "items": [
+        "2 devices maximum, and no sharing with others.",
+        "Never leave the CapCut Space.",
+        "Don't change the username. We use it to verify warranty claims.",
+        "Export finished videos to local storage."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Team Monthly FAQ",
+  "faqs": [
+    {
+      "q": "How much is CapCut Pro Team for a month?",
+      "a": "Rs. 1,200 at AI Digital Tools for a 28–30 day Team workspace slot on up to 2 devices, with warranty for the whole period."
+    },
+    {
+      "q": "Why 28–30 days instead of exactly 30?",
+      "a": "The slot follows the workspace cycle, so it runs 28 to 30 days, and the warranty covers that whole period."
+    },
+    {
+      "q": "Can I change my username?",
+      "a": "No. The username is used to verify warranty checks, so keep it unchanged."
+    },
+    {
+      "q": "What if I accidentally leave the Space?",
+      "a": "Leaving removes Pro immediately and ends the warranty."
+    },
+    {
+      "q": "CapCut Team ek mahine ka kaise chalta hai?",
+      "a": "Rs. 1,200 bhejein, receipt WhatsApp karein. Laptop aur phone, sirf 2 devices. Space leave na karein aur username na badlein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "capcut pro team 1 month price",
+      "capcut team monthly pakistan"
+    ],
+    "Compare": [
+      "capcut team vs personal monthly",
+      "capcut pro pc and mobile plan"
+    ],
+    "How-to": [
+      "capcut keyframe presets tutorial",
+      "capcut noise reduction how to"
+    ],
+    "Local / Roman Urdu": [
+      "capcut team mahine ka",
+      "capcut laptop aur phone"
+    ]
+  },
+  "entities": [
+    "CapCut",
+    "ByteDance",
+    "CapCut Space",
+    "noise reduction",
+    "keyframes",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "capcut-pro-team-space-slot-monthly.webp",
+      "alt": "CapCut Pro Team 1-month slot for laptop and phone, Rs 1,200"
+    }
+  ],
+  "share": {
+    "title": "CapCut Pro Team for a month – Rs. 1,200",
+    "description": "Laptop + phone, warranty for the full cycle, no watermark.",
+    "type": "product"
+  },
+  "schema_description": "CapCut Pro Team workspace slot for 28–30 days on up to 2 devices with Pro editing tools and watermark-free exports, warranty covering the full period.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Editing Across Laptop and Phone in CapCut Without Losing Work",
+    "Keyframes Made Easy: Smooth Zooms in CapCut",
+    "What CapCut Space Admins Can See, and How to Stay Private"
+  ],
+  "howto": {
+    "name": "How You Get In",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your Team slot details."
+      },
+      {
+        "name": "Connect",
+        "text": "Use it on your laptop and phone, a maximum of 2 devices."
+      }
+    ]
+  }
+}

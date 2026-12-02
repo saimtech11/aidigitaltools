@@ -1,0 +1,96 @@
+---
+import type { Product } from '../content.config';
+import { productPath } from '../lib/catalog';
+import PriceBlock from './PriceBlock.astro';
+
+interface Props {
+  product: Product;
+  eager?: boolean;
+}
+
+const { product, eager = false } = Astro.props;
+const image = product.images[0];
+---
+
+<article class="pcard">
+  <a class="pcard__link" href={productPath(product)}>
+    <div class="pcard__media">
+      <picture>
+        <source srcset={`/images/${image.file.replace(/\.webp$/, '.avif')}`} type="image/avif" />
+        <img
+          src={`/images/${image.file}`}
+          alt={image.alt}
+          width="1214"
+          height="750"
+          loading={eager ? 'eager' : 'lazy'}
+          decoding="async"
+        />
+      </picture>
+    </div>
+    <div class="pcard__body">
+      <span class="pcard__brand">{product.brand}</span>
+      <h3 class="pcard__title">{product.name}</h3>
+      <PriceBlock price={product.price_pkr} compact />
+    </div>
+  </a>
+</article>
+
+<style>
+  .pcard {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition:
+      transform 200ms ease,
+      border-color 200ms ease,
+      box-shadow 200ms ease;
+  }
+
+  .pcard:hover {
+    transform: translateY(-2px);
+    border-color: color-mix(in srgb, var(--brand) 35%, var(--border));
+    box-shadow: var(--shadow);
+  }
+
+  .pcard__link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .pcard__media {
+    aspect-ratio: 1.618 / 1;
+    background: var(--surface);
+    overflow: hidden;
+  }
+
+  .pcard__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .pcard__body {
+    display: grid;
+    gap: var(--s-2);
+    padding: var(--s-4) var(--s-5) var(--s-5);
+  }
+
+  .pcard__brand {
+    font-size: var(--fs--1);
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--muted);
+  }
+
+  .pcard__title {
+    font-size: 1rem;
+    line-height: 1.35;
+    margin: 0;
+    letter-spacing: -0.01em;
+  }
+</style>

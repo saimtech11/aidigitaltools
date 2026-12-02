@@ -1,0 +1,163 @@
+{
+  "id": 257,
+  "name": "HBO Max – 1 Month",
+  "brand": "HBO Max",
+  "brand_owner": "",
+  "group": "hbo-max",
+  "category": "streaming-entertainment",
+  "hub_name": "HBO Max",
+  "hub_slug": "hbo-max",
+  "price_pkr": 700,
+  "availability": "InStock",
+  "sku": "HBO-MAX-1M",
+  "slug": "hbo-max-1-month-prestige-series",
+  "seo_title": "HBO Max 1 Month – Rs. 700 | House of the Dragon & More",
+  "meta_description": "A month of HBO Max: House of the Dragon, The Last of Us, Succession and Warner Bros. films. Paid in PKR, replacement support. Rs. 700.",
+  "h1": "A Month of HBO's Prestige Series",
+  "subheadline": "30 days of HBO Max, paid in PKR, with replacement support.",
+  "one_line_answer": "HBO Max for 1 month costs Rs. 700 at AI Digital Tools. It's a streaming account for 30 days, with profile, device and VPN requirements confirmed on WhatsApp, and replacement support for the full month.",
+  "spec": {
+    "Price": "Rs. 700",
+    "Duration": "1 month (30 days)",
+    "Warranty": "Replacement support for the full term",
+    "Type": "Streaming account (profile/device/VPN rules confirmed on WhatsApp)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The Shows Everyone Is Talking About",
+      "paragraphs": [
+        "HBO's biggest series and Warner Bros. films aren't easy to watch legally from Pakistan. A month is enough to catch up on a whole season or two."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Before You Order",
+      "intro": "",
+      "items": [
+        "Confirm with support whether a US or other supported-region VPN is needed on your ISP.",
+        "Ask about profile and simultaneous-device rules."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Get Started",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Confirm details — Check device, VPN or login rules on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your access and start.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Replacement Support",
+      "paragraphs": [
+        "Replacement support for the whole term: if the account has an issue, it's replaced. Keep your WhatsApp receipt."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the email, password or subscription settings.",
+        "Follow the profile and device rules shared at delivery."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "HBO Max FAQ",
+  "faqs": [
+    {
+      "q": "How much is HBO Max for a month?",
+      "a": "Rs. 700 at AI Digital Tools."
+    },
+    {
+      "q": "Do I need a VPN?",
+      "a": "Confirm with support whether a US or other supported-region VPN is needed on your ISP."
+    },
+    {
+      "q": "What if the account stops working?",
+      "a": "It's replaced during your month."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No."
+    },
+    {
+      "q": "HBO Max kaise dekhein?",
+      "a": "HBO Max Rs. 700 mahina, PKR mein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "hbo max price pakistan",
+      "watch hbo max in pakistan"
+    ],
+    "Compare": [
+      "hbo max vs netflix",
+      "hbo max vs prime video"
+    ],
+    "How-to": [
+      "hbo vpn setup",
+      "streaming in pakistan guide"
+    ],
+    "Local / Roman Urdu": [
+      "hbo sasta",
+      "streaming app pakistan"
+    ]
+  },
+  "entities": [
+    "HBO Max",
+    "streaming",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "hbo-max-1-month-prestige-series.webp",
+      "alt": "HBO Max – 1 Month, Rs 700"
+    }
+  ],
+  "share": {
+    "title": "HBO Max – Rs. 700",
+    "description": "1 month, replacement support.",
+    "type": "product"
+  },
+  "schema_description": "One-month HBO Max streaming account with replacement support.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "What to Watch on HBO Max",
+    "Streaming Geo-Restricted Services From Pakistan",
+    "Which Streaming Service Is Worth It?"
+  ],
+  "howto": {
+    "name": "Get Started",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Confirm details",
+        "text": "Check device, VPN or login rules on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your access and start."
+      }
+    ]
+  }
+}

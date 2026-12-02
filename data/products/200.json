@@ -1,0 +1,162 @@
+{
+  "id": 200,
+  "name": "Windows 10/11 Pro Key – Online Activation",
+  "brand": "Windows",
+  "brand_owner": "",
+  "group": "windows",
+  "category": "software-cloud",
+  "hub_name": "Windows",
+  "hub_slug": "windows",
+  "price_pkr": 1500,
+  "availability": "InStock",
+  "sku": "WIN-PRO-ONLINE",
+  "slug": "windows-11-pro-key-online-activation",
+  "seo_title": "Windows 10/11 Pro Key – Rs. 1,500 | Online Activation",
+  "meta_description": "A 25-character Windows 10/11 Pro key for 1 PC that activates online in Settings within seconds. Permanent on that install. 7-day activation warranty. Rs. 1,500.",
+  "h1": "Remove the 'Activate Windows' Watermark for Good",
+  "subheadline": "A Pro key you enter in Settings → Activation. Online, instant, one PC.",
+  "one_line_answer": "The Windows 10/11 Pro online-activation key costs Rs. 1,500 at AI Digital Tools. It's a 25-character product key for 1 PC that activates online in Settings, and activation is permanent on that installation. There's a 7-day activation warranty. After a full reinstall there's roughly a 10% chance it won't reactivate.",
+  "spec": {
+    "Price": "Rs. 1,500",
+    "Duration": "Permanent on the activated install (1 PC)",
+    "Warranty": "7-day activation",
+    "Type": "25-character product key (online activation)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "That Corner Watermark Is Annoying",
+      "paragraphs": [
+        "Unactivated Windows nags you with a watermark and locks personalisation. A Pro key also unlocks BitLocker, Remote Desktop and Group Policy, which are useful for freelancers and IT work."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Honest Reinstall Note",
+      "intro": "",
+      "items": [
+        {
+          "myth": "A permanent key survives anything.",
+          "fact": "Activation is permanent on your current install. After a full wipe and reinstall, there's about a 10% chance the key won't reactivate."
+        },
+        {
+          "myth": "You need Pro installed first.",
+          "fact": "On Home, we send a two-step edition-switch guide."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Activate",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Open Settings — Go to System → Activation.",
+          "what": ""
+        },
+        {
+          "when": "Enter key — Paste the key and activate online within 7 days.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "1 PC only.",
+        "Activate within 7 days of delivery."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Windows Online Key FAQ",
+  "faqs": [
+    {
+      "q": "How much is a Windows 11 Pro key in Pakistan?",
+      "a": "Rs. 1,500 at AI Digital Tools for 1 PC."
+    },
+    {
+      "q": "How do I activate it?",
+      "a": "Settings → System → Activation, then enter the key online."
+    },
+    {
+      "q": "What if I reinstall Windows?",
+      "a": "There's roughly a 10% chance the key won't reactivate after a full reinstall."
+    },
+    {
+      "q": "I have Windows Home. Will it work?",
+      "a": "Yes. Follow our edition-switch guide first."
+    },
+    {
+      "q": "Windows activate kaise karein?",
+      "a": "Settings mein Activation par key dalein. Rs. 1,500, ek PC."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "windows 11 pro key price pakistan",
+      "windows 10 pro key"
+    ],
+    "Compare": [
+      "windows retail vs oem key",
+      "online vs phone activation"
+    ],
+    "How-to": [
+      "activate windows 11 pro",
+      "upgrade windows home to pro"
+    ],
+    "Local / Roman Urdu": [
+      "windows key sasta",
+      "windows activate kaise karein"
+    ]
+  },
+  "entities": [
+    "Windows 11 Pro",
+    "Windows 10 Pro",
+    "Microsoft",
+    "product key"
+  ],
+  "images": [
+    {
+      "file": "windows-11-pro-key-online-activation.webp",
+      "alt": "Windows 10/11 Pro Key – Online Activation, Rs 1,500"
+    }
+  ],
+  "share": {
+    "title": "Windows Pro key – Rs. 1,500",
+    "description": "Online activation, 1 PC.",
+    "type": "product"
+  },
+  "schema_description": "Windows 10/11 Pro 25-character key for online activation on 1 PC with a 7-day activation warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Windows Home vs Pro: What You Gain",
+    "Upgrading Home to Pro Step by Step",
+    "What Happens to Activation After Reinstall"
+  ],
+  "howto": {
+    "name": "Activate",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Open Settings",
+        "text": "Go to System → Activation."
+      },
+      {
+        "name": "Enter key",
+        "text": "Paste the key and activate online within 7 days."
+      }
+    ]
+  }
+}

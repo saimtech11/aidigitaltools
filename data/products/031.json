@@ -1,0 +1,191 @@
+{
+  "id": 31,
+  "name": "CLAUDE API 50M CREDITS (VIP 3) – 30 DAYS",
+  "brand": "Claude",
+  "brand_owner": "",
+  "group": "claude-api",
+  "category": "ai-api-credits",
+  "hub_name": "Claude API",
+  "hub_slug": "claude-api",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-031",
+  "slug": "claude-api-vip3-50m-tokens-30-days-mvp",
+  "seo_title": "Claude API 50M Tokens for 30 Days (VIP 3) – Startup MVP",
+  "meta_description": "Fifty million Claude tokens across a month, about 1.67M a day: enough to run a startup MVP with real users. VIP 3, pro-rated refund if the key fails.",
+  "h1": "Fuel for Your MVP's First Real Month",
+  "subheadline": "Your app has its first users. Here's a token budget that keeps up without dollar billing.",
+  "one_line_answer": "Claude API 50M credits for 30 days (VIP 3) from AI Digital Tools is a third-party relay API key with 50 million tokens usable over a month across listed Claude Opus, Sonnet, Haiku and Fable models. Price is quoted on WhatsApp, and a 30-day warranty gives pro-rated refunds for unused tokens if the key fails.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "30 days",
+    "Warranty": "30 days · pro-rated refund for unused tokens if the key fails",
+    "Type": "VIP 3 relay API key via CDK code · 50M tokens",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "From Demo to Daily Users",
+      "paragraphs": [
+        "Testing an AI app is cheap. Running one isn't. Once real people use your writing tool, tutoring bot or internal assistant every day, token use climbs fast. A 50M monthly budget, around 1.67 million tokens a day, gives a small product room to breathe while you figure out pricing and growth."
+      ]
+    },
+    {
+      "type": "fit",
+      "heading": "Good Fit Signs",
+      "intro": "",
+      "yes": [
+        "Your MVP has dozens to a few hundred active users",
+        "You run Claude features in production, not just testing",
+        "You want predictable monthly costs in PKR"
+      ],
+      "no": [
+        "You're still experimenting. Start with 10M or 20M",
+        "You expect massive traffic. Look at the 100M+ packs"
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Spend Tokens Wisely",
+      "intro": "",
+      "items": [
+        {
+          "label": "Route simple tasks to Haiku",
+          "text": "and keep Opus for hard reasoning."
+        },
+        {
+          "label": "Cache repeated prompts",
+          "text": "in your own app to avoid paying twice."
+        },
+        {
+          "label": "Watch the live checker weekly",
+          "text": "so you see the burn rate early."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Production Setup",
+      "intro": "",
+      "items": [
+        {
+          "when": "Quote — Get the PKR price on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Deploy — Redeem the CDK, set the base URL in server-side .env files and ship.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "If the key becomes unusable within 30 days because of a provider error, you get a PKR refund calculated from your remaining unused tokens. Consumed tokens and credits left after 30 days aren't refundable."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Server-side keys only, never in browser code or public repos.",
+        "Spend within 30 days, because the balance expires.",
+        "Follow the private onboarding guide."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "MVP Pack FAQ",
+  "faqs": [
+    {
+      "q": "What does Claude API 50M for 30 days cost?",
+      "a": "AI Digital Tools quotes it live in PKR on WhatsApp. It includes 50 million tokens over 30 days on VIP 3, with a 30-day warranty."
+    },
+    {
+      "q": "How many users can 50M tokens support?",
+      "a": "It depends on your app. As a rough budget it's about 1.67M tokens a day, suitable for small production apps."
+    },
+    {
+      "q": "Can I mix Opus and Haiku?",
+      "a": "Yes. All listed VIP 3 models use the same token balance."
+    },
+    {
+      "q": "What if the key fails mid-month?",
+      "a": "You get a pro-rated refund for unused tokens within the 30-day window."
+    },
+    {
+      "q": "Startup app ke liye Claude API ka mahana pack?",
+      "a": "50M tokens, 30 din, takreeban 1.67M rozana. Chhoti production app ke liye theek. Price WhatsApp par."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "claude api 50m monthly",
+      "claude api for startups pakistan"
+    ],
+    "Compare": [
+      "claude api 50m vs 100m month",
+      "claude haiku vs opus cost"
+    ],
+    "How-to": [
+      "reduce llm api costs",
+      "deploy ai app with claude api"
+    ],
+    "Local / Roman Urdu": [
+      "startup ke liye ai api",
+      "claude api production"
+    ]
+  },
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Claude Opus",
+    "Claude Haiku",
+    "MVP",
+    "API key",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "claude-api-vip3-50m-tokens-30-days-mvp.webp",
+      "alt": "Claude API 50M token 30-day VIP 3 pack for startups"
+    }
+  ],
+  "share": {
+    "title": "50M Claude tokens a month for your MVP",
+    "description": "About 1.67M/day on VIP 3, pro-rated refund if the key fails.",
+    "type": "product"
+  },
+  "schema_description": "Third-party relay API key with 50 million Claude tokens valid for 30 days on the VIP 3 tier, 30-day warranty with pro-rated refund for unused tokens.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Cutting LLM Costs: Routing Between Haiku, Sonnet and Opus",
+    "Budgeting AI API Spend for a Pakistani Startup",
+    "Caching Prompts to Save Tokens"
+  ],
+  "howto": {
+    "name": "Production Setup",
+    "steps": [
+      {
+        "name": "Quote",
+        "text": "Get the PKR price on WhatsApp."
+      },
+      {
+        "name": "Pay",
+        "text": "Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Deploy",
+        "text": "Redeem the CDK, set the base URL in server-side .env files and ship."
+      }
+    ]
+  }
+}

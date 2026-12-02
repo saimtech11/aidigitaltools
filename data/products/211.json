@@ -1,0 +1,169 @@
+{
+  "id": 211,
+  "name": "Microsoft 365 + Copilot – 1 Month (Own Account)",
+  "brand": "Microsoft 365",
+  "brand_owner": "",
+  "group": "microsoft-365",
+  "category": "software-cloud",
+  "hub_name": "Microsoft 365",
+  "hub_slug": "microsoft-365",
+  "price_pkr": 1200,
+  "availability": "InStock",
+  "sku": "M365-COP-1M",
+  "slug": "microsoft-365-copilot-own-account-1-month",
+  "seo_title": "Microsoft 365 + Copilot 1 Month – Rs. 1,200 | 1TB OneDrive",
+  "meta_description": "Microsoft 365 with Copilot on your own Microsoft account for a month: Copilot in Word, Excel and PowerPoint, plus 1TB OneDrive. Rs. 1,200, 1-month warranty.",
+  "h1": "Copilot Inside Word, Excel and PowerPoint, on Your Account",
+  "subheadline": "Office apps with built-in AI and 1TB of OneDrive, added to your existing Microsoft login.",
+  "one_line_answer": "Microsoft 365 + Copilot for 1 month costs Rs. 1,200 at AI Digital Tools. It's applied to your own Microsoft account, giving the Office apps on Windows, macOS, Android and iOS with Copilot built in and 1TB OneDrive, with a 1-month warranty.",
+  "spec": {
+    "Price": "Rs. 1,200",
+    "Duration": "1 month",
+    "Warranty": "1 month",
+    "Type": "Upgrade on your own Microsoft account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Assignment Due Tonight?",
+      "paragraphs": [
+        "Copilot drafts the Word report outline, writes the Excel formula you can't remember and turns your notes into PowerPoint slides. It's AI where the work already happens, on your own Microsoft account."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What You Get",
+      "intro": "",
+      "items": [
+        {
+          "label": "Copilot in Word",
+          "text": "Draft, rewrite and summarise."
+        },
+        {
+          "label": "Copilot in Excel",
+          "text": "Formulas and analysis."
+        },
+        {
+          "label": "Copilot in PowerPoint",
+          "text": "Slides from notes."
+        },
+        {
+          "label": "1TB OneDrive",
+          "text": "for files and backups."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Upgrade",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Share privately — Send your Microsoft email and password.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your password once active.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Back up important OneDrive files beforehand."
+      ]
+    }
+  ],
+  "faq_heading": "Microsoft 365 FAQ",
+  "faqs": [
+    {
+      "q": "How much is Microsoft 365 with Copilot in Pakistan?",
+      "a": "Rs. 1,200 a month at AI Digital Tools on your own account."
+    },
+    {
+      "q": "Is OneDrive included?",
+      "a": "Yes, 1TB."
+    },
+    {
+      "q": "Which devices?",
+      "a": "Windows, macOS, Android and iOS."
+    },
+    {
+      "q": "Is my account safe?",
+      "a": "Change your password right after activation."
+    },
+    {
+      "q": "Office Copilot sasta?",
+      "a": "Rs. 1,200 mahina apne Microsoft account par, 1TB OneDrive ke saath."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "microsoft 365 price pakistan",
+      "microsoft copilot office"
+    ],
+    "Compare": [
+      "microsoft 365 vs google workspace",
+      "copilot vs chatgpt for office"
+    ],
+    "How-to": [
+      "copilot in excel formulas",
+      "copilot powerpoint from notes"
+    ],
+    "Local / Roman Urdu": [
+      "office 365 sasta",
+      "ms office copilot"
+    ]
+  },
+  "entities": [
+    "Microsoft 365",
+    "Copilot",
+    "Word",
+    "Excel",
+    "OneDrive"
+  ],
+  "images": [
+    {
+      "file": "microsoft-365-copilot-own-account-1-month.webp",
+      "alt": "Microsoft 365 + Copilot – 1 Month (Own Account), Rs 1,200"
+    }
+  ],
+  "share": {
+    "title": "Microsoft 365 + Copilot – Rs. 1,200",
+    "description": "Your account, 1TB OneDrive.",
+    "type": "product"
+  },
+  "schema_description": "One-month Microsoft 365 with Copilot on the buyer's own Microsoft account, 1-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Copilot in Excel for Students",
+    "Microsoft 365 vs Google Workspace",
+    "Turning Notes Into Slides With Copilot"
+  ],
+  "howto": {
+    "name": "Upgrade",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Share privately",
+        "text": "Send your Microsoft email and password."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your password once active."
+      }
+    ]
+  }
+}

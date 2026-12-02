@@ -1,0 +1,183 @@
+{
+  "id": 114,
+  "name": "Higgsfield Genjutsu – 1 Video Pass (720p, 30s)",
+  "brand": "Higgsfield",
+  "brand_owner": "",
+  "group": "higgsfield",
+  "category": "ai-video-image",
+  "hub_name": "Higgsfield",
+  "hub_slug": "higgsfield",
+  "price_pkr": 500,
+  "availability": "InStock",
+  "sku": "HIGGS-GENJ-1V",
+  "slug": "higgsfield-genjutsu-single-video-motion-transfer",
+  "seo_title": "Higgsfield Genjutsu 1 Video – Rs. 500 | Motion Transfer Test",
+  "meta_description": "Try Higgsfield Genjutsu for one 720p video up to 30 seconds: motion transfer, character swaps and presets on a private account. Rs. 500, 24-hour warranty.",
+  "h1": "One Clip to See What Genjutsu Can Do",
+  "subheadline": "Rs. 500 for a single 720p, 30-second Higgsfield video: a low-risk way to try motion transfer.",
+  "one_line_answer": "The Higgsfield Genjutsu 1-video pass costs Rs. 500 at AI Digital Tools. It gives one 720p video generation up to 30 seconds on a dedicated account with email, password and a private OTP link, and a 24-hour warranty from purchase.",
+  "spec": {
+    "Price": "Rs. 500",
+    "Duration": "1 video (720p, up to 30s; 30-day account limit)",
+    "Warranty": "24 hours from purchase",
+    "Type": "Dedicated ready account (email, password + OTP link)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why Pay for a Month to Test One Idea?",
+      "paragraphs": [
+        "You've seen a viral dance clip with the dancer swapped for a cartoon, or a product dropped into someone else's footage. Genjutsu does that. One pass lets you try it on your own idea before spending more."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What Your One Video Can Use",
+      "intro": "",
+      "items": [
+        {
+          "label": "Motion transfer",
+          "text": "Copy movement and camera work from a source clip onto a new character or scene."
+        },
+        {
+          "label": "Object and character swap",
+          "text": "Replace a person, outfit or product while keeping the timing."
+        },
+        {
+          "label": "Reference images and presets",
+          "text": "Guide the look with your own images or Motion Library templates."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Don't Lose Your Only Slot",
+      "intro": "",
+      "items": [
+        "Rendering often takes 20 minutes or more.",
+        "Never cancel, toggle or restart while it's processing. That can use up your single video.",
+        "If it looks stuck, reload the page instead of restarting."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Make Your Clip",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Log in — Use the email and password, and the OTP link if asked.",
+          "what": ""
+        },
+        {
+          "when": "Generate — Submit once and wait patiently.",
+          "what": ""
+        },
+        {
+          "when": "Download — Save the 720p video straight away.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "24-Hour Warranty",
+      "paragraphs": [
+        "Covers login and your single generation for 24 hours from purchase. Slots lost by restarting mid-render aren't covered."
+      ]
+    }
+  ],
+  "faq_heading": "Genjutsu Pass FAQ",
+  "faqs": [
+    {
+      "q": "How much is one Higgsfield Genjutsu video?",
+      "a": "Rs. 500 at AI Digital Tools for one 720p video up to 30 seconds."
+    },
+    {
+      "q": "How long does rendering take?",
+      "a": "Usually about 20 minutes or more, depending on server load."
+    },
+    {
+      "q": "What happens if I restart the render?",
+      "a": "You may lose your only slot, which isn't covered by the warranty."
+    },
+    {
+      "q": "How long is the warranty?",
+      "a": "24 hours from purchase, so generate promptly."
+    },
+    {
+      "q": "Higgsfield ek video kitne ki?",
+      "a": "Rs. 500 mein ek 720p video, 30 second tak. Render ke dauran restart na karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "higgsfield price pakistan",
+      "higgsfield genjutsu"
+    ],
+    "Compare": [
+      "higgsfield vs kling",
+      "higgsfield vs runway"
+    ],
+    "How-to": [
+      "higgsfield motion transfer tutorial",
+      "ai character swap video"
+    ],
+    "Local / Roman Urdu": [
+      "higgsfield kaise use karein",
+      "ai video sasta"
+    ]
+  },
+  "entities": [
+    "Higgsfield",
+    "Genjutsu",
+    "motion transfer",
+    "AI video",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "higgsfield-genjutsu-single-video-motion-transfer.webp",
+      "alt": "Higgsfield Genjutsu – 1 Video Pass (720p, 30s), Rs 500"
+    }
+  ],
+  "share": {
+    "title": "Higgsfield 1 video – Rs. 500",
+    "description": "Try motion transfer on your own idea.",
+    "type": "product"
+  },
+  "schema_description": "Single 720p Higgsfield Genjutsu video generation up to 30 seconds on a dedicated account with a 24-hour warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Motion Transfer Explained for Beginners",
+    "Higgsfield vs Kling for Short Clips",
+    "Ideas for Viral AI Character Swaps"
+  ],
+  "howto": {
+    "name": "Make Your Clip",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Log in",
+        "text": "Use the email and password, and the OTP link if asked."
+      },
+      {
+        "name": "Generate",
+        "text": "Submit once and wait patiently."
+      },
+      {
+        "name": "Download",
+        "text": "Save the 720p video straight away."
+      }
+    ]
+  }
+}

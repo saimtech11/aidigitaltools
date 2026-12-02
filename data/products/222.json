@@ -1,0 +1,156 @@
+{
+  "id": 222,
+  "name": "Alight Motion Premium – 1 Year (Transfer to Your Gmail)",
+  "brand": "Alight Motion",
+  "brand_owner": "",
+  "group": "alight-motion",
+  "category": "design-editing",
+  "hub_name": "Alight Motion",
+  "hub_slug": "alight-motion",
+  "price_pkr": 750,
+  "availability": "InStock",
+  "sku": "ALIGHT-1Y",
+  "slug": "alight-motion-premium-1-year-no-watermark",
+  "seo_title": "Alight Motion Premium 1 Year – Rs. 750 | No Watermark",
+  "meta_description": "A year of Alight Motion Premium for about Rs. 63 a month: watermark-free exports, member effects and 100GB cloud. Move it to your own Gmail at once. Rs. 750.",
+  "h1": "A Year of Watermark-Free Edits for Rs. 750",
+  "subheadline": "Premium on an account you move to your own Gmail at first login.",
+  "one_line_answer": "Alight Motion Premium for 1 year costs Rs. 750 at AI Digital Tools, about Rs. 63 a month. It's a dedicated account that you must switch to your own Gmail immediately after first login, giving watermark-free exports, member effects and 100GB cloud. There's a 1-month package warranty.",
+  "spec": {
+    "Price": "Rs. 750 (≈ Rs. 63 a month)",
+    "Duration": "12 months",
+    "Warranty": "1 month (requires immediate Gmail transfer)",
+    "Type": "Dedicated account, transfer to your own Gmail",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Edits, Velocity and Motion Graphics, Minus the Watermark",
+      "paragraphs": [
+        "Alight Motion is the phone editor behind countless velocity edits and anime AMVs. Premium removes the watermark and unlocks member effects for a full year, for less than a cup of chai a month."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Transfer Immediately",
+      "intro": "",
+      "items": [
+        "Change the account email to your own personal Gmail at first login.",
+        "Login problems from leaving it on the delivery email aren't covered.",
+        "iPhone users: follow the special iOS note support sends."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Set Up",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 750 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Log in — Use the delivered account.",
+          "what": ""
+        },
+        {
+          "when": "Transfer — Switch the email to your Gmail straight away.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Back up project files."
+      ]
+    }
+  ],
+  "faq_heading": "Alight Motion FAQ",
+  "faqs": [
+    {
+      "q": "How much is Alight Motion Premium for a year?",
+      "a": "Rs. 750 at AI Digital Tools."
+    },
+    {
+      "q": "Why must I change the email?",
+      "a": "Moving it to your own Gmail keeps the account under your control. It's required for the warranty."
+    },
+    {
+      "q": "Does it remove the watermark?",
+      "a": "Yes."
+    },
+    {
+      "q": "How long is the warranty?",
+      "a": "1 month from purchase."
+    },
+    {
+      "q": "Alight Motion watermark kaise hatayein?",
+      "a": "Premium Rs. 750 saal ka, pehle login par apna Gmail laga dein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "alight motion premium price pakistan",
+      "alight motion pro"
+    ],
+    "Compare": [
+      "alight motion vs capcut",
+      "alight motion vs kinemaster"
+    ],
+    "How-to": [
+      "alight motion velocity edit",
+      "alight motion remove watermark"
+    ],
+    "Local / Roman Urdu": [
+      "alight motion premium sasta",
+      "alight motion pro kaise"
+    ]
+  },
+  "entities": [
+    "Alight Motion",
+    "video editing",
+    "motion graphics",
+    "velocity edits"
+  ],
+  "images": [
+    {
+      "file": "alight-motion-premium-1-year-no-watermark.webp",
+      "alt": "Alight Motion Premium – 1 Year (Transfer to Your Gmail), Rs 750"
+    }
+  ],
+  "share": {
+    "title": "Alight Motion 1 year – Rs. 750",
+    "description": "No watermark, your Gmail.",
+    "type": "product"
+  },
+  "schema_description": "Twelve-month Alight Motion Premium account transferred to the buyer's Gmail, 1-month package warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Making Velocity Edits in Alight Motion",
+    "Alight Motion vs CapCut",
+    "Motion Graphics on Your Phone"
+  ],
+  "howto": {
+    "name": "Set Up",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 750 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Log in",
+        "text": "Use the delivered account."
+      },
+      {
+        "name": "Transfer",
+        "text": "Switch the email to your Gmail straight away."
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+# Cloudflare Pages project settings.
+# Docs: https://developers.cloudflare.com/pages/configuration/wrangler-configuration/
+name = "ai-digital-tools"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-02"
+
+# This is a fully static site: no Functions, bindings or runtime compatibility flags.

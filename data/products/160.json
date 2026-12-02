@@ -1,0 +1,168 @@
+{
+  "id": 160,
+  "name": "NordVPN Premium – 3 Months (10 Devices + OTP Inbox)",
+  "brand": "NordVPN",
+  "brand_owner": "",
+  "group": "nordvpn",
+  "category": "vpn-security",
+  "hub_name": "NordVPN",
+  "hub_slug": "nordvpn",
+  "price_pkr": 2500,
+  "availability": "InStock",
+  "sku": "NORD-3M-10DEV",
+  "slug": "nordvpn-3-months-10-devices-own-inbox",
+  "seo_title": "NordVPN 3 Months 10 Devices – Rs. 2,500 | Own OTP Inbox",
+  "meta_description": "A quarter of NordVPN on a dedicated account for up to 10 devices, delivered with the linked Outlook inbox so you fetch login codes yourself. 3-month warranty.",
+  "h1": "Ten Devices, Three Months, and No Waiting for Codes",
+  "subheadline": "Your own NordVPN account plus its email inbox, so adding a device never means waiting on support.",
+  "one_line_answer": "NordVPN Premium for 3 months costs Rs. 2,500 at AI Digital Tools. It's a dedicated account for up to 10 simultaneous devices, delivered with the NordVPN password and the linked Outlook mailbox credentials for self-service login codes, plus a 3-month warranty.",
+  "spec": {
+    "Price": "Rs. 2,500 (≈ Rs. 833 a month)",
+    "Duration": "3 months",
+    "Warranty": "3 months",
+    "Type": "Dedicated account + linked mailbox, up to 10 devices",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The Code Problem, Solved",
+      "paragraphs": [
+        "Most shared VPN logins send verification codes to an inbox you can't see, so every new phone means messaging support and waiting. Here you get the mailbox too, and pull codes yourself any time."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What You Get",
+      "intro": "",
+      "items": [
+        {
+          "label": "10 devices",
+          "text": "Android, iOS, Windows, macOS and browser extensions."
+        },
+        {
+          "label": "Linked Outlook inbox",
+          "text": "Fetch NordVPN codes on demand."
+        },
+        {
+          "label": "Full Premium network",
+          "text": "Obfuscated servers included."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Setup",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 2,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get NordVPN and mailbox credentials.",
+          "what": ""
+        },
+        {
+          "when": "Add devices — Use the inbox for codes, up to 10 devices.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "10 devices maximum.",
+        "Don't change billing or core email details.",
+        "Follow NordVPN's acceptable-use policy. Suspensions for violations aren't covered."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "NordVPN 3-Month FAQ",
+  "faqs": [
+    {
+      "q": "How much is NordVPN for 3 months?",
+      "a": "Rs. 2,500 at AI Digital Tools for 10 devices."
+    },
+    {
+      "q": "Why is the inbox included?",
+      "a": "So you can get login codes yourself when adding devices."
+    },
+    {
+      "q": "How many devices?",
+      "a": "Up to 10 at once."
+    },
+    {
+      "q": "Is the account shared?",
+      "a": "No. It's provisioned for you."
+    },
+    {
+      "q": "NordVPN 3 mahine 10 device?",
+      "a": "Rs. 2,500, apna inbox bhi milta hai codes ke liye."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "nordvpn 3 months price",
+      "nordvpn 10 devices"
+    ],
+    "Compare": [
+      "nordvpn vs expressvpn family",
+      "nordvpn quarterly"
+    ],
+    "How-to": [
+      "nordvpn login code",
+      "nordvpn browser extension"
+    ],
+    "Local / Roman Urdu": [
+      "nordvpn 3 mahine",
+      "family vpn"
+    ]
+  },
+  "entities": [
+    "NordVPN",
+    "VPN",
+    "multi-device",
+    "Outlook",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "nordvpn-3-months-10-devices-own-inbox.webp",
+      "alt": "NordVPN Premium – 3 Months (10 Devices + OTP Inbox), Rs 2,500"
+    }
+  ],
+  "share": {
+    "title": "NordVPN 3M 10 devices – Rs. 2,500",
+    "description": "Own OTP inbox included.",
+    "type": "product"
+  },
+  "schema_description": "Three-month dedicated NordVPN account for up to 10 devices with linked mailbox, 3-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Using a VPN Browser Extension",
+    "VPN for the Whole Family",
+    "Why Login Codes Matter for Shared Accounts"
+  ],
+  "howto": {
+    "name": "Setup",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 2,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get NordVPN and mailbox credentials."
+      },
+      {
+        "name": "Add devices",
+        "text": "Use the inbox for codes, up to 10 devices."
+      }
+    ]
+  }
+}

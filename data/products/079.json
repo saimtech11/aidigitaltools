@@ -1,0 +1,194 @@
+{
+  "id": 79,
+  "name": "ElevenLabs Creator 3-Month Offer Account (3 months Warranty)",
+  "brand": "ElevenLabs",
+  "brand_owner": "",
+  "group": "elevenlabs",
+  "category": "ai-voice-music",
+  "hub_name": "ElevenLabs",
+  "hub_slug": "elevenlabs",
+  "price_pkr": 5500,
+  "availability": "InStock",
+  "sku": "11L-OFFER-5500",
+  "slug": "elevenlabs-creator-offer-account-3-month-warranty",
+  "seo_title": "ElevenLabs Creator Offer – Rs. 5,500 | 3-Month Warranty",
+  "meta_description": "The $0 three-month ElevenLabs Creator offer on a pre-verified account, covered for all 90 days. 131K credits a month. Your own card needed. Rs. 5,500.",
+  "h1": "The Creator Offer, Protected for the Whole Three Months",
+  "subheadline": "131,000 Creator credits a month for 3 months on a pre-verified account. You add your own card to activate.",
+  "one_line_answer": "The ElevenLabs Creator offer account costs Rs. 5,500 at AI Digital Tools. It is a dedicated pre-verified account with the $0 three-month Creator offer ready to activate with your own payment card, giving 131,000 credits a month (393,000 in total), with a 3 months warranty.",
+  "spec": {
+    "Price": "Rs. 5,500",
+    "Duration": "3 months · 131K credits/month (393K total)",
+    "Warranty": "3 months (excludes card/payment failures)",
+    "Type": "Pre-verified offer account (email, password + 2FA) · your card required",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Same Offer, Full-Term Cover",
+      "paragraphs": [
+        "This is the same pre-verified $0 Creator offer account as our budget tier, with a warranty covering account and offer eligibility for the full 90 days instead of 5. For creators building a channel around ElevenLabs, that longer cover is worth the extra."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Card Required",
+      "intro": "",
+      "items": [
+        "You must attach your own compatible payment card on ElevenLabs to activate the $0 3-month Creator offer. We don't supply a card on this tier.",
+        "No international card? Choose a Pre-Paid Creator account instead.",
+        "Cancel auto-renewal before month 3 ends if you don't want standard billing."
+      ],
+      "note": ""
+    },
+    {
+      "type": "labeled",
+      "heading": "Creator Toolkit",
+      "intro": "",
+      "items": [
+        {
+          "label": "Voice cloning",
+          "text": "Professional cloning of your own voice."
+        },
+        {
+          "label": "Multilingual TTS",
+          "text": "Realistic speech in many languages."
+        },
+        {
+          "label": "Dubbing and sound effects",
+          "text": "Native ElevenLabs tools."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Activation",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 5,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Log in — Use the email, password and 2FA you receive.",
+          "what": ""
+        },
+        {
+          "when": "Attach card — Add your own card and claim the $0 offer.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Update security carefully and save new codes.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "The 3-month warranty covers the account and promotional plan eligibility for the full 90 days. It doesn't cover your card or payment declines on ElevenLabs, or problems caused by your own credential or security changes."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Activate within the warranty window.",
+        "Save every changed password and 2FA secret.",
+        "Back up audio exports."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Offer Account FAQ",
+  "faqs": [
+    {
+      "q": "How much is the ElevenLabs Creator offer account?",
+      "a": "Rs. 5,500 at AI Digital Tools for a pre-verified account with the $0 three-month Creator offer and a 3 months warranty."
+    },
+    {
+      "q": "Do I need my own card?",
+      "a": "Yes. You attach your own compatible card on ElevenLabs to activate the offer."
+    },
+    {
+      "q": "How many credits do I get?",
+      "a": "131,000 a month for 3 months, 393,000 in total."
+    },
+    {
+      "q": "Are card declines covered?",
+      "a": "No. Payment and card problems on your side aren't covered."
+    },
+    {
+      "q": "ElevenLabs offer account 3 mahine warranty ke saath?",
+      "a": "Rs. 5,500, apna card lagana zaroori hai. 3 mahine 131K credits har mahine. Warranty 3 months."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "elevenlabs creator plan pakistan",
+      "elevenlabs creator offer account"
+    ],
+    "Compare": [
+      "elevenlabs offer vs prepaid",
+      "elevenlabs creator vs credits code"
+    ],
+    "How-to": [
+      "activate elevenlabs creator offer",
+      "elevenlabs voice cloning"
+    ],
+    "Local / Roman Urdu": [
+      "elevenlabs creator kaise lein",
+      "elevenlabs offer account"
+    ]
+  },
+  "entities": [
+    "ElevenLabs",
+    "ElevenLabs Creator",
+    "voice cloning",
+    "AI dubbing",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "elevenlabs-creator-offer-account-3-month-warranty.webp",
+      "alt": "ElevenLabs Creator 3-Month Offer Account (3 months Warranty), Rs 5,500"
+    }
+  ],
+  "share": {
+    "title": "ElevenLabs Creator offer – Rs. 5,500",
+    "description": "131K credits/month for 3 months. Own card needed. 3 months warranty.",
+    "type": "product"
+  },
+  "schema_description": "Pre-verified ElevenLabs account with $0 three-month Creator offer requiring buyer's own card, 3 months warranty excluding payment failures.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Activating the ElevenLabs Creator Offer Step by Step",
+    "Voice Cloning Ethics and Best Practice",
+    "Offer Account or Pre-Paid: Which ElevenLabs Plan?"
+  ],
+  "howto": {
+    "name": "Activation",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 5,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Log in",
+        "text": "Use the email, password and 2FA you receive."
+      },
+      {
+        "name": "Attach card",
+        "text": "Add your own card and claim the $0 offer."
+      },
+      {
+        "name": "Secure",
+        "text": "Update security carefully and save new codes."
+      }
+    ]
+  }
+}

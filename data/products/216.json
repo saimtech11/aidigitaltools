@@ -1,0 +1,160 @@
+{
+  "id": 216,
+  "name": "Scribd Premium – 1 Month (2 Downloads)",
+  "brand": "Scribd",
+  "brand_owner": "Scribd, Inc",
+  "group": "scribd",
+  "category": "online-learning",
+  "hub_name": "Scribd",
+  "hub_slug": "scribd",
+  "price_pkr": 650,
+  "availability": "InStock",
+  "sku": "SCRIBD-1M",
+  "slug": "scribd-premium-1-month-300m-documents",
+  "seo_title": "Scribd Premium 1 Month – Rs. 650 | 300M+ Documents",
+  "meta_description": "A month of Scribd Premium: read 300M+ documents ad-free with highlights, copying and AI summaries, plus 2 downloads. No foreign card. Rs. 650, 1-month warranty.",
+  "h1": "300 Million Documents to Read, Two to Keep",
+  "subheadline": "Unlimited ad-free reading and AI summaries, with 2 document downloads included.",
+  "one_line_answer": "Scribd Premium for 1 month costs Rs. 650 at AI Digital Tools. It's a ready login with ad-free reading across 300M+ documents, highlights, text copying, AI summaries and 2 document downloads, with a 1-month warranty.",
+  "spec": {
+    "Price": "Rs. 650",
+    "Duration": "1 month (2 downloads)",
+    "Warranty": "1 month",
+    "Type": "Ready login (Email",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Research Without the Paywall",
+      "paragraphs": [
+        "Thesis references, business templates and study guides often live on Scribd. Premium unlocks reading, copying and AI summaries across the library for a month."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Download Allowance",
+      "intro": "",
+      "items": [
+        {
+          "myth": "Premium means unlimited downloads.",
+          "fact": "This package includes 2 downloads. Choose them carefully."
+        },
+        {
+          "myth": "You can only read online.",
+          "fact": "You can read online and offline, highlight and copy text."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 650 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Log in — Use the delivered login.",
+          "what": ""
+        },
+        {
+          "when": "Plan downloads — Save your 2 downloads for essential PDFs.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the email, password or billing."
+      ]
+    }
+  ],
+  "faq_heading": "Scribd FAQ",
+  "faqs": [
+    {
+      "q": "How much is Scribd Premium in Pakistan?",
+      "a": "Rs. 650 a month at AI Digital Tools."
+    },
+    {
+      "q": "How many downloads?",
+      "a": "2 documents."
+    },
+    {
+      "q": "Are AI summaries included?",
+      "a": "Yes."
+    },
+    {
+      "q": "Do I need a card?",
+      "a": "No."
+    },
+    {
+      "q": "Scribd sasta?",
+      "a": "Rs. 650 mahina, 2 downloads."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "scribd premium price pakistan",
+      "scribd download"
+    ],
+    "Compare": [
+      "scribd vs studocu",
+      "scribd vs everand"
+    ],
+    "How-to": [
+      "scribd ai summary",
+      "scribd offline reading"
+    ],
+    "Local / Roman Urdu": [
+      "scribd sasta",
+      "scribd document download"
+    ]
+  },
+  "entities": [
+    "Scribd",
+    "documents",
+    "research",
+    "AI summaries"
+  ],
+  "images": [
+    {
+      "file": "scribd-premium-1-month-300m-documents.webp",
+      "alt": "Scribd Premium – 1 Month (2 Downloads), Rs 650"
+    }
+  ],
+  "share": {
+    "title": "Scribd Premium – Rs. 650",
+    "description": "300M+ documents, 2 downloads.",
+    "type": "product"
+  },
+  "schema_description": "One-month Scribd Premium ready login with 2 downloads and a 1-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Using Scribd for Thesis Research",
+    "Scribd vs Studocu",
+    "AI Summaries for Long Documents"
+  ],
+  "howto": {
+    "name": "Start",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 650 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Log in",
+        "text": "Use the delivered login."
+      },
+      {
+        "name": "Plan downloads",
+        "text": "Save your 2 downloads for essential PDFs."
+      }
+    ]
+  }
+}

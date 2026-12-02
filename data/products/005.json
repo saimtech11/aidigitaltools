@@ -1,0 +1,222 @@
+{
+  "id": 5,
+  "name": "Canva Pro – 1 Year (Invite to Your Own Email)",
+  "brand": "Canva",
+  "brand_owner": "",
+  "group": "canva",
+  "category": "design-editing",
+  "hub_name": "Canva",
+  "hub_slug": "canva",
+  "price_pkr": 1300,
+  "availability": "InStock",
+  "sku": "CNV-PRO-12M",
+  "slug": "canva-pro-12-months-brand-kit",
+  "seo_title": "Canva Pro 1 Year in Pakistan – Rs. 1,300 | Brand Kit",
+  "meta_description": "Twelve months of Canva Pro on your own email for Rs. 1,300, about Rs. 108 a month. Brand Kit, premium stock and AI tools, plus a full-year warranty.",
+  "h1": "A Year of On-Brand Design for Less Than a Pizza",
+  "subheadline": "Set up your Brand Kit once and design all year: logos, colours and fonts on your own Canva login.",
+  "one_line_answer": "Canva Pro for 1 year costs Rs. 1,300 at AI Digital Tools. Your own Canva email is invited to a Pro workspace for 12 months with no password needed, including Brand Kit, premium assets and AI tools, plus a full-year warranty. Bulk pricing is available for teams.",
+  "spec": {
+    "Price": "Rs. 1,300 (about Rs. 108 a month)",
+    "Duration": "12 months",
+    "Warranty": "Full year",
+    "Type": "Workspace invite to your own Canva email · no password",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Monthly vs Yearly: The Simple Maths",
+      "intro": "",
+      "note": "You save around Rs. 2,300 and only have to think about it once.",
+      "head": [
+        "",
+        "Monthly plan ×12",
+        "This yearly plan"
+      ],
+      "rows": [
+        [
+          "Total for 12 months",
+          "Rs. 3,600",
+          "Rs. 1,300"
+        ],
+        [
+          "Per month",
+          "Rs. 300",
+          "≈ Rs. 108"
+        ],
+        [
+          "Renewals to remember",
+          "12",
+          "1"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Consistency Is What Makes a Small Brand Look Big",
+      "paragraphs": [
+        "Customers trust shops that look the same everywhere: the same colours on Instagram, the same font on the price list, the same logo on the delivery sticker. Canva Pro's Brand Kit stores all of that in one place, so every design starts on-brand. A full year means your kit, templates and folders stay set up through Ramadan, Eid, 14 August, winter sales and everything in between."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "What You Can Do All Year",
+      "intro": "",
+      "items": [
+        {
+          "label": "Brand Kit",
+          "text": "Save logos, colour palettes and custom fonts."
+        },
+        {
+          "label": "Premium library",
+          "text": "Pro templates, stock photos, HD video clips, graphics and fonts."
+        },
+        {
+          "label": "Speed tools",
+          "text": "Magic Resize, one-click Background Remover and AI design help."
+        },
+        {
+          "label": "Teamwork",
+          "text": "Share drafts with clients or teammates for comments."
+        }
+      ]
+    },
+    {
+      "type": "fit",
+      "heading": "Who the Yearly Plan Is For",
+      "intro": "",
+      "yes": [
+        "Online sellers posting several times a week",
+        "Teachers, academies and student societies",
+        "Agencies who want several seats at bulk pricing (ask on WhatsApp before paying)"
+      ],
+      "no": [
+        "You need Canva for one assignment only. The 1-month plan is Rs. 300"
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Your Canva Year",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast. Buying several seats? Ask on WhatsApp first for bulk pricing.",
+          "what": ""
+        },
+        {
+          "when": "Email — Share the receipt and your Canva email on WhatsApp. No password needed.",
+          "what": ""
+        },
+        {
+          "when": "Join — Accept the invite and start building your Brand Kit.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty for All 12 Months",
+      "paragraphs": [
+        "If your workspace access drops at any point in the year, send your order reference on WhatsApp and we'll re-invite your email. Leaving the workspace yourself or misusing its settings ends warranty cover."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Year-Long Rules",
+      "intro": "",
+      "items": [
+        "Never leave the invited workspace, because Pro disconnects immediately.",
+        "Workspace admins may see designs saved in the shared workspace, so download backups of important client work now and then.",
+        "Only your email is ever needed."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Annual Canva Questions",
+  "faqs": [
+    {
+      "q": "What is the price of Canva Pro for a year in Pakistan?",
+      "a": "Rs. 1,300 at AI Digital Tools for 12 months of Canva Pro on your own email, with a full-year warranty."
+    },
+    {
+      "q": "Can I buy Canva Pro for my whole team?",
+      "a": "Yes. Message WhatsApp before paying to get bulk pricing for multiple seats."
+    },
+    {
+      "q": "Will Brand Kit work on this plan?",
+      "a": "Yes. Brand Kit is included, so you can store logos, colours and fonts."
+    },
+    {
+      "q": "What if Pro disappears in month eight?",
+      "a": "Message WhatsApp with your order reference and we'll re-invite you. The warranty covers the full year, unless you left the workspace yourself."
+    },
+    {
+      "q": "Canva Pro saal bhar ka kitne ka hai?",
+      "a": "Sirf Rs. 1,300, aur saal bhar ki warranty. Apna Canva email dein, password nahi chahiye. Team ke liye bulk rate WhatsApp par poochein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "canva pro 1 year price pakistan",
+      "canva pro yearly buy"
+    ],
+    "Compare": [
+      "canva pro monthly vs yearly",
+      "canva pro vs adobe express"
+    ],
+    "How-to": [
+      "how to set up canva brand kit",
+      "canva pro for team pakistan"
+    ],
+    "Local / Roman Urdu": [
+      "canva pro saal ka",
+      "canva pro sasta saal"
+    ]
+  },
+  "entities": [
+    "Canva",
+    "Canva Pro",
+    "Brand Kit",
+    "Magic Resize",
+    "Background Remover",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "canva-pro-12-months-brand-kit.webp",
+      "alt": "Canva Pro 1-year plan with Brand Kit for Rs 1,300"
+    }
+  ],
+  "share": {
+    "title": "Canva Pro for a whole year – Rs. 1,300",
+    "description": "Brand Kit, premium templates, AI tools. Your own email, full-year warranty.",
+    "type": "product"
+  },
+  "schema_description": "Twelve-month Canva Pro access via workspace invite to the buyer's own email, no password needed, with Brand Kit and a full-year warranty; bulk seats available.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Build a Brand Kit for Your Online Shop in 20 Minutes",
+    "A Year of Festive Post Ideas for Pakistani Brands",
+    "Canva for Teachers: Making Class Material Students Actually Read"
+  ],
+  "howto": {
+    "name": "Start Your Canva Year",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast. Buying several seats? Ask on WhatsApp first for bulk pricing."
+      },
+      {
+        "name": "Email",
+        "text": "Share the receipt and your Canva email on WhatsApp. No password needed."
+      },
+      {
+        "name": "Join",
+        "text": "Accept the invite and start building your Brand Kit."
+      }
+    ]
+  }
+}

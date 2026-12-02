@@ -1,0 +1,175 @@
+{
+  "id": 223,
+  "name": "Brain.fm Focus & Sleep Audio – 90 Days",
+  "brand": "Brain.fm",
+  "brand_owner": "",
+  "group": "brain-fm",
+  "category": "ai-productivity",
+  "hub_name": "Brain.fm",
+  "hub_slug": "brain-fm",
+  "price_pkr": 1400,
+  "availability": "InStock",
+  "sku": "BRAINFM-90D",
+  "slug": "brainfm-focus-music-90-days-semester",
+  "seo_title": "Brain.fm 90 Days – Rs. 1,400 | ~Rs. 467 a Month",
+  "meta_description": "Three months of Brain.fm focus, relax and sleep audio for about Rs. 467 a month, the lowest Brain.fm rate. A full exam season of deep work. 90-day warranty.",
+  "h1": "A Whole Exam Season of Focus Music",
+  "subheadline": "Ninety days of Brain.fm at the lowest monthly rate, enough for a semester's final stretch.",
+  "one_line_answer": "Brain.fm for 90 days costs Rs. 1,400 at AI Digital Tools, about Rs. 467 a month. It's a dedicated ready account on web, desktop, iOS and Android with focus, relax and sleep modes, and a 90-day warranty.",
+  "spec": {
+    "Price": "Rs. 1,400 (≈ Rs. 467 a month)",
+    "Duration": "90 days",
+    "Warranty": "90 days",
+    "Type": "Dedicated ready account (web, desktop, mobile)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Exams Aren't a One-Month Problem",
+      "paragraphs": [
+        "Prep for boards, CSS or a professional exam runs for months. Ninety days of focus sessions by day and sleep audio by night covers the whole stretch at the best rate."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Brain.fm Plans",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Plan",
+        "Price",
+        "Per month"
+      ],
+      "rows": [
+        [
+          "30 days",
+          "Rs. 700",
+          "Rs. 700"
+        ],
+        [
+          "60 days",
+          "Rs. 1,200",
+          "Rs. 600"
+        ],
+        [
+          "90 days",
+          "Rs. 1,400",
+          "≈ Rs. 467"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,400 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Log in — On web or the app.",
+          "what": ""
+        },
+        {
+          "when": "Routine — Pair Deep Focus with your study timetable.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the email, password or billing.",
+        "Use stereo headphones."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Brain.fm 90-Day FAQ",
+  "faqs": [
+    {
+      "q": "How much is Brain.fm for 3 months?",
+      "a": "Rs. 1,400 at AI Digital Tools."
+    },
+    {
+      "q": "Is it cheaper than monthly?",
+      "a": "Yes, about Rs. 467 a month versus Rs. 700."
+    },
+    {
+      "q": "Which devices?",
+      "a": "Web, desktop, iOS and Android."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No. That voids the warranty."
+    },
+    {
+      "q": "3 mahine focus music?",
+      "a": "Brain.fm Rs. 1,400, sabse sasta rate."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "brain fm 3 months",
+      "brain fm price pakistan"
+    ],
+    "Compare": [
+      "brain fm vs endel",
+      "focus apps compared"
+    ],
+    "How-to": [
+      "study music for exams",
+      "brain fm deep focus"
+    ],
+    "Local / Roman Urdu": [
+      "exam ke liye music",
+      "focus app sasta"
+    ]
+  },
+  "entities": [
+    "Brain.fm",
+    "focus music",
+    "exam preparation",
+    "sleep"
+  ],
+  "images": [
+    {
+      "file": "brainfm-focus-music-90-days-semester.webp",
+      "alt": "Brain.fm Focus & Sleep Audio – 90 Days, Rs 1,400"
+    }
+  ],
+  "share": {
+    "title": "Brain.fm 90 days – Rs. 1,400",
+    "description": "Lowest monthly rate.",
+    "type": "product"
+  },
+  "schema_description": "Ninety-day Brain.fm ready account with a 90-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Study Routines That Last a Semester",
+    "Sleep Audio Before Exams",
+    "Brain.fm Plans Compared"
+  ],
+  "howto": {
+    "name": "Start",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,400 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Log in",
+        "text": "On web or the app."
+      },
+      {
+        "name": "Routine",
+        "text": "Pair Deep Focus with your study timetable."
+      }
+    ]
+  }
+}

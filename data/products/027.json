@@ -1,0 +1,213 @@
+{
+  "id": 27,
+  "name": "CLAUDE API 10M CREDITS (VIP 3) – 30 DAYS",
+  "brand": "Claude",
+  "brand_owner": "",
+  "group": "claude-api",
+  "category": "ai-api-credits",
+  "hub_name": "Claude API",
+  "hub_slug": "claude-api",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-027",
+  "slug": "claude-api-vip3-10m-tokens-30-days-starter",
+  "seo_title": "Claude API 10M Tokens for 30 Days (VIP 3) – Starter Pack",
+  "meta_description": "A gentle monthly Claude API starter: 10 million tokens across 30 days on VIP 3, with no rush to spend them. Pro-rated refund if the key fails.",
+  "h1": "A Month of Claude API for Side Projects That Grow Slowly",
+  "subheadline": "Ten million tokens and thirty days to spend them, about 333K a day, for hobby apps, bots and learning.",
+  "one_line_answer": "Claude API 10M credits for 30 days (VIP 3) from AI Digital Tools is a third-party relay API key with 10 million tokens usable over 30 days across listed Claude Opus, Sonnet, Haiku and Fable models. Price is quoted on WhatsApp, and a 30-day warranty refunds unused tokens pro-rata if the key stops working.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "30 days",
+    "Warranty": "30 days · pro-rated refund for unused tokens if the key fails",
+    "Type": "VIP 3 relay API key via CDK code · 10M tokens",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Same Tokens, Thirty Times the Breathing Room",
+      "paragraphs": [
+        "The 1-day 10M key is a sprint. This is the same 10 million tokens spread across a month: around 333,000 a day if you pace it evenly. That suits a Discord bot that answers a few hundred messages, a university project chatbot, or a weekend app you keep improving."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "1-Day vs 30-Day 10M Keys",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "10M · 1 day",
+        "10M · 30 days"
+      ],
+      "rows": [
+        [
+          "Daily average",
+          "10M in one day",
+          "≈ 333K a day"
+        ],
+        [
+          "Warranty",
+          "1 day",
+          "30 days"
+        ],
+        [
+          "Best for",
+          "Quick testing",
+          "Ongoing small projects"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Small Projects That Fit 10M a Month",
+      "intro": "",
+      "items": [
+        {
+          "label": "Student FYP chatbot",
+          "text": "Answers questions over your project documents."
+        },
+        {
+          "label": "Shop assistant",
+          "text": "Drafts WhatsApp replies and product descriptions."
+        },
+        {
+          "label": "Learning to code with AI",
+          "text": "Run Claude and Codex workflows while you study."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Setup",
+      "intro": "",
+      "items": [
+        {
+          "when": "Quote — Ask for the PKR price on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Redeem — Convert the CDK code and set the base URL using the private guide.",
+          "what": ""
+        },
+        {
+          "when": "Monitor — Track usage with the live checker through the month.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "If the key stops working within 30 days, you get a PKR refund calculated from your remaining unused tokens. Used tokens aren't refundable, and credits don't carry over past day 30."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Good Habits",
+      "intro": "",
+      "items": [
+        "Store the key in a .env file, never in client-side JavaScript.",
+        "Keep it out of public repositories.",
+        "Spend the 10M within 30 days, because leftovers expire."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Monthly Starter FAQ",
+  "faqs": [
+    {
+      "q": "What's the price of Claude API 10M tokens for 30 days?",
+      "a": "AI Digital Tools quotes the price live on WhatsApp. The pack gives 10 million tokens over 30 days on the VIP 3 tier, with a 30-day warranty."
+    },
+    {
+      "q": "Is 10M tokens enough for a month?",
+      "a": "For small bots, student projects and light apps, often yes. That's about 333K tokens a day on average."
+    },
+    {
+      "q": "Do unused tokens roll over?",
+      "a": "No. Remaining credits expire after day 30."
+    },
+    {
+      "q": "What if the key fails in week three?",
+      "a": "You get a pro-rated refund for unused tokens, as long as you're within the 30 days."
+    },
+    {
+      "q": "Claude API mahine bhar ke liye chhota pack?",
+      "a": "10M tokens, 30 din. Chhote projects aur bots ke liye theek hai. Price WhatsApp par. Key .env file mein rakhein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "claude api 10m 30 days",
+      "claude api monthly starter pakistan"
+    ],
+    "Compare": [
+      "claude api 1 day vs 30 day",
+      "claude api small project cost"
+    ],
+    "How-to": [
+      "store api key in env file",
+      "build chatbot with claude api"
+    ],
+    "Local / Roman Urdu": [
+      "claude api mahine ka",
+      "claude api chhota pack"
+    ]
+  },
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Claude Sonnet",
+    "Claude Haiku",
+    "API key",
+    "tokens",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "claude-api-vip3-10m-tokens-30-days-starter.webp",
+      "alt": "Claude API 10M tokens 30-day VIP 3 starter pack"
+    }
+  ],
+  "share": {
+    "title": "Claude API starter – 10M tokens for 30 days",
+    "description": "VIP 3 tier, pro-rated refund if the key fails. Quote on WhatsApp.",
+    "type": "product"
+  },
+  "schema_description": "Third-party relay API key with 10 million Claude tokens valid for 30 days on the VIP 3 tier, 30-day warranty with pro-rated refund for unused tokens.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Building a University Project Chatbot on a 10M-Token Budget",
+    "How Many Tokens Does My App Really Use?",
+    "Safe API Key Storage for Beginners"
+  ],
+  "howto": {
+    "name": "Setup",
+    "steps": [
+      {
+        "name": "Quote",
+        "text": "Ask for the PKR price on WhatsApp."
+      },
+      {
+        "name": "Pay",
+        "text": "Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Redeem",
+        "text": "Convert the CDK code and set the base URL using the private guide."
+      },
+      {
+        "name": "Monitor",
+        "text": "Track usage with the live checker through the month."
+      }
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id": 137,
+  "name": "Kling AI Pro – 3,000 Credits (1 Month)",
+  "brand": "Kling AI",
+  "brand_owner": "",
+  "group": "kling-ai",
+  "category": "ai-video-image",
+  "hub_name": "Kling AI",
+  "hub_slug": "kling-ai",
+  "price_pkr": 9000,
+  "availability": "InStock",
+  "sku": "KLING-PRO-3000",
+  "slug": "kling-ai-pro-3000-credits-elements",
+  "seo_title": "Kling AI Pro 3,000 Credits – Rs. 9,000 | Consistent Characters",
+  "meta_description": "Kling Pro with 3,000 credits a month for commercial campaigns: 150 Elements for consistent characters and products, priority features, no watermark.",
+  "h1": "Keep Your Character Looking the Same in Every Shot",
+  "subheadline": "A dedicated pre-issued Pro account, processed in 1–3 hours during business hours.",
+  "one_line_answer": "Kling AI Pro with 3,000 credits costs Rs. 9,000 at AI Digital Tools for 1 month. It's a dedicated pre-issued account processed within 1–3 hours, with a 7-day package warranty excluding spent credits, abuse, third-party automation and policy violations.",
+  "spec": {
+    "Price": "Rs. 9,000",
+    "Duration": "1 month (3,000 credits)",
+    "Warranty": "7 days (package status)",
+    "Type": "Dedicated pre-issued Pro account",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why Pro",
+      "paragraphs": [
+        "The hardest part of AI video ads is consistency: the same mascot, product or presenter across ten clips. Kling Pro's Elements feature (up to 150) locks those in, with 3,000 credits for a full campaign."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Pro Includes",
+      "intro": "",
+      "items": [
+        {
+          "label": "3,000 credits",
+          "text": "a month."
+        },
+        {
+          "label": "Up to 150 Elements",
+          "text": "for recurring characters and products."
+        },
+        {
+          "label": "Priority access",
+          "text": "to new Kling features."
+        },
+        {
+          "label": "High-res exports",
+          "text": "with no watermark."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Warranty Exclusions",
+      "intro": "",
+      "items": [
+        "Credits already spent.",
+        "Locks from abuse, automation scripts or bots.",
+        "Credential changes or Kling policy violations."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Delivery",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 9,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Wait 1–3 hours — Your account is prepared during business hours.",
+          "what": ""
+        },
+        {
+          "when": "Verify — Check login and 3,000 credits promptly.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "No third-party automation tools.",
+        "Archive every finished video."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Kling Pro FAQ",
+  "faqs": [
+    {
+      "q": "How much is Kling Pro?",
+      "a": "Rs. 9,000 at AI Digital Tools with a 7-day warranty."
+    },
+    {
+      "q": "Are spent credits refundable?",
+      "a": "No. Credits used on renders can't be refunded."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No. Credential changes void the warranty."
+    },
+    {
+      "q": "How fast is delivery?",
+      "a": "Within 1–3 hours during business hours."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "kling ai price pakistan",
+      "kling credits"
+    ],
+    "Compare": [
+      "kling vs runway",
+      "kling vs higgsfield"
+    ],
+    "How-to": [
+      "kling text to video prompts",
+      "kling image to video"
+    ],
+    "Local / Roman Urdu": [
+      "kling ai sasta",
+      "kling kaise use karein"
+    ]
+  },
+  "entities": [
+    "Kling AI",
+    "Kuaishou",
+    "text-to-video",
+    "image-to-video",
+    "AI video",
+    "Kling Pro"
+  ],
+  "images": [
+    {
+      "file": "kling-ai-pro-3000-credits-elements.webp",
+      "alt": "Kling AI Pro – 3,000 Credits (1 Month), Rs 9,000"
+    }
+  ],
+  "share": {
+    "title": "Kling Pro – Rs. 9,000",
+    "description": "3,000 credits for campaigns.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated Kling AI Pro account with 3,000 monthly credits and a 7-day package warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Consistent Characters in AI Video",
+    "Running an AI Video Agency in Pakistan",
+    "Kling 3.0 Multi-Shot Scenes Explained"
+  ],
+  "howto": {
+    "name": "Delivery",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 9,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Wait 1–3 hours",
+        "text": "Your account is prepared during business hours."
+      },
+      {
+        "name": "Verify",
+        "text": "Check login and 3,000 credits promptly."
+      }
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "id": 270,
+  "name": "All-in-One AI Models Extension – 1 Month (Claude, GPT, Grok, Gemini)",
+  "brand": "Claude",
+  "brand_owner": "",
+  "group": "all-in-one-ai-extension",
+  "category": "ai-chat-assistants",
+  "hub_name": "All-in-One AI Extension",
+  "hub_slug": "all-in-one-ai-extension",
+  "price_pkr": 2500,
+  "availability": "InStock",
+  "sku": "AIO-EXT-1M",
+  "slug": "all-in-one-ai-models-browser-extension",
+  "seo_title": "All-in-One AI Extension 1 Month – Rs. 2,500 | 6 AI Models",
+  "meta_description": "Claude Sonnet 5.5, Haiku 5.5, GPT-6.1, Grok 4.6, Gemini 4 and DeepSeek in one desktop browser extension, from a third-party provider. Rs. 2,500.",
+  "h1": "Six Frontier AI Models in One Browser Sidebar",
+  "subheadline": "Switch between Claude, GPT, Grok, Gemini and DeepSeek in a single desktop browser extension.",
+  "one_line_answer": "The All-in-One AI Models extension costs Rs. 2,500 at AI Digital Tools for 30 days. It's third-party browser-extension access (not an official Anthropic Claude Pro subscription) to Claude Sonnet 5.5, Claude Haiku 5.5, GPT-6.1, Grok 4.6, Gemini 4 and DeepSeek 4.1 Flash on one desktop Chromium browser, with a 25-day replacement warranty.",
+  "spec": {
+    "Price": "Rs. 2,500",
+    "Duration": "30 days (25-day warranty)",
+    "Warranty": "25-day replacement warranty",
+    "Type": "Third-party browser extension, 1 desktop PC",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "One Window, Many Models",
+      "paragraphs": [
+        "Different models suit different jobs: Claude for writing and code, GPT for general tasks, Grok for current events, DeepSeek for cheap bulk work. This extension puts them side by side instead of separate dollar subscriptions."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Honest Notes",
+      "intro": "",
+      "items": [
+        {
+          "myth": "This is official Claude Pro.",
+          "fact": "No. It's a third-party extension that gives access to several models, including Claude."
+        },
+        {
+          "myth": "It works on my phone.",
+          "fact": "Desktop Chromium browsers only (Chrome, Brave, Edge) on Windows or macOS."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Get Started",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 2,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Confirm details — Check device, VPN or login rules on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your access and start.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Replacement Support",
+      "paragraphs": [
+        "Replacement support for the whole term: if the account has an issue, it's replaced. Keep your WhatsApp receipt."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "One PC only. Switching machines or sharing voids the warranty.",
+        "Confirm per-model caps and whether history is private.",
+        "Save important outputs locally."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "All-in-One AI Extension FAQ",
+  "faqs": [
+    {
+      "q": "How much is the All-in-One AI extension?",
+      "a": "Rs. 2,500 for 30 days at AI Digital Tools."
+    },
+    {
+      "q": "Is it an official Claude Pro subscription?",
+      "a": "No. It's third-party extension access to several models."
+    },
+    {
+      "q": "Which models are included?",
+      "a": "Claude Sonnet 5.5, Haiku 5.5, GPT-6.1, Grok 4.6, Gemini 4 and DeepSeek 4.1 Flash."
+    },
+    {
+      "q": "Does it work on mobile?",
+      "a": "No. Desktop browsers only."
+    },
+    {
+      "q": "Sab AI ek jagah?",
+      "a": "Rs. 2,500 mahina, desktop extension, ek PC."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "claude pro price pakistan",
+      "all in one ai extension"
+    ],
+    "Compare": [
+      "claude vs chatgpt",
+      "multi model ai tools"
+    ],
+    "How-to": [
+      "ai browser extension setup",
+      "best ai for coding"
+    ],
+    "Local / Roman Urdu": [
+      "claude sasta",
+      "sab ai ek jagah"
+    ]
+  },
+  "entities": [
+    "Claude",
+    "GPT",
+    "Grok",
+    "Gemini",
+    "DeepSeek",
+    "browser extension"
+  ],
+  "images": [
+    {
+      "file": "all-in-one-ai-models-browser-extension.webp",
+      "alt": "All-in-One AI Models Extension – 1 Month (Claude, GPT, Grok, Gemini), Rs 2,500"
+    }
+  ],
+  "share": {
+    "title": "All-in-One AI extension – Rs. 2,500",
+    "description": "6 models, one browser.",
+    "type": "product"
+  },
+  "schema_description": "Third-party desktop browser extension giving 1-month access to six AI models, 25-day replacement warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Choosing the Right AI Model for the Task",
+    "Claude vs GPT vs Gemini",
+    "Official vs Third-Party AI Access"
+  ],
+  "howto": {
+    "name": "Get Started",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 2,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Confirm details",
+        "text": "Check device, VPN or login rules on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your access and start."
+      }
+    ]
+  }
+}

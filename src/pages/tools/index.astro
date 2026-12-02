@@ -1,0 +1,224 @@
+---
+import { SITE } from '../../config/site';
+import { categoryOf } from '../../config/categories';
+import { allProducts, getHubs, hubPath } from '../../lib/catalog';
+import { pageCrumbs } from '../../lib/crumbs';
+import { serialise, organizationNode, websiteNode, webPageNode, collectionPageNode, breadcrumbNode } from '../../lib/schema';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PriceBlock from '../../components/PriceBlock.astro';
+
+const products = await allProducts();
+const hubs = await getHubs();
+const crumbs = pageCrumbs('All tools', '/tools/');
+const path = '/tools/';
+const url = `${SITE.url}${path}`;
+const title = 'All AI & Digital Tools in Pakistan (A–Z) | AI Digital Tools';
+const description = `Browse all ${products.length} digital subscriptions and AI tools available in Pakistan, A to Z. Prices in PKR, payment by JazzCash or EasyPaisa, delivery on WhatsApp.`;
+
+const groups = new Map<string, typeof products>();
+for (const product of products) {
+  const letter = product.name.replace(/^[^A-Za-z0-9]+/, '').charAt(0).toUpperCase() || '#';
+  if (!groups.has(letter)) groups.set(letter, []);
+  groups.get(letter)!.push(product);
+}
+const alphabet = [...groups.keys()].sort((a, b) => a.localeCompare(b));
+
+const schema = serialise([
+  organizationNode(),
+  websiteNode(),
+  webPageNode({ url, name: title, description, dateModified: products.map((p) => p.last_updated).sort().at(-1) }),
+  collectionPageNode({
+    url,
+    name: 'All AI and digital tools in Pakistan',
+    description,
+    dateModified: products.map((p) => p.last_updated).sort().at(-1) ?? '',
+    items: products.map((p) => ({ name: p.name, url: `${SITE.url}/${p.hub_slug}/${p.slug}/` })),
+  }),
+  breadcrumbNode(crumbs, url),
+]);
+---
+
+<BaseLayout title={title} description={description} path={path} ogImage="/og/tools.png" schema={schema}>
+  <div class="wrap tools">
+    <Breadcrumbs items={crumbs} />
+    <h1>All AI &amp; Digital Tools in Pakistan (A–Z)</h1>
+    <p class="lede">
+      Every plan on AI Digital Tools, in one list. Filter by tool or brand name, then open the plan for prices,
+      warranty and payment details. All prices are in PKR.
+    </p>
+
+    <div class="tools__filter">
+      <label class="visually-hidden" for="tools-filter">Filter tools</label>
+      <input id="tools-filter" type="search" placeholder="Filter by tool, brand or plan…" autocomplete="off" />
+      <span class="small muted" id="tools-count" aria-live="polite">{products.length} tools</span>
+    </div>
+
+    <nav class="alpha" aria-label="Jump to letter">
+      {alphabet.map((letter) => <a href={`#letter-${letter}`}>{letter}</a>)}
+    </nav>
+
+    {alphabet.map((letter) => (
+      <section class="letter-group" id={`letter-${letter}`} data-letter>
+        <h2>{letter}</h2>
+        <ul class="tool-list">
+          {groups.get(letter)!.map((product) => {
+            const category = categoryOf(product.category);
+            return (
+              <li data-search={`${product.name} ${product.brand} ${category.label}`.toLowerCase()}>
+                <a href={`/${product.hub_slug}/${product.slug}/`}>
+                  <span class="tool-name">{product.name}</span>
+                  <span class="tool-meta small muted">{product.brand} · {category.label}</span>
+                </a>
+                <PriceBlock price={product.price_pkr} compact />
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))}
+
+    <section id="hubs" class="hubs-index">
+      <h2>All {hubs.length} brands</h2>
+      <ul class="chip-row">
+        {hubs.map((hub) => <li><a class="chip" href={hubPath(hub.slug)}>{hub.name} ({hub.products.length})</a></li>)}
+      </ul>
+    </section>
+  </div>
+</BaseLayout>
+
+<script>
+  const input = document.getElementById('tools-filter') as HTMLInputElement | null;
+  const counter = document.getElementById('tools-count');
+  const rows = Array.from(document.querySelectorAll<HTMLElement>('[data-search]'));
+  const groups = Array.from(document.querySelectorAll<HTMLElement>('[data-letter]'));
+
+  const apply = () => {
+    const query = (input?.value ?? '').trim().toLowerCase();
+    let shown = 0;
+    for (const row of rows) {
+      const match = !query || (row.dataset.search ?? '').includes(query);
+      row.hidden = !match;
+      if (match) shown++;
+    }
+    for (const group of groups) {
+      group.hidden = !group.querySelector('[data-search]:not([hidden])');
+    }
+    if (counter) counter.textContent = `${shown} ${shown === 1 ? 'tool' : 'tools'}`;
+  };
+
+  input?.addEventListener('input', apply);
+</script>
+
+<style>
+  .tools {
+    padding-block: var(--s-5) var(--s-8);
+  }
+
+  .tools__filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--s-3);
+    margin-block: var(--s-5);
+  }
+
+  .tools__filter input {
+    flex: 1;
+    min-width: 240px;
+    min-height: 46px;
+    padding: var(--s-3) var(--s-4);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+  }
+
+  .alpha {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s-1);
+    margin-bottom: var(--s-6);
+  }
+
+  .alpha a {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+
+  .alpha a:hover {
+    background: var(--brand);
+    color: #fff;
+  }
+
+  .letter-group {
+    margin-block: var(--s-5);
+    content-visibility: auto;
+    contain-intrinsic-size: auto 500px;
+  }
+
+  .letter-group h2 {
+    font-size: var(--fs-1);
+    color: var(--brand);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: var(--s-2);
+  }
+
+  .tool-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: var(--s-1);
+  }
+
+  .tool-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s-4);
+    padding: var(--s-3) var(--s-2);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .tool-list a {
+    display: grid;
+    text-decoration: none;
+    min-width: 0;
+  }
+
+  .tool-list a:hover .tool-name {
+    text-decoration: underline;
+  }
+
+  .tool-name {
+    font-weight: 500;
+    font-size: 0.95rem;
+  }
+
+  .hubs-index {
+    margin-top: var(--s-8);
+    padding-top: var(--s-6);
+    border-top: 1px solid var(--border);
+  }
+
+  @media (width < 600px) {
+    .tool-list li {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--s-2);
+    }
+
+    .tool-list li :global(.price) {
+      flex: none;
+    }
+  }
+</style>

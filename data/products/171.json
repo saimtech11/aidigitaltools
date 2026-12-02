@@ -1,0 +1,162 @@
+{
+  "id": 171,
+  "name": "ProxyScrape Residential Proxies – 1 GB (Non-Expiring)",
+  "brand": "ProxyScrape",
+  "brand_owner": "",
+  "group": "proxyscrape",
+  "category": "developer-tools",
+  "hub_name": "ProxyScrape",
+  "hub_slug": "proxyscrape",
+  "price_pkr": 1000,
+  "availability": "InStock",
+  "sku": "PXS-RESI-1GB",
+  "slug": "proxyscrape-residential-proxy-1gb-country-targeted",
+  "seo_title": "Residential Proxies 1 GB – Rs. 1,000 | Never Expires",
+  "meta_description": "1 GB of country-targeted ProxyScrape residential proxy data that never expires: HTTP, HTTPS and SOCKS, 195+ countries. Rs. 1,000.",
+  "h1": "Residential IPs by Country, With Data That Doesn't Expire",
+  "subheadline": "Pay once for 1 GB and use it over weeks or months, targeted to the country you choose.",
+  "one_line_answer": "ProxyScrape residential proxies cost Rs. 1,000 at AI Digital Tools for 1 GB of non-expiring data. Credentials (username/password; HTTP, HTTPS, SOCKS4 and SOCKS5) are generated for your chosen country from a pool covering 195+ countries, and the bandwidth warranty repairs or replaces proxies that fail before 1 GB is used.",
+  "spec": {
+    "Price": "Rs. 1,000",
+    "Duration": "Until 1 GB is used (no time expiry)",
+    "Warranty": "Bandwidth warranty (repair/replace before 1 GB)",
+    "Type": "Country-targeted credentials (HTTP/HTTPS/SOCKS4/SOCKS5)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Who Uses Residential Proxies",
+      "paragraphs": [
+        "Developers testing how a site looks from another country, e-commerce sellers checking localised prices and ads, and QA teams verifying geo-specific features. Residential IPs look like ordinary home connections, so results reflect what local users see."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Bandwidth Facts",
+      "intro": "",
+      "items": [
+        {
+          "myth": "1 GB lasts a month.",
+          "fact": "It lasts until the data is used, however long that takes."
+        },
+        {
+          "myth": "Video is fine over proxies.",
+          "fact": "Streaming video eats bandwidth fast. Use proxies for pages and API calls."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Get Credentials",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Choose country — Tell support your target country right after paying.",
+          "what": ""
+        },
+        {
+          "when": "Connect — Use the username/password in your tool or browser.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Responsible Use",
+      "intro": "",
+      "items": [
+        "Follow target websites' terms and local laws.",
+        "Proxies are for testing, research and verification, not for abuse or fraud."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Residential Proxy FAQ",
+  "faqs": [
+    {
+      "q": "How much are residential proxies in Pakistan?",
+      "a": "Rs. 1,000 at AI Digital Tools for 1 GB that never expires."
+    },
+    {
+      "q": "Which protocols are supported?",
+      "a": "HTTP, HTTPS, SOCKS4 and SOCKS5."
+    },
+    {
+      "q": "Can I choose the country?",
+      "a": "Yes. Tell support after payment."
+    },
+    {
+      "q": "What if the proxies stop working?",
+      "a": "They're repaired or replaced if they fail before your 1 GB is used."
+    },
+    {
+      "q": "Residential proxy kya hoti hai?",
+      "a": "Ghar wale internet jaisa IP kisi bhi mulk ka. 1 GB Rs. 1,000, expire nahi hota."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "residential proxy price pakistan",
+      "proxyscrape residential"
+    ],
+    "Compare": [
+      "residential vs datacenter proxy",
+      "proxyscrape vs brightdata"
+    ],
+    "How-to": [
+      "socks5 proxy setup",
+      "geo testing with proxies"
+    ],
+    "Local / Roman Urdu": [
+      "proxy kya hai",
+      "residential proxy sasta"
+    ]
+  },
+  "entities": [
+    "ProxyScrape",
+    "residential proxies",
+    "SOCKS5",
+    "geo-testing"
+  ],
+  "images": [
+    {
+      "file": "proxyscrape-residential-proxy-1gb-country-targeted.webp",
+      "alt": "ProxyScrape Residential Proxies – 1 GB (Non-Expiring), Rs 1,000"
+    }
+  ],
+  "share": {
+    "title": "Residential proxies 1 GB – Rs. 1,000",
+    "description": "Country-targeted, never expires.",
+    "type": "product"
+  },
+  "schema_description": "1 GB of non-expiring country-targeted ProxyScrape residential proxy bandwidth with replacement warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Residential vs Datacenter Proxies",
+    "Testing Localised Ads and Prices",
+    "Setting Up SOCKS5 in Your Browser"
+  ],
+  "howto": {
+    "name": "Get Credentials",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Choose country",
+        "text": "Tell support your target country right after paying."
+      },
+      {
+        "name": "Connect",
+        "text": "Use the username/password in your tool or browser."
+      }
+    ]
+  }
+}

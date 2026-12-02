@@ -1,0 +1,183 @@
+{
+  "id": 86,
+  "name": "ExpressVPN PC Only – 5 Months",
+  "brand": "ExpressVPN",
+  "brand_owner": "",
+  "group": "expressvpn",
+  "category": "vpn-security",
+  "hub_name": "ExpressVPN",
+  "hub_slug": "expressvpn",
+  "price_pkr": 2700,
+  "availability": "InStock",
+  "sku": "XVPN-PC-5M",
+  "slug": "expressvpn-desktop-5-month-pc-only",
+  "seo_title": "ExpressVPN PC Only 5 Months – Rs. 2,700 | Rs. 540 a Month",
+  "meta_description": "Five months of ExpressVPN on the Windows or Mac desktop app for Rs. 540 a month, the lowest desktop rate. Email and password login, 5-month warranty.",
+  "h1": "Five Months of Desktop VPN at the Lowest Monthly Rate",
+  "subheadline": "Desktop app only, with email and password sign-in and no mobile OTP.",
+  "one_line_answer": "ExpressVPN PC Only for 5 months costs Rs. 2,700 at AI Digital Tools, about Rs. 540 a month. It signs in with email and password inside the ExpressVPN Windows or macOS app (no OTP or mobile support), runs on a random active Basic, Advanced or Pro tier, and has a 5-month warranty.",
+  "spec": {
+    "Price": "Rs. 2,700 (≈ Rs. 540 a month)",
+    "Duration": "5 months",
+    "Warranty": "5 months",
+    "Type": "PC-only login (email + password, no OTP; random tier)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Built for the Desk",
+      "paragraphs": [
+        "Pay once and get a long stretch without renewing. Five months on the desktop app costs Rs. 540 a month, which suits students through a semester or freelancers through a busy season."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Desktop App Only",
+      "intro": "",
+      "items": [
+        "Sign in only through the ExpressVPN Windows or macOS app.",
+        "No OTP codes are supported, so mobile sign-ins will fail and void the warranty.",
+        "The tier is random (Basic, Advanced or Pro). Every tier includes the full core VPN network."
+      ],
+      "note": ""
+    },
+    {
+      "type": "table",
+      "heading": "Desktop Plans Compared",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Plan",
+        "Price",
+        "Per month"
+      ],
+      "rows": [
+        [
+          "3 months",
+          "Rs. 2,000",
+          "≈ Rs. 667"
+        ],
+        [
+          "5 months",
+          "Rs. 2,700",
+          "Rs. 540"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Desktop Setup",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 2,700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Install — Download the ExpressVPN desktop app.",
+          "what": ""
+        },
+        {
+          "when": "Sign in — Enter the email and password you received.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the account email, password or security settings. Doing so voids the warranty.",
+        "Don't try mobile OTP logins.",
+        "From Pakistan, Singapore, UAE, UK and Germany servers usually give the lowest ping. Speed also depends on your ISP."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "PC-Only FAQ",
+  "faqs": [
+    {
+      "q": "How much is this ExpressVPN plan?",
+      "a": "Rs. 2,700 at AI Digital Tools for 5 months on desktop, with a 5-month warranty."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No. The account is shared provisioned access, and any credential change voids the warranty."
+    },
+    {
+      "q": "Which server is fastest from Pakistan?",
+      "a": "Usually Singapore, UAE, UK or Germany, depending on your ISP."
+    },
+    {
+      "q": "Will it work on my phone?",
+      "a": "No. This plan is desktop-app only and doesn't support OTP."
+    },
+    {
+      "q": "ExpressVPN PC 5 mahine kitne ka?",
+      "a": "Rs. 2,700 mein 5 mahine, sirf Windows ya Mac app par."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "expressvpn pc 5 months",
+      "expressvpn windows price pakistan"
+    ],
+    "Compare": [
+      "expressvpn pc vs all devices",
+      "expressvpn 3 vs 5 months"
+    ],
+    "How-to": [
+      "expressvpn mac setup",
+      "expressvpn desktop login"
+    ],
+    "Local / Roman Urdu": [
+      "expressvpn pc price",
+      "laptop vpn pakistan"
+    ]
+  },
+  "entities": [
+    "ExpressVPN",
+    "VPN",
+    "Windows",
+    "macOS",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "expressvpn-desktop-5-month-pc-only.webp",
+      "alt": "ExpressVPN PC Only – 5 Months, Rs 2,700"
+    }
+  ],
+  "share": {
+    "title": "ExpressVPN PC 5 months – Rs. 2,700",
+    "description": "Desktop app only, long warranty.",
+    "type": "product"
+  },
+  "schema_description": "ExpressVPN desktop-only login for 5 months on a random active tier, no OTP support, 5-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Best VPN Settings for Windows",
+    "Desktop VPN for Remote Desktop and Client Portals",
+    "Why Some VPN Plans Are PC-Only"
+  ],
+  "howto": {
+    "name": "Desktop Setup",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 2,700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Install",
+        "text": "Download the ExpressVPN desktop app."
+      },
+      {
+        "name": "Sign in",
+        "text": "Enter the email and password you received."
+      }
+    ]
+  }
+}

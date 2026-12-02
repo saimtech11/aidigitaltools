@@ -1,0 +1,191 @@
+{
+  "id": 13,
+  "name": "CapCut Pro VIP – 6 Months (1 Device)",
+  "brand": "CapCut",
+  "brand_owner": "",
+  "group": "capcut",
+  "category": "design-editing",
+  "hub_name": "CapCut",
+  "hub_slug": "capcut",
+  "price_pkr": 3800,
+  "availability": "InStock",
+  "sku": "CPC-VIP-6M",
+  "slug": "capcut-pro-vip-six-months-one-device",
+  "seo_title": "CapCut Pro VIP 6 Months – Rs. 3,800 | One-Device Plan",
+  "meta_description": "Half a year of CapCut Pro on a dedicated pre-activated account, locked to one phone or PC. Templates, captions, ad tools. Rs. 3,800 with a 6-month warranty.",
+  "h1": "Six Months of CapCut Pro on the One Device You Always Edit On",
+  "subheadline": "A long, stable plan for creators who edit on the same phone or PC every day.",
+  "one_line_answer": "CapCut Pro VIP for 6 months costs Rs. 3,800 at AI Digital Tools. It is a dedicated pre-activated email-and-password account for strictly one device (one phone or one PC) with full Pro templates, effects and captions, plus a 6-month warranty against loss of Pro status.",
+  "spec": {
+    "Price": "Rs. 3,800 (about Rs. 633 a month)",
+    "Duration": "6 months",
+    "Warranty": "6 months (loss of Pro status)",
+    "Type": "Dedicated pre-activated account · strictly 1 device",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "One Device. That's the Whole Deal.",
+      "paragraphs": [
+        "This plan is cheaper per month than the multi-device options because it comes with one strict condition: the account lives on a single device. That can be one phone or one PC, and never both. If you do all your editing on one phone, that's no sacrifice at all. You get half a year of Pro with no monthly renewals and no hunting for a new plan every few weeks."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Read Before Buying: The 1-Device Rule",
+      "intro": "",
+      "items": [
+        "Use it on ONE device only: one phone OR one PC.",
+        "Logging in on a second device disables the account.",
+        "A disabled account means the 6-month warranty is void immediately.",
+        "Avoid repeated logouts and logins, even on the same device."
+      ],
+      "note": ""
+    },
+    {
+      "type": "labeled",
+      "heading": "Six Months of Pro Tools",
+      "intro": "",
+      "items": [
+        {
+          "label": "Templates and transitions",
+          "text": "for fast TikTok and Reels edits."
+        },
+        {
+          "label": "Auto-captions and effects",
+          "text": "for watchable-on-mute videos."
+        },
+        {
+          "label": "Sales-video tools",
+          "text": "for promo ads and product showcases."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Setup",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 3,800 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Choose your device — Decide which single phone or PC will be the home of this account.",
+          "what": ""
+        },
+        {
+          "when": "Log in once — Sign in with the email and password and start editing. Pro is already active.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Six-Month Warranty",
+      "paragraphs": [
+        "If the account unexpectedly loses Pro status during the six months, it's covered, and WhatsApp support can check login or Pro-status issues. Logging in on 2 or more devices, or changing the email or password, ends the warranty."
+      ]
+    },
+    {
+      "type": "fit",
+      "heading": "Is a One-Device Plan Right for You?",
+      "intro": "",
+      "yes": [
+        "You only ever edit on your phone",
+        "You want months of Pro without renewing"
+      ],
+      "no": [
+        "You switch between laptop and phone. Choose a Team or Personal plan instead",
+        "Several people in the house want to use it"
+      ]
+    }
+  ],
+  "faq_heading": "VIP 6-Month FAQ",
+  "faqs": [
+    {
+      "q": "How much is CapCut Pro VIP for 6 months?",
+      "a": "Rs. 3,800 at AI Digital Tools for a dedicated pre-activated account on one device, with a 6-month warranty."
+    },
+    {
+      "q": "Can I use it on my phone and laptop?",
+      "a": "No. This plan is strictly one device. A second login disables the account and voids the warranty."
+    },
+    {
+      "q": "Is it already activated?",
+      "a": "Yes. Log in with the email and password and Pro is ready."
+    },
+    {
+      "q": "What if Pro disappears in month four?",
+      "a": "Message WhatsApp. Unexpected loss of Pro status is covered for all six months, provided the 1-device rule was followed."
+    },
+    {
+      "q": "CapCut 6 mahine wala sirf ek device par chalega?",
+      "a": "Ji haan, sirf ek phone ya ek PC. Doosre device par login se account band ho jata hai aur warranty khatam. Rs. 3,800 mein 6 mahine."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "capcut pro 6 months price",
+      "capcut vip account pakistan"
+    ],
+    "Compare": [
+      "capcut 6 months vs 1 year",
+      "capcut one device vs team plan"
+    ],
+    "How-to": [
+      "capcut account disabled second device",
+      "how long does capcut pro last"
+    ],
+    "Local / Roman Urdu": [
+      "capcut 6 mahine ka",
+      "capcut ek device"
+    ]
+  },
+  "entities": [
+    "CapCut",
+    "ByteDance",
+    "CapCut Pro",
+    "templates",
+    "auto-captions",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "capcut-pro-vip-six-months-one-device.webp",
+      "alt": "CapCut Pro VIP 6-month single-device account, Rs 3,800"
+    }
+  ],
+  "share": {
+    "title": "CapCut Pro for 6 months on one device – Rs. 3,800",
+    "description": "Pre-activated, 6-month warranty. Strictly one phone or PC.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated pre-activated CapCut Pro VIP account for 6 months on strictly one device, with a 6-month warranty against loss of Pro status.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Phone-Only Editing: Building a Brand with Just CapCut and a Smartphone",
+    "Why Some CapCut Plans Are Locked to One Device",
+    "Six-Month Content Plan for New Online Sellers"
+  ],
+  "howto": {
+    "name": "Setup",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 3,800 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Choose your device",
+        "text": "Decide which single phone or PC will be the home of this account."
+      },
+      {
+        "name": "Log in once",
+        "text": "Sign in with the email and password and start editing. Pro is already active."
+      }
+    ]
+  }
+}

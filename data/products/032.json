@@ -1,0 +1,201 @@
+{
+  "id": 32,
+  "name": "CLAUDE API 100M CREDITS (VIP 3) – 1 DAY",
+  "brand": "Claude",
+  "brand_owner": "",
+  "group": "claude-api",
+  "category": "ai-api-credits",
+  "hub_name": "Claude API",
+  "hub_slug": "claude-api",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-032",
+  "slug": "claude-api-vip3-100m-tokens-one-day-dataset",
+  "seo_title": "Claude API 100M Tokens, 1 Day (VIP 3) – Dataset Marathon",
+  "meta_description": "One hundred million Claude tokens in 24 hours for dataset generation, large evaluations and corpus-scale processing. VIP 3, pro-rated refund if the key fails.",
+  "h1": "100 Million Tokens. One Day. Go Big.",
+  "subheadline": "For synthetic datasets, model evaluations and corpus-scale jobs that need serious volume, fast.",
+  "one_line_answer": "Claude API 100M credits for 1 day (VIP 3) from AI Digital Tools is a third-party relay API key with 100 million tokens valid for 24 hours across listed Claude Opus, Sonnet, Haiku and Fable models. Price is quoted on WhatsApp, and a 1-day warranty refunds unused tokens pro-rata if the key fails.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "24 hours",
+    "Warranty": "1 day · pro-rated refund for unused tokens if the key fails",
+    "Type": "VIP 3 relay API key via CDK code · 100M tokens",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "When Volume Is the Whole Point",
+      "paragraphs": [
+        "Some jobs only make sense at scale: generating tens of thousands of training examples, running a full evaluation suite across several models, or processing an entire corpus of PDFs. These jobs are measured in tens of millions of tokens, and doing them in one concentrated day keeps the project moving."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Pace Required to Use It All",
+      "intro": "",
+      "note": "This needs a parallel, well-tested pipeline. It isn't a pack for manual chatting.",
+      "head": [
+        "Window",
+        "Tokens"
+      ],
+      "rows": [
+        [
+          "Per hour",
+          "≈ 4.17M"
+        ],
+        [
+          "Per minute",
+          "≈ 69K"
+        ],
+        [
+          "24 hours",
+          "100M"
+        ]
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Jobs Sized for 100M",
+      "intro": "",
+      "items": [
+        {
+          "label": "Synthetic data",
+          "text": "Generate question-and-answer pairs or labelled examples for fine-tuning."
+        },
+        {
+          "label": "Model evaluation",
+          "text": "Score thousands of prompts across Opus, Sonnet and Haiku."
+        },
+        {
+          "label": "Corpus processing",
+          "text": "Extract, summarise or tag large document collections."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Marathon Prep",
+      "intro": "",
+      "items": [
+        {
+          "when": "Dry run — Test the pipeline on a small sample to confirm prompts and parsing.",
+          "what": ""
+        },
+        {
+          "when": "Quote and pay — Get the PKR price on WhatsApp and pay by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast, then share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Redeem — Convert the CDK code, set the endpoint and launch with parallel workers.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "If the key becomes unusable within the 24 hours because of a provider error, you get a pro-rated PKR refund for your remaining unused tokens. Used tokens and credits left after 24 hours aren't refundable."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Stage and dry-run your scripts before redeeming.",
+        "Self-setup using the private guides.",
+        "Keep the key strictly private."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "100M Day Pass FAQ",
+  "faqs": [
+    {
+      "q": "What's the price of 100M Claude API tokens for one day?",
+      "a": "AI Digital Tools quotes it live in PKR on WhatsApp. You get 100 million tokens valid for 24 hours on VIP 3."
+    },
+    {
+      "q": "Can I realistically use 100M in a day?",
+      "a": "Only with an automated, parallel pipeline. It's about 4.2M tokens an hour."
+    },
+    {
+      "q": "Are leftover tokens refunded?",
+      "a": "No. Credits left after 24 hours expire. Refunds apply only if the key fails within the window."
+    },
+    {
+      "q": "Is it an official Anthropic key?",
+      "a": "No. It's a third-party relay endpoint serving the listed Claude models."
+    },
+    {
+      "q": "100M tokens ek din mein kis kaam ke liye?",
+      "a": "Dataset banane, bari evaluation ya hazaron documents process karne ke liye. Pehle pipeline test karein. Price WhatsApp par."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "claude api 100m tokens 1 day",
+      "large volume claude api"
+    ],
+    "Compare": [
+      "claude api 100m day vs 30 day",
+      "synthetic data generation cost"
+    ],
+    "How-to": [
+      "generate synthetic dataset with llm",
+      "run llm evaluation at scale"
+    ],
+    "Local / Roman Urdu": [
+      "claude api bara package",
+      "ai dataset kaise banayein"
+    ]
+  },
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Claude Opus",
+    "synthetic data",
+    "model evaluation",
+    "API key",
+    "tokens"
+  ],
+  "images": [
+    {
+      "file": "claude-api-vip3-100m-tokens-one-day-dataset.webp",
+      "alt": "Claude API 100M token 1-day VIP 3 pass for dataset generation"
+    }
+  ],
+  "share": {
+    "title": "100M Claude tokens in 24 hours",
+    "description": "For datasets, evals and corpus jobs. VIP 3, pro-rated refund if the key fails.",
+    "type": "product"
+  },
+  "schema_description": "Third-party relay API key with 100 million Claude tokens valid for 24 hours on the VIP 3 tier, 1-day warranty with pro-rated refund for unused tokens.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Generating a Fine-Tuning Dataset with an LLM in One Day",
+    "Designing Parallel Pipelines for High-Volume API Jobs",
+    "How to Evaluate Several Models on Your Own Data"
+  ],
+  "howto": {
+    "name": "Marathon Prep",
+    "steps": [
+      {
+        "name": "Dry run",
+        "text": "Test the pipeline on a small sample to confirm prompts and parsing."
+      },
+      {
+        "name": "Quote and pay",
+        "text": "Get the PKR price on WhatsApp and pay by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast, then share the receipt."
+      },
+      {
+        "name": "Redeem",
+        "text": "Convert the CDK code, set the endpoint and launch with parallel workers."
+      }
+    ]
+  }
+}

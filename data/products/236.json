@@ -1,0 +1,172 @@
+{
+  "id": 236,
+  "name": "YouTube Subscribers – 10,000 (Link-Only)",
+  "brand": "YouTube",
+  "brand_owner": "",
+  "group": "youtube-subscribers",
+  "category": "social-growth",
+  "hub_name": "YouTube Subscribers",
+  "hub_slug": "youtube-subscribers",
+  "price_pkr": 1000,
+  "availability": "InStock",
+  "sku": "YT-SUBS-10000",
+  "slug": "youtube-10000-subscribers",
+  "seo_title": "YouTube 10,000 Subscribers – Rs. 1,000 | Rs. 0.10 Each",
+  "meta_description": "10,000 subscribers to your public YouTube channel for Rs. 1,000, Rs. 100 per thousand, our best rate. Link-only delivery. Visual social proof only.",
+  "h1": "Five Figures at the Lowest Unit Price",
+  "subheadline": "Link-only delivery to your public YouTube channel. No password, no admin access.",
+  "one_line_answer": "The 10,000 YouTube subscribers pack costs Rs. 1,000 at AI Digital Tools (about Rs. 0.10 each). It's delivered to your public YouTube channel using only its link, with no password or admin access. Refill and drop terms are confirmed on WhatsApp before payment. Platforms may remove engagement they consider inauthentic.",
+  "spec": {
+    "Price": "Rs. 1,000",
+    "Duration": "One-time delivery (10,000 subscribers)",
+    "Warranty": "Refill/drop terms confirmed on WhatsApp before payment",
+    "Type": "Link-only delivery to your public YouTube channel",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "What This Pack Is For",
+      "paragraphs": [
+        "Our largest YouTube pack at Rs. 0.10 per subscriber. Use it as visual social proof alongside consistent uploads. It doesn't create views or watch time."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Honest Expectations",
+      "intro": "",
+      "items": [
+        {
+          "myth": "These are guaranteed real, active people.",
+          "fact": "We can't guarantee who is behind each account or how active they are."
+        },
+        {
+          "myth": "More numbers mean the algorithm will push you.",
+          "fact": "Counts don't control recommendations. Content and genuine engagement do."
+        },
+        {
+          "myth": "They'll stay forever.",
+          "fact": "YouTube can remove engagement it considers inauthentic, and drops can happen. Ask about refill terms first."
+        },
+        {
+          "myth": "Subscribers help me qualify for monetization.",
+          "fact": "Don't use these for the YouTube Partner Program. YouTube reviews channels and prohibits artificial engagement. This is visual social proof only."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Order",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Confirm terms — Agree refill/drop terms on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Send link — Share your public YouTube channel link only.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Keep your YouTube channel public until delivery finishes.",
+        "Don't change the link or handle while the order runs.",
+        "Don't run overlapping orders from other providers.",
+        "Orders can't be redirected once processing starts, so check the link."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "YouTube Subscribers FAQ",
+  "faqs": [
+    {
+      "q": "How much are 10,000 YouTube subscribers?",
+      "a": "Rs. 1,000 at AI Digital Tools."
+    },
+    {
+      "q": "Do you need my password?",
+      "a": "No. Only the public link."
+    },
+    {
+      "q": "Will they drop?",
+      "a": "Drops can happen. Refill terms are confirmed before you pay."
+    },
+    {
+      "q": "Will this boost my reach?",
+      "a": "No guarantee. Reach depends on your content and real engagement."
+    },
+    {
+      "q": "YouTube subscribers kaise?",
+      "a": "Rs. 1,000 mein 10,000, sirf link chahiye. Terms pehle WhatsApp par confirm karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "youtube subscribers pakistan",
+      "buy youtube subscribers"
+    ],
+    "Compare": [
+      "organic vs paid youtube growth",
+      "youtube subscribers vs watch time"
+    ],
+    "How-to": [
+      "youtube channel growth tips",
+      "youtube partner program requirements"
+    ],
+    "Local / Roman Urdu": [
+      "youtube subscribers kaise barhayein",
+      "youtube channel grow"
+    ]
+  },
+  "entities": [
+    "YouTube",
+    "subscribers",
+    "social proof",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "youtube-10000-subscribers.webp",
+      "alt": "YouTube Subscribers – 10,000 (Link-Only), Rs 1,000"
+    }
+  ],
+  "share": {
+    "title": "10,000 YouTube subscribers – Rs. 1,000",
+    "description": "Link-only, terms confirmed first.",
+    "type": "product"
+  },
+  "schema_description": "Link-only delivery of 10,000 YouTube subscribers to a public YouTube channel, refill terms confirmed before purchase.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Growing a YouTube Channel From Zero in Pakistan",
+    "What YouTube Partner Program Really Requires",
+    "Why Watch Time Matters More Than Subscribers"
+  ],
+  "howto": {
+    "name": "Order",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Confirm terms",
+        "text": "Agree refill/drop terms on WhatsApp."
+      },
+      {
+        "name": "Send link",
+        "text": "Share your public YouTube channel link only."
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": 95,
+  "name": "Galaxy Play VIP – 30 Days (All-Access Slot)",
+  "brand": "Galaxy Play",
+  "brand_owner": "",
+  "group": "galaxy-play",
+  "category": "streaming-entertainment",
+  "hub_name": "Galaxy Play",
+  "hub_slug": "galaxy-play",
+  "price_pkr": 1000,
+  "availability": "InStock",
+  "sku": "GALAXY-VIP-30D",
+  "slug": "galaxy-play-vip-full-catalogue-slot",
+  "seo_title": "Galaxy Play VIP 30 Days – Rs. 1,000 | Full Movie Catalogue",
+  "meta_description": "The top Galaxy Play tier for 30 days: box-office releases, Disney, Asian series and Originals in 4K with Dolby 5.1. A strict 1-device slot. Rs. 1,000.",
+  "h1": "The Whole Galaxy Play Library, Unlocked for a Month",
+  "subheadline": "The VIP tier removes Premium's catalogue locks. One device, one viewer, everything included.",
+  "one_line_answer": "Galaxy Play VIP for 30 days costs Rs. 1,000 at AI Digital Tools. It gives 1 dedicated VIP slot with the expanded movie catalogue, 4K UHD and Dolby 5.1, on a strict 1-device login and viewing limit, plus a 30-day warranty.",
+  "spec": {
+    "Price": "Rs. 1,000",
+    "Duration": "30 days",
+    "Warranty": "30 days",
+    "Type": "1 VIP slot (strict 1 device)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "When Premium Says 'Upgrade to Watch'",
+      "paragraphs": [
+        "Premium covers a lot, but newer box-office titles often sit behind the VIP lock. VIP opens the full included catalogue, so a movie night never hits a paywall."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Premium vs VIP",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "Premium",
+        "VIP"
+      ],
+      "rows": [
+        [
+          "Price",
+          "Rs. 600",
+          "Rs. 1,000"
+        ],
+        [
+          "Catalogue",
+          "Standard",
+          "Expanded VIP"
+        ],
+        [
+          "Devices",
+          "2 logins, 1 stream",
+          "1 device only"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Watching",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your VIP slot login.",
+          "what": ""
+        },
+        {
+          "when": "Watch — Sign in on a single device.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Strict Rules",
+      "intro": "",
+      "items": [
+        "Log in and stream on 1 device only.",
+        "Don't change the password, PIN or profile name. Any edit voids the warranty immediately.",
+        "Galaxy Play is a Vietnam-based cinema platform. Connect to a Vietnam VPN if a title is geo-restricted."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Galaxy Play VIP FAQ",
+  "faqs": [
+    {
+      "q": "How much is Galaxy Play VIP?",
+      "a": "Rs. 1,000 at AI Digital Tools for 30 days with a 30-day warranty."
+    },
+    {
+      "q": "What does VIP add over Premium?",
+      "a": "The expanded VIP catalogue, including top box-office releases."
+    },
+    {
+      "q": "Can I use two devices?",
+      "a": "No. VIP is strictly 1 device."
+    },
+    {
+      "q": "What voids the warranty?",
+      "a": "A second-device login or any change to the password, PIN or profile."
+    },
+    {
+      "q": "Galaxy Play VIP aur Premium mein farq?",
+      "a": "VIP mein poori movie library, magar sirf ek device. Rs. 1,000 mahina."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "galaxy play vip price",
+      "galaxy play vip pakistan"
+    ],
+    "Compare": [
+      "galaxy play vip vs premium",
+      "best asian movie streaming"
+    ],
+    "How-to": [
+      "galaxy play vip one device",
+      "watch new releases streaming"
+    ],
+    "Local / Roman Urdu": [
+      "galaxy play vip kitne ka",
+      "movies app sasta"
+    ]
+  },
+  "entities": [
+    "Galaxy Play",
+    "VIP",
+    "4K UHD",
+    "Dolby 5.1",
+    "Vietnam"
+  ],
+  "images": [
+    {
+      "file": "galaxy-play-vip-full-catalogue-slot.webp",
+      "alt": "Galaxy Play VIP – 30 Days (All-Access Slot), Rs 1,000"
+    }
+  ],
+  "share": {
+    "title": "Galaxy Play VIP – Rs. 1,000",
+    "description": "Full catalogue, 4K, one device.",
+    "type": "product"
+  },
+  "schema_description": "Thirty-day Galaxy Play VIP slot with the expanded catalogue, strict 1-device use, 30-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "New Box-Office Releases on Streaming",
+    "Single-Device Streaming Slots Explained",
+    "Building a Movie Night Setup"
+  ],
+  "howto": {
+    "name": "Start Watching",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your VIP slot login."
+      },
+      {
+        "name": "Watch",
+        "text": "Sign in on a single device."
+      }
+    ]
+  }
+}

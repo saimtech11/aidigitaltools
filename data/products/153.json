@@ -1,0 +1,217 @@
+{
+  "id": 153,
+  "name": "Muse Video API VIP 2 – Up to 2,000 Videos (1 Month)",
+  "brand": "Muse Video",
+  "brand_owner": "",
+  "group": "muse-video-api",
+  "category": "ai-video-image",
+  "hub_name": "Muse Video API",
+  "hub_slug": "muse-video-api",
+  "price_pkr": 4500,
+  "availability": "InStock",
+  "sku": "MUSE-VIP2-1M",
+  "slug": "muse-video-vip2-2000-clips-parallel",
+  "seo_title": "Muse Video VIP 2 – Rs. 4,500 | 2,000 Clips, 4 at Once",
+  "meta_description": "Up to 2,000 ten-second AI videos in a month with 4 parallel renders, about Rs. 2.25 a clip. Browser playground for agencies and batch work. 15-day warranty.",
+  "h1": "Agency Volume: 2,000 Clips and Four Renders at Once",
+  "subheadline": "A credit-based monthly video quota in a browser playground. No install needed.",
+  "one_line_answer": "Muse Video API VIP 2 costs Rs. 4,500 at AI Digital Tools for 1 month. It's a credit-based browser playground key for up to 2,000 10-second, 1,000 20-second, 666 30-second or 333 60-second videos, with a 15-day warranty giving a pro-rated refund of unused balance if the key fails.",
+  "spec": {
+    "Price": "Rs. 4,500",
+    "Duration": "1 month (credit-based)",
+    "Warranty": "15 days (pro-rated refund on failure)",
+    "Type": "Browser playground access key",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why VIP 2",
+      "paragraphs": [
+        "Six times VIP 1's capacity with four simultaneous renders. Agencies can turn a whole catalogue of product photos into motion clips in a fraction of the time."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "VIP 1 vs VIP 2",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "VIP 1",
+        "VIP 2"
+      ],
+      "rows": [
+        [
+          "Price",
+          "Rs. 1,600",
+          "Rs. 4,500"
+        ],
+        [
+          "10s clips",
+          "333",
+          "2,000"
+        ],
+        [
+          "Parallel renders",
+          "1",
+          "4"
+        ],
+        [
+          "Per 10s clip",
+          "≈ Rs. 4.8",
+          "≈ Rs. 2.25"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "How Far Your Credits Go",
+      "intro": "",
+      "note": "Longer clips use proportionally more credits.",
+      "head": [
+        "Clip length",
+        "Max videos"
+      ],
+      "rows": [
+        [
+          "10s",
+          "2,000"
+        ],
+        [
+          "20s",
+          "1,000"
+        ],
+        [
+          "30s",
+          "666"
+        ],
+        [
+          "60s",
+          "333"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Rendering",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 4,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your private playground URL and key.",
+          "what": ""
+        },
+        {
+          "when": "Generate — Create text-to-video or image-to-video clips in your browser.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "If the key becomes invalid within 15 days because of a provider error, you get a pro-rated refund of unused balance. Spent credits and balance left after a month aren't refundable."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Unused credits expire after 1 month.",
+        "Keep your key private.",
+        "Download videos right away."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Muse VIP 2 FAQ",
+  "faqs": [
+    {
+      "q": "How much is Muse Video VIP 2?",
+      "a": "Rs. 4,500 a month at AI Digital Tools."
+    },
+    {
+      "q": "How many videos can I make?",
+      "a": "Up to 2,000 10-second clips, or fewer longer ones."
+    },
+    {
+      "q": "Do I need to install anything?",
+      "a": "No. It runs in a browser playground."
+    },
+    {
+      "q": "What if the key stops working?",
+      "a": "Within 15 days you get a pro-rated refund of unused balance."
+    },
+    {
+      "q": "Muse video sasta?",
+      "a": "Rs. 4,500 mein 2,000 tak 10 second videos, browser mein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "ai video api price pakistan",
+      "muse video api"
+    ],
+    "Compare": [
+      "muse video vs kling",
+      "cheap ai video generator"
+    ],
+    "How-to": [
+      "image to video for products",
+      "ai video in browser"
+    ],
+    "Local / Roman Urdu": [
+      "ai video sasta",
+      "product video ai"
+    ]
+  },
+  "entities": [
+    "Muse Video",
+    "text-to-video",
+    "image-to-video",
+    "AI video",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "muse-video-vip2-2000-clips-parallel.webp",
+      "alt": "Muse Video API VIP 2 – Up to 2,000 Videos (1 Month), Rs 4,500"
+    }
+  ],
+  "share": {
+    "title": "Muse VIP 2 – Rs. 4,500",
+    "description": "Up to 2,000 AI clips a month.",
+    "type": "product"
+  },
+  "schema_description": "One-month Muse Video browser playground key with credit-based quota up to 2,000 10-second videos, 15-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Animating Product Photos for Daraz Listings",
+    "Batch AI Video for Agencies",
+    "Short Clip vs Long Clip Credit Costs"
+  ],
+  "howto": {
+    "name": "Start Rendering",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 4,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your private playground URL and key."
+      },
+      {
+        "name": "Generate",
+        "text": "Create text-to-video or image-to-video clips in your browser."
+      }
+    ]
+  }
+}

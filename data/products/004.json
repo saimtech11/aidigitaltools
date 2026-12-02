@@ -1,0 +1,200 @@
+{
+  "id": 4,
+  "name": "Canva Pro – 1 Month (Invite to Your Own Email)",
+  "brand": "Canva",
+  "brand_owner": "",
+  "group": "canva",
+  "category": "design-editing",
+  "hub_name": "Canva",
+  "hub_slug": "canva",
+  "price_pkr": 300,
+  "availability": "InStock",
+  "sku": "CNV-PRO-1M",
+  "slug": "canva-pro-one-month-email-invite",
+  "seo_title": "Canva Pro for 1 Month – Just Rs. 300 | No Password",
+  "meta_description": "Turn your own Canva account Pro for 30 days with an email invite. Premium templates, Background Remover, Magic Resize. Rs. 300, no password shared.",
+  "h1": "Your Canva, Upgraded to Pro for the Price of a Chai Round",
+  "subheadline": "Rs. 300 gets your existing Canva login 30 days of premium templates, stock and AI tools. You never hand over your password.",
+  "one_line_answer": "Canva Pro for 1 month costs Rs. 300 at AI Digital Tools. We invite your own Canva email to a Pro workspace (no password needed), giving you premium templates, stock, Background Remover and Magic Resize for 30 days with a full-month warranty.",
+  "spec": {
+    "Price": "Rs. 300 (Rs. 10 a day)",
+    "Duration": "30 days",
+    "Warranty": "Full month",
+    "Type": "Workspace invite to your own Canva email · no password",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The Watermark Problem, Solved for Rs. 300",
+      "paragraphs": [
+        "You found the perfect template for your shop's sale post, then saw the little crown icon. Premium. Or the photo you need is watermarked, or your Instagram post has to become a Story, a Reel cover and a Facebook banner by tonight. Canva Pro removes those blocks. With this plan we send a workspace invite to the email you already use for Canva. Accept it and your designs, folders and login stay exactly as they were, now with Pro features."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Four Pro Tools You'll Use on Day One",
+      "intro": "",
+      "items": [
+        {
+          "label": "Background Remover",
+          "text": "One tap and your product photo is on a clean white or transparent background."
+        },
+        {
+          "label": "Magic Resize",
+          "text": "Turn one design into every social size in seconds."
+        },
+        {
+          "label": "Premium library",
+          "text": "Pro templates, stock photos, video clips, icons and fonts with no watermarks."
+        },
+        {
+          "label": "Transparent exports",
+          "text": "PNG logos and stickers that sit cleanly on any background."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Live in Three Steps",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Share your email — Send only the email address you use for Canva. Never your password.",
+          "what": ""
+        },
+        {
+          "when": "Accept — Open the invite in your inbox, join the workspace and the Pro features switch on.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Canva Invite Myths",
+      "intro": "",
+      "items": [
+        {
+          "myth": "I have to give my password.",
+          "fact": "Never. Only your email address is needed."
+        },
+        {
+          "myth": "I'll lose my old designs.",
+          "fact": "Your designs stay in your own account. Note that workspace admins may be able to see designs placed inside the shared workspace."
+        },
+        {
+          "myth": "Leaving and rejoining is fine.",
+          "fact": "Leaving the workspace removes Pro immediately and ends the warranty."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "The 30-Day Warranty",
+      "paragraphs": [
+        "If your workspace access drops during the month, message WhatsApp and we'll restore it. Leaving the workspace yourself, or spamming or abusing workspace features, ends warranty cover."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Keep Pro Running All Month",
+      "intro": "",
+      "items": [
+        "Don't leave the workspace you were invited to.",
+        "Use the workspace responsibly, with no spam or abuse.",
+        "Download finished client or college work before day 30."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Quick Canva Answers",
+  "faqs": [
+    {
+      "q": "How much is Canva Pro for one month in Pakistan?",
+      "a": "Rs. 300 at AI Digital Tools. Your own Canva email is invited to a Pro workspace for 30 days, with a full-month warranty."
+    },
+    {
+      "q": "Do you need my Canva password?",
+      "a": "No. Send only your email address. The upgrade arrives as a workspace invite."
+    },
+    {
+      "q": "Can other people see my designs?",
+      "a": "Designs in your personal space are private. Admins of the shared workspace may be able to see designs saved inside that workspace."
+    },
+    {
+      "q": "What makes me lose Pro early?",
+      "a": "Leaving the workspace removes Pro straight away and voids the warranty, as does abusing workspace features."
+    },
+    {
+      "q": "Canva Pro 1 mahine ke liye kaise lein?",
+      "a": "Rs. 300 bhejein, receipt WhatsApp karein aur sirf apna Canva email dein. Invite accept karte hi Pro shuru. Workspace leave na karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "canva pro price pakistan",
+      "canva pro 1 month buy"
+    ],
+    "Compare": [
+      "canva free vs pro",
+      "canva pro monthly vs yearly"
+    ],
+    "How-to": [
+      "how to get canva pro in pakistan",
+      "canva pro without password invite"
+    ],
+    "Local / Roman Urdu": [
+      "canva pro kaise lein",
+      "canva pro sasta"
+    ]
+  },
+  "entities": [
+    "Canva",
+    "Canva Pro",
+    "Background Remover",
+    "Magic Resize",
+    "Brand templates",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "canva-pro-one-month-email-invite.webp",
+      "alt": "Canva Pro 1-month upgrade by email invite for Rs 300"
+    }
+  ],
+  "share": {
+    "title": "Canva Pro for a month – Rs. 300",
+    "description": "Your own account, upgraded by invite. No password, full-month warranty.",
+    "type": "product"
+  },
+  "schema_description": "One-month Canva Pro access through a workspace invite to the buyer's own Canva email, no password needed, with a full-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "10 Canva Pro Templates Every Pakistani Online Shop Should Use",
+    "Magic Resize: One Design, Every Social Platform",
+    "Canva Workspace Invites Explained: What Admins Can and Can't See"
+  ],
+  "howto": {
+    "name": "Live in Three Steps",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Share your email",
+        "text": "Send only the email address you use for Canva. Never your password."
+      },
+      {
+        "name": "Accept",
+        "text": "Open the invite in your inbox, join the workspace and the Pro features switch on."
+      }
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "id": 220,
+  "name": "VTV Prime (Standard) – 2 Months (Own Account)",
+  "brand": "VTV Prime",
+  "brand_owner": "",
+  "group": "vtv-prime",
+  "category": "streaming-entertainment",
+  "hub_name": "VTV Prime",
+  "hub_slug": "vtv-prime",
+  "price_pkr": 1500,
+  "availability": "InStock",
+  "sku": "VTV-PRIME-2M",
+  "slug": "vtv-prime-standard-2-months-own-account",
+  "seo_title": "VTV Prime Standard 2 Months – Rs. 1,500 | 100+ Live Channels",
+  "meta_description": "VTV Prime Standard on your own account for 2 months: 100+ live channels, sports and news on 2 devices. No Vietnamese wallet. Vietnam VPN needed. Rs. 1,500.",
+  "h1": "Vietnam's National TV, Live, on Your Own Account",
+  "subheadline": "100+ live channels including VTV networks and sports, on 2 devices at once.",
+  "one_line_answer": "VTV Prime Standard for 2 months costs Rs. 1,500 at AI Digital Tools. It's applied to your own VTV Prime account (phone and password) within minutes, with 100+ live channels and 2 simultaneous devices, and a 2-month warranty. A Vietnam VPN is usually needed.",
+  "spec": {
+    "Price": "Rs. 1,500 (Rs. 750 a month)",
+    "Duration": "2 months",
+    "Warranty": "2 months",
+    "Type": "Upgrade on your own account (phone + password), 2 devices",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "For the Vietnamese Community and Learners",
+      "paragraphs": [
+        "Vietnamese families abroad, students learning the language and sports fans following V-League all want live VTV. Prime brings 100+ channels to your own account without a Vietnamese payment wallet."
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Upgrade",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Share privately — Send your VTV Prime phone and password.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your password once active.",
+          "what": ""
+        },
+        {
+          "when": "Watch — Use a Vietnam VPN if needed.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "2 devices at a time.",
+        "Change your password after activation."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "VTV Prime FAQ",
+  "faqs": [
+    {
+      "q": "How much is VTV Prime for 2 months?",
+      "a": "Rs. 1,500 at AI Digital Tools on your own account."
+    },
+    {
+      "q": "How many devices?",
+      "a": "2 at the same time."
+    },
+    {
+      "q": "Do I need a VPN?",
+      "a": "Usually a Vietnam VPN."
+    },
+    {
+      "q": "How fast is activation?",
+      "a": "Within minutes."
+    },
+    {
+      "q": "VTV Prime kya hai?",
+      "a": "Vietnam ka live TV, 100+ channels, Rs. 1,500 do mahine."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "vtv prime price",
+      "watch vtv live abroad"
+    ],
+    "Compare": [
+      "vtv prime vs fpt play",
+      "vietnamese tv apps"
+    ],
+    "How-to": [
+      "vtv prime vietnam vpn",
+      "learn vietnamese with tv"
+    ],
+    "Local / Roman Urdu": [
+      "vtv prime kya hai",
+      "vietnam tv app"
+    ]
+  },
+  "entities": [
+    "VTV Prime",
+    "Vietnam Television",
+    "live TV",
+    "Vietnam"
+  ],
+  "images": [
+    {
+      "file": "vtv-prime-standard-2-months-own-account.webp",
+      "alt": "VTV Prime (Standard) – 2 Months (Own Account), Rs 1,500"
+    }
+  ],
+  "share": {
+    "title": "VTV Prime 2M – Rs. 1,500",
+    "description": "100+ live channels, your account.",
+    "type": "product"
+  },
+  "schema_description": "Two-month VTV Prime Standard upgrade on the buyer's own account for 2 devices, 2-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Watching Vietnamese TV From Abroad",
+    "Learning Vietnamese With Live TV",
+    "VTV Prime vs FPT Play"
+  ],
+  "howto": {
+    "name": "Upgrade",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Share privately",
+        "text": "Send your VTV Prime phone and password."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your password once active."
+      },
+      {
+        "name": "Watch",
+        "text": "Use a Vietnam VPN if needed."
+      }
+    ]
+  }
+}

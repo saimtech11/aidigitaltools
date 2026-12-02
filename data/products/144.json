@@ -1,0 +1,177 @@
+{
+  "id": 144,
+  "name": "Meitu VIP+ – 90 Days (1 Device)",
+  "brand": "Meitu",
+  "brand_owner": "Meitu, Inc",
+  "group": "meitu",
+  "category": "design-editing",
+  "hub_name": "Meitu",
+  "hub_slug": "meitu",
+  "price_pkr": 2700,
+  "availability": "InStock",
+  "sku": "MEITU-VIPP-90D",
+  "slug": "meitu-vip-plus-3-months-one-phone",
+  "seo_title": "Meitu VIP+ 3 Months – Rs. 2,700 | Rs. 900 a Month",
+  "meta_description": "Three months of Meitu VIP+ on one phone for Rs. 900 a month. Same-day login required. All filters and AI tools, 90-day warranty. Rs. 2,700.",
+  "h1": "A Season of Edits at Rs. 900 a Month",
+  "subheadline": "Three months of VIP+ for less than three monthly passes, for wedding season and holidays.",
+  "one_line_answer": "Meitu VIP+ for 90 days costs Rs. 2,700 at AI Digital Tools, Rs. 900 a month. It's a ready login for one fixed device, unlocking all VIP filters and AI tools, with a 90-day warranty that requires same-day login.",
+  "spec": {
+    "Price": "Rs. 2,700 (Rs. 900 a month)",
+    "Duration": "90 days",
+    "Warranty": "90 days",
+    "Type": "Ready login, 1 fixed device (same-day login)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Shaadi Season Needs More Than a Month",
+      "paragraphs": [
+        "Mehndi, baraat, walima, then a holiday. That's months of photos to edit. The 90-day pass saves Rs. 300 over monthly passes and covers the whole stretch."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "VIP+ Unlocks",
+      "intro": "",
+      "items": [
+        {
+          "label": "Full filter library",
+          "text": "Retro Digicam looks, LUTs and makeup templates."
+        },
+        {
+          "label": "AI Enhance",
+          "text": "2K/4K sharpening."
+        },
+        {
+          "label": "AI Eraser",
+          "text": "Remove passers-by and objects."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Same-Day Login Is Mandatory",
+      "intro": "",
+      "items": [
+        "Log in on the day you receive the login. A later day voids the warranty.",
+        "One device, never log out, never share."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Log In",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 2,700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your login.",
+          "what": ""
+        },
+        {
+          "when": "Same day — Sign in today on your main phone.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "1 device only.",
+        "Export finished edits to your gallery."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Meitu 90-Day FAQ",
+  "faqs": [
+    {
+      "q": "How much is Meitu VIP+ for 3 months?",
+      "a": "Rs. 2,700 at AI Digital Tools, Rs. 900 a month."
+    },
+    {
+      "q": "What if I log in the next day?",
+      "a": "Logging in after the delivery day voids the warranty."
+    },
+    {
+      "q": "Can I switch phones?",
+      "a": "No. One fixed device."
+    },
+    {
+      "q": "How much do I save?",
+      "a": "Rs. 300 compared to three 30-day passes."
+    },
+    {
+      "q": "Meitu 3 mahine?",
+      "a": "Rs. 2,700, usi din login zaroori, ek phone."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "meitu vip price pakistan",
+      "meitu premium"
+    ],
+    "Compare": [
+      "meitu vs picsart",
+      "meitu vip vs svip"
+    ],
+    "How-to": [
+      "meitu ai eraser",
+      "meitu retro filter"
+    ],
+    "Local / Roman Urdu": [
+      "meitu vip sasta",
+      "photo editing app premium"
+    ]
+  },
+  "entities": [
+    "Meitu",
+    "photo editing",
+    "AI retouching",
+    "beauty filters",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "meitu-vip-plus-3-months-one-phone.webp",
+      "alt": "Meitu VIP+ – 90 Days (1 Device), Rs 2,700"
+    }
+  ],
+  "share": {
+    "title": "Meitu VIP+ 90 days – Rs. 2,700",
+    "description": "Rs. 900 a month, one phone.",
+    "type": "product"
+  },
+  "schema_description": "Ninety-day Meitu VIP+ login for one fixed device with same-day login requirement and 90-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Editing Wedding Photos on Your Phone",
+    "Meitu Makeup Templates Guide",
+    "Monthly vs Quarterly App Subscriptions"
+  ],
+  "howto": {
+    "name": "Log In",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 2,700 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your login."
+      },
+      {
+        "name": "Same day",
+        "text": "Sign in today on your main phone."
+      }
+    ]
+  }
+}

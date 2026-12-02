@@ -1,0 +1,163 @@
+{
+  "id": 197,
+  "name": "TV360 Standard – 1 Month (1 Device)",
+  "brand": "TV360",
+  "brand_owner": "",
+  "group": "tv360",
+  "category": "streaming-entertainment",
+  "hub_name": "TV360",
+  "hub_slug": "tv360",
+  "price_pkr": 650,
+  "availability": "InStock",
+  "sku": "TV360-STD-1M",
+  "slug": "tv360-standard-champions-league-1-month",
+  "seo_title": "TV360 Standard 1 Month – Rs. 650 | Champions League & Serie A",
+  "meta_description": "A month of Viettel's TV360 Standard: live Champions League, Europa League, Bundesliga, Serie A and La Liga on one device. Vietnam VPN needed. Rs. 650.",
+  "h1": "European Football Every Week for Rs. 650",
+  "subheadline": "Champions League nights and weekend league matches on a single-device TV360 login.",
+  "one_line_answer": "TV360 Standard for 1 month costs Rs. 650 at AI Digital Tools. It's a ready login for 1 device (Smart TV, Android TV box, mobile, tablet or web) with live European football including the Champions League, Europa League, Bundesliga, Serie A and La Liga, and a 1-month warranty. A Vietnam VPN is usually needed from Pakistan.",
+  "spec": {
+    "Price": "Rs. 650",
+    "Duration": "1 month",
+    "Warranty": "1 month",
+    "Type": "Ready login, strict 1 device",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "For Fans Who Follow More Than One League",
+      "paragraphs": [
+        "Champions League midweek, Serie A and La Liga at the weekend. TV360 carries several European competitions in one Rs. 650 pass, which costs far less than piecing them together."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Before You Buy",
+      "intro": "",
+      "items": [
+        {
+          "myth": "It works like a local app.",
+          "fact": "TV360 is a Vietnamese platform. Use a Vietnam VPN for geo-restricted matches."
+        },
+        {
+          "myth": "Two screens are fine.",
+          "fact": "It's strictly 1 device."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Kick-Off",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 650 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your login.",
+          "what": ""
+        },
+        {
+          "when": "Connect — Turn on a Vietnam VPN and sign in on one device.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "1 device only, no sharing.",
+        "Don't change the password, email or security settings."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "TV360 FAQ",
+  "faqs": [
+    {
+      "q": "How much is TV360 Standard?",
+      "a": "Rs. 650 a month at AI Digital Tools."
+    },
+    {
+      "q": "Which football is included?",
+      "a": "Live Champions League, Europa League, Bundesliga, Serie A and La Liga."
+    },
+    {
+      "q": "Do I need a VPN?",
+      "a": "Usually a Vietnam VPN from Pakistan."
+    },
+    {
+      "q": "Can I watch on two devices?",
+      "a": "No. One device only."
+    },
+    {
+      "q": "Champions League sasta kaise dekhein?",
+      "a": "TV360 Rs. 650 mahina, Vietnam VPN ke saath."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "tv360 price",
+      "watch champions league pakistan"
+    ],
+    "Compare": [
+      "tv360 vs fpt play",
+      "football streaming options"
+    ],
+    "How-to": [
+      "tv360 vietnam vpn",
+      "watch serie a online"
+    ],
+    "Local / Roman Urdu": [
+      "champions league kaise dekhein",
+      "football app sasta"
+    ]
+  },
+  "entities": [
+    "TV360",
+    "Viettel",
+    "Champions League",
+    "Serie A",
+    "football"
+  ],
+  "images": [
+    {
+      "file": "tv360-standard-champions-league-1-month.webp",
+      "alt": "TV360 Standard – 1 Month (1 Device), Rs 650"
+    }
+  ],
+  "share": {
+    "title": "TV360 – Rs. 650",
+    "description": "European football, one device.",
+    "type": "product"
+  },
+  "schema_description": "One-month TV360 Standard login for 1 device with live European football, 1-month warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Watching the Champions League From Pakistan",
+    "TV360 vs FPT Play",
+    "Setting Up a VPN on Android TV"
+  ],
+  "howto": {
+    "name": "Kick-Off",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 650 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your login."
+      },
+      {
+        "name": "Connect",
+        "text": "Turn on a Vietnam VPN and sign in on one device."
+      }
+    ]
+  }
+}

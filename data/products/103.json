@@ -1,0 +1,179 @@
+{
+  "id": 103,
+  "name": "Grok Plus – 7 Days (Dedicated Account)",
+  "brand": "Grok",
+  "brand_owner": "",
+  "group": "grok",
+  "category": "ai-chat-assistants",
+  "hub_name": "Grok",
+  "hub_slug": "grok",
+  "price_pkr": 1300,
+  "availability": "InStock",
+  "sku": "GROK-PLUS-7D",
+  "slug": "grok-plus-one-week-dedicated-account",
+  "seo_title": "Grok Plus 7 Days – Rs. 1,300 | One-Week Dedicated Account",
+  "meta_description": "A week of Grok Plus on a private pre-checked account: real-time X insights, coding and brainstorming without a monthly plan. Rs. 1,300, 5-day warranty.",
+  "h1": "One Week of Grok, Pre-Checked and Private",
+  "subheadline": "Try xAI's Grok Plus for a project sprint without committing to a full international subscription.",
+  "one_line_answer": "Grok Plus for 7 days costs Rs. 1,300 at AI Digital Tools. It's a dedicated pre-checked account with email and Grok password, and you may change the password. The 5-day warranty requires verification within 24 hours and excludes X policy violations.",
+  "spec": {
+    "Price": "Rs. 1,300",
+    "Duration": "7 days",
+    "Warranty": "5 days (excludes X/xAI policy locks)",
+    "Type": "Dedicated pre-checked account (email + Grok password)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "A Sprint, Not a Subscription",
+      "paragraphs": [
+        "Researching a trending topic on X, debugging a weekend project, or comparing Grok with ChatGPT before you commit. Seven days is a focused trial on a private account."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Allowed vs Not Allowed",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Action",
+        "Allowed?"
+      ],
+      "rows": [
+        [
+          "Change the Grok password",
+          "Yes"
+        ],
+        [
+          "Change the email",
+          "No (voids the warranty)"
+        ],
+        [
+          "Link or unlink X/Google",
+          "No (voids the warranty)"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get email and password.",
+          "what": ""
+        },
+        {
+          "when": "Verify within 24h — Confirm login and Plus status.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "Covers Plus status for 5 days. Locks caused by X or xAI policy violations aren't covered."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Tips",
+      "intro": "",
+      "items": [
+        "Save important outputs and code before day 7.",
+        "Use the week for one clear goal."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Grok Plus FAQ",
+  "faqs": [
+    {
+      "q": "How much is Grok Plus for a week?",
+      "a": "Rs. 1,300 at AI Digital Tools on a dedicated account with a 5-day warranty."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "Yes, but not the email, and don't link or unlink X or Google."
+    },
+    {
+      "q": "When must I check the account?",
+      "a": "Within 24 hours of delivery."
+    },
+    {
+      "q": "Is the account shared?",
+      "a": "No. It's provisioned for you."
+    },
+    {
+      "q": "Grok ek hafte ke liye?",
+      "a": "Rs. 1,300 mein 7 din, private account. 24 ghante mein check karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "grok plus price pakistan",
+      "grok 7 days"
+    ],
+    "Compare": [
+      "grok vs chatgpt",
+      "grok plus vs supergrok"
+    ],
+    "How-to": [
+      "grok real time x search",
+      "grok for coding"
+    ],
+    "Local / Roman Urdu": [
+      "grok kaise lein",
+      "grok sasta"
+    ]
+  },
+  "entities": [
+    "Grok",
+    "xAI",
+    "Grok Plus",
+    "X",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "grok-plus-one-week-dedicated-account.webp",
+      "alt": "Grok Plus – 7 Days (Dedicated Account), Rs 1,300"
+    }
+  ],
+  "share": {
+    "title": "Grok Plus 7 days – Rs. 1,300",
+    "description": "Private account, one-week sprint.",
+    "type": "product"
+  },
+  "schema_description": "Seven-day dedicated Grok Plus account with a 5-day warranty requiring verification within 24 hours.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Grok vs ChatGPT: A One-Week Test",
+    "Using Grok for Real-Time X Research",
+    "Short AI Trials Before You Subscribe"
+  ],
+  "howto": {
+    "name": "Start",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get email and password."
+      },
+      {
+        "name": "Verify within 24h",
+        "text": "Confirm login and Plus status."
+      }
+    ]
+  }
+}

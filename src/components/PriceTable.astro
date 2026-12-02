@@ -1,0 +1,74 @@
+---
+import type { Product } from '../content.config';
+import { productPath } from '../lib/catalog';
+import { formatPKR, formatUSD } from '../lib/format';
+
+interface Props {
+  products: Product[];
+  caption: string;
+}
+
+const { products, caption } = Astro.props;
+---
+
+<div class="table-wrap">
+  <table class="price-table">
+    <caption>{caption}</caption>
+    <thead>
+      <tr>
+        <th scope="col">Plan</th>
+        <th scope="col">Duration</th>
+        <th scope="col">Warranty</th>
+        <th scope="col">Price (PKR)</th>
+        <th scope="col">≈ USD</th>
+        <th scope="col"><span class="visually-hidden">View</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        products.map((product) => (
+          <tr>
+            <th scope="row">
+              <a href={productPath(product)}>{product.name}</a>
+            </th>
+            <td>{product.spec.Duration ?? '—'}</td>
+            <td>{product.spec.Warranty ?? '—'}</td>
+            <td class="num">
+              {product.price_pkr === null ? 'Live quote' : formatPKR(product.price_pkr)}
+            </td>
+            <td class="num muted">
+              {product.price_pkr === null ? '—' : formatUSD(product.price_pkr)}
+            </td>
+            <td class="num">
+              <a href={productPath(product)} aria-label={`View ${product.name}`}>
+                View
+              </a>
+            </td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>
+
+<style>
+  .price-table {
+    min-width: 640px;
+  }
+
+  .price-table tbody th {
+    font-weight: 500;
+  }
+
+  .price-table tbody th a {
+    text-decoration: none;
+  }
+
+  .price-table tbody th a:hover {
+    text-decoration: underline;
+  }
+
+  .price-table caption {
+    font-size: var(--fs-0);
+  }
+</style>

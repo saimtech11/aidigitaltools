@@ -1,0 +1,207 @@
+{
+  "id": 24,
+  "name": "ChatGPT Pro ($100 Plan) – 1 Month",
+  "brand": "ChatGPT",
+  "brand_owner": "",
+  "group": "chatgpt",
+  "category": "ai-chat-assistants",
+  "hub_name": "ChatGPT",
+  "hub_slug": "chatgpt",
+  "price_pkr": 23000,
+  "availability": "MadeToOrder",
+  "sku": "GPT-PRO100-1M",
+  "slug": "chatgpt-pro-100-plan-monthly-made-to-order",
+  "seo_title": "ChatGPT Pro ($100 Plan) 1 Month – Rs. 23,000 | Pakistan",
+  "meta_description": "OpenAI's high-compute ChatGPT Pro 100 plan on a dedicated account, made to order within 24 hours. Full refund if we can't supply it. Rs. 23,000, 7-day warranty.",
+  "h1": "ChatGPT Pro: For Work That Breaks Ordinary Plans",
+  "subheadline": "Heavy reasoning, deep research and long coding sessions on OpenAI's higher-compute tier, on an account set up just for you.",
+  "one_line_answer": "ChatGPT Pro (the $100 plan) for 1 month costs Rs. 23,000 at AI Digital Tools. It is a dedicated, made-to-order account delivered within 24 hours, with a full refund if we can't supply it and a 7-day warranty covering plan drops or dead accounts. Orders can't be cancelled once processing starts.",
+  "spec": {
+    "Price": "Rs. 23,000",
+    "Duration": "1 month",
+    "Warranty": "7 days · plan drop or dead account only",
+    "Type": "Dedicated made-to-order account · ready within 24 hours",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Who Actually Needs Pro",
+      "paragraphs": [
+        "Most people are well served by Plus. Pro is for the few who aren't: engineers running long agentic coding sessions, researchers working through dense papers, analysts building complex models, and founders who hit Plus limits by lunchtime. The $100 plan gives you higher-compute reasoning and much larger usage ceilings on a private account."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Read Before Ordering",
+      "intro": "",
+      "items": [
+        "Made to order, not in stock. Allow up to 24 hours after payment is verified.",
+        "If we can't supply it in that window, you get a full refund in PKR.",
+        "Once your order is placed and processing has started, it cannot be cancelled or refunded.",
+        "Warranty is 7 days and covers plan drops or dead accounts only."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "The 24-Hour Process",
+      "intro": "",
+      "items": [
+        {
+          "when": "Hour 0 — Pay Rs. 23,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Within 24 hours — Your dedicated Pro account is prepared and the credentials are sent privately.",
+          "what": ""
+        },
+        {
+          "when": "Day 1–7 — Warranty window. Report any plan drop or dead account immediately.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Plus vs Pro at a Glance",
+      "intro": "",
+      "note": "",
+      "head": [
+        "",
+        "ChatGPT Plus VIP",
+        "ChatGPT Pro ($100)"
+      ],
+      "rows": [
+        [
+          "Price",
+          "Rs. 3,000",
+          "Rs. 23,000"
+        ],
+        [
+          "Usage ceilings",
+          "Standard Plus",
+          "Much higher"
+        ],
+        [
+          "Best for",
+          "Daily professional use",
+          "Heavy, compute-intensive work"
+        ],
+        [
+          "Warranty",
+          "1 month",
+          "7 days"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Account Rules",
+      "intro": "",
+      "items": [
+        "Don't change the account email.",
+        "Follow OpenAI's usage policies.",
+        "Back up important code and research locally."
+      ],
+      "note": ""
+    },
+    {
+      "type": "fit",
+      "heading": "Final Check",
+      "intro": "",
+      "yes": [
+        "You regularly hit Plus limits on serious work",
+        "The extra compute pays for itself in your projects"
+      ],
+      "no": [
+        "You're unsure whether you'll use it. Try Plus first, since Pro orders can't be cancelled"
+      ]
+    }
+  ],
+  "faq_heading": "Pro Plan Questions",
+  "faqs": [
+    {
+      "q": "How much is ChatGPT Pro in Pakistan?",
+      "a": "The ChatGPT Pro $100 plan is Rs. 23,000 for one month at AI Digital Tools, on a dedicated made-to-order account with a 7-day warranty."
+    },
+    {
+      "q": "How long does delivery take?",
+      "a": "Up to 24 hours after payment is verified, because each account is made to order."
+    },
+    {
+      "q": "What if you can't deliver?",
+      "a": "If we can't supply it within the window, you get a full refund in PKR."
+    },
+    {
+      "q": "Can I cancel after ordering?",
+      "a": "No. Once processing begins, orders cannot be cancelled or refunded."
+    },
+    {
+      "q": "ChatGPT Pro kis ke liye hai?",
+      "a": "Heavy coding, research ya analysis karne walon ke liye jo Plus ki limit cross kar dete hain. Rs. 23,000, 24 ghante mein tayar. Order ke baad cancel nahi hota."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "chatgpt pro price pakistan",
+      "chatgpt pro 100 plan buy"
+    ],
+    "Compare": [
+      "chatgpt pro vs plus",
+      "is chatgpt pro worth it"
+    ],
+    "How-to": [
+      "chatgpt pro without credit card",
+      "chatgpt pro for developers"
+    ],
+    "Local / Roman Urdu": [
+      "chatgpt pro kitne ka",
+      "chatgpt pro kaise lein"
+    ]
+  },
+  "entities": [
+    "OpenAI",
+    "ChatGPT Pro",
+    "ChatGPT Plus",
+    "deep research",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "chatgpt-pro-100-plan-monthly-made-to-order.webp",
+      "alt": "ChatGPT Pro $100 plan for 1 month, Rs 23,000"
+    }
+  ],
+  "share": {
+    "title": "ChatGPT Pro ($100 plan) – Rs. 23,000",
+    "description": "Dedicated account, made in 24h, full refund if unavailable. 7-day warranty.",
+    "type": "product"
+  },
+  "schema_description": "Made-to-order dedicated ChatGPT Pro $100 plan account for one month, delivered within 24 hours, full refund if unavailable, 7-day warranty for plan drops or dead accounts.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Is ChatGPT Pro Worth Rs. 23,000? A Practical Breakdown",
+    "Workflows That Justify a High-Compute AI Plan",
+    "Plus, Business or Pro: Picking an OpenAI Tier for Heavy Users"
+  ],
+  "howto": {
+    "name": "The 24-Hour Process",
+    "steps": [
+      {
+        "name": "Hour 0",
+        "text": "Pay Rs. 23,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Within 24 hours",
+        "text": "Your dedicated Pro account is prepared and the credentials are sent privately."
+      },
+      {
+        "name": "Day 1–7",
+        "text": "Warranty window. Report any plan drop or dead account immediately."
+      }
+    ]
+  }
+}

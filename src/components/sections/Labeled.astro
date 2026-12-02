@@ -1,0 +1,66 @@
+---
+import type { Section } from '../../content.config';
+import { inline } from '../../lib/inline';
+
+interface Props {
+  section: Section;
+}
+const { section } = Astro.props;
+---
+
+<h2>{section.heading}</h2>
+{section.intro && <p class="intro" set:html={inline(section.intro)} />}
+<dl class="labeled">
+  {
+    section.items?.map((item: { label: string; text: string }) => (
+      <div>
+        <dt>{item.label}</dt>
+        <dd set:html={inline(item.text)} />
+      </div>
+    ))
+  }
+</dl>
+
+<style>
+  .intro {
+    color: var(--muted);
+    max-width: var(--measure);
+  }
+
+  .labeled {
+    margin: 0;
+    display: grid;
+    gap: var(--s-3);
+    max-width: var(--measure);
+  }
+
+  .labeled div {
+    display: grid;
+    grid-template-columns: minmax(120px, 0.35fr) 1fr;
+    gap: var(--s-4);
+    padding-bottom: var(--s-3);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .labeled div:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  dt {
+    font-weight: 600;
+    font-family: 'Sora', system-ui, sans-serif;
+    font-size: 0.95rem;
+  }
+
+  dd {
+    margin: 0;
+  }
+
+  @media (width < 600px) {
+    .labeled div {
+      grid-template-columns: 1fr;
+      gap: var(--s-1);
+    }
+  }
+</style>

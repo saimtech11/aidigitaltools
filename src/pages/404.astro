@@ -1,0 +1,62 @@
+---
+import { CATEGORIES } from '../config/categories';
+import { SITE } from '../config/site';
+import { categoryPath } from '../lib/catalog';
+import { serialise, organizationNode, websiteNode, webPageNode } from '../lib/schema';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = 'Page not found';
+const description = 'That page does not exist. Browse categories or search all tools on AI Digital Tools.';
+const schema = serialise([
+  organizationNode(),
+  websiteNode(),
+  webPageNode({
+    url: `${SITE.url}/404.html`,
+    name: title,
+    description,
+  }),
+]);
+---
+
+<BaseLayout title={title} description={description} path="/404.html" noindex schema={schema}>
+  <div class="wrap notfound">
+    <p class="code">404</p>
+    <h1>Page not found</h1>
+    <p class="lede">
+      The page you were looking for has moved or never existed. Search the catalogue, or start from a category below.
+    </p>
+    <p>
+      <button type="button" class="btn btn--brand" data-search-open>Search all tools</button>
+      <a class="btn btn--ghost" href="/tools/">Browse A–Z</a>
+    </p>
+    <h2>Top categories</h2>
+    <ul class="chip-row">
+      {CATEGORIES.slice(0, 8).map((cat) => <li><a class="chip" href={categoryPath(cat.slug)}>{cat.label}</a></li>)}
+    </ul>
+    <p class="mt-6"><a href="/">Go to the homepage →</a></p>
+  </div>
+</BaseLayout>
+
+<style>
+  .notfound {
+    padding-block: var(--s-8) var(--s-9);
+    max-width: 760px;
+  }
+
+  .code {
+    font-family: 'Sora', system-ui, sans-serif;
+    font-size: var(--fs-4);
+    font-weight: 600;
+    color: var(--brand);
+    margin-bottom: var(--s-2);
+    line-height: 1;
+  }
+
+  .notfound .btn {
+    margin-right: var(--s-2);
+  }
+
+  h2 {
+    margin-top: var(--s-7);
+  }
+</style>

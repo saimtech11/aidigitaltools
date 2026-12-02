@@ -1,0 +1,190 @@
+{
+  "id": 88,
+  "name": "Figma Pro – 1 Year (Dedicated Account)",
+  "brand": "Figma",
+  "brand_owner": "Figma, Inc",
+  "group": "figma",
+  "category": "design-editing",
+  "hub_name": "Figma",
+  "hub_slug": "figma",
+  "price_pkr": 1500,
+  "availability": "InStock",
+  "sku": "FIGMA-PRO-1Y-READY",
+  "slug": "figma-professional-1-year-ready-account",
+  "seo_title": "Figma Pro 1 Year – Rs. 1,500 | Dedicated Ready Account",
+  "meta_description": "A private Figma Professional account for 12 months, with unlimited files, team libraries and advanced prototyping. Rs. 1,500, 30-day warranty.",
+  "h1": "Your Own Figma Pro Workspace for a Year",
+  "subheadline": "A private pre-verified Figma account with email, Figma password and mailbox password.",
+  "one_line_answer": "Figma Professional for 1 year costs Rs. 1,500 at AI Digital Tools. It's a dedicated pre-verified account provisioned for you, with email, Figma password and mailbox password. The 30-day warranty covers the Figma account only, not the mailbox. Bulk discounts are available on WhatsApp.",
+  "spec": {
+    "Price": "Rs. 1,500",
+    "Duration": "12 months",
+    "Warranty": "30 days (Figma account only)",
+    "Type": "Dedicated ready account (email, Figma + mailbox passwords)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "A Clean Slate for Your Design Work",
+      "paragraphs": [
+        "Students hitting the three-file wall, junior designers building portfolios, and freelancers juggling clients. A fresh, private Figma Pro account gives you a clean workspace for the whole year."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Figma Professional Unlocks",
+      "intro": "",
+      "items": [
+        {
+          "label": "Unlimited files and pages",
+          "text": "No Starter limit of 3 files."
+        },
+        {
+          "label": "Advanced prototyping",
+          "text": "Variables and interactive flows."
+        },
+        {
+          "label": "Team libraries",
+          "text": "Shared components and design systems."
+        },
+        {
+          "label": "Dev Mode and Figma AI",
+          "text": "Handoff tools and AI credits as included in the plan."
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Secure It on Day One",
+      "intro": "",
+      "items": [
+        "Change your Figma password right away.",
+        "Turn on 2FA or save recovery codes inside Figma, so you never depend on the mailbox.",
+        "Never change the account email. That voids the warranty."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "First Login",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Sign in — Use the email and Figma password.",
+          "what": ""
+        },
+        {
+          "when": "Secure — Change your password and turn on 2FA.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "30-Day Warranty",
+      "paragraphs": [
+        "Covers Figma login and Pro status for 30 days from purchase. The delivery mailbox isn't covered."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Keep the email unchanged.",
+        "Export .fig backups of client work regularly.",
+        "Ask on WhatsApp for bulk or team pricing."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Figma Pro FAQ",
+  "faqs": [
+    {
+      "q": "How much is Figma Pro for 1 year?",
+      "a": "Rs. 1,500 at AI Digital Tools on a dedicated ready account with a 30-day warranty."
+    },
+    {
+      "q": "Is the account private?",
+      "a": "Yes. It's provisioned for you alone."
+    },
+    {
+      "q": "Why is 2FA important?",
+      "a": "The warranty covers the Figma account only, so 2FA or recovery codes keep you independent of the mailbox."
+    },
+    {
+      "q": "Can I change the email to my own?",
+      "a": "No. Changing the email voids the warranty."
+    },
+    {
+      "q": "Figma Pro saal bhar ka sasta?",
+      "a": "Rs. 1,500, apna private account, 30 din warranty. 2FA zaroor on karein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "figma pro price pakistan",
+      "figma pro 1 year"
+    ],
+    "Compare": [
+      "figma pro ready vs own account",
+      "figma free vs pro"
+    ],
+    "How-to": [
+      "figma pro 2fa setup",
+      "figma design system tutorial"
+    ],
+    "Local / Roman Urdu": [
+      "figma pro sasta",
+      "figma kaise lein"
+    ]
+  },
+  "entities": [
+    "Figma",
+    "Figma Professional",
+    "UI/UX design",
+    "Dev Mode",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "figma-professional-1-year-ready-account.webp",
+      "alt": "Figma Pro – 1 Year (Dedicated Account), Rs 1,500"
+    }
+  ],
+  "share": {
+    "title": "Figma Pro 1Y – Rs. 1,500",
+    "description": "Private ready account, unlimited files.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated pre-verified Figma Professional account for 12 months with a 30-day warranty covering the Figma account only.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Building a UI/UX Portfolio in Figma",
+    "Figma Free Plan Limits Explained",
+    "Securing Your Figma Account with 2FA"
+  ],
+  "howto": {
+    "name": "First Login",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Sign in",
+        "text": "Use the email and Figma password."
+      },
+      {
+        "name": "Secure",
+        "text": "Change your password and turn on 2FA."
+      }
+    ]
+  }
+}

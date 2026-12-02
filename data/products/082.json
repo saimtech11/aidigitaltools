@@ -1,0 +1,167 @@
+{
+  "id": 82,
+  "name": "ExpressVPN – 3-Day Pass (PC, Android & iOS + Key)",
+  "brand": "ExpressVPN",
+  "brand_owner": "",
+  "group": "expressvpn",
+  "category": "vpn-security",
+  "hub_name": "ExpressVPN",
+  "hub_slug": "expressvpn",
+  "price_pkr": 300,
+  "availability": "InStock",
+  "sku": "XVPN-3D-KEY",
+  "slug": "expressvpn-72-hour-pass-activation-key",
+  "seo_title": "ExpressVPN 3 Days – Rs. 300 | 72-Hour Pass With Activation Key",
+  "meta_description": "Need ExpressVPN for a trip, exam portal or one weekend? A 72-hour pass with email, password and activation key for PC, Android and iOS. Rs. 300.",
+  "h1": "72 Hours of ExpressVPN for One Specific Job",
+  "subheadline": "A short pass with login and activation key for when you only need a VPN for a few days.",
+  "one_line_answer": "The ExpressVPN 3-day pass costs Rs. 300 at AI Digital Tools. It gives 72 hours of access on a ready account with email, password and an activation key for Windows, macOS, Android and iOS, plus a 3-day warranty.",
+  "spec": {
+    "Price": "Rs. 300",
+    "Duration": "3 days (72 hours)",
+    "Warranty": "3 days",
+    "Type": "Ready account + activation key (PC, Android, iOS)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why Pay for a Month You Won't Use?",
+      "paragraphs": [
+        "Travelling for a long weekend, testing whether ExpressVPN works on your ISP, or reaching one blocked site for a deadline. Three days is often all you need, and Rs. 300 costs less than a single meal out."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Two Ways to Sign In",
+      "intro": "",
+      "items": [
+        {
+          "label": "Desktop",
+          "text": "Paste the activation key into the ExpressVPN app."
+        },
+        {
+          "label": "Mobile",
+          "text": "Sign in with the email and password."
+        },
+        {
+          "label": "Verification",
+          "text": "If a sign-in code is requested, WhatsApp support sends private inbox steps."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Your 72 Hours",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get email, password and key on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Connect — Pick a nearby server and connect.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Server Tip",
+      "paragraphs": [
+        "From Pakistan, Singapore, UAE, UK and Germany servers usually give the lowest ping. Speed also depends on your ISP."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "3-Day Warranty",
+      "paragraphs": [
+        "Covers login and key validity for the full 72 hours if access drops on the supplier's side. Don't change the account email, password or security settings. Doing so voids the warranty."
+      ]
+    }
+  ],
+  "faq_heading": "3-Day Pass FAQ",
+  "faqs": [
+    {
+      "q": "How much is this ExpressVPN plan?",
+      "a": "Rs. 300 at AI Digital Tools for 3 days, with a 3-day warranty."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No. The account is shared provisioned access, and any credential change voids the warranty."
+    },
+    {
+      "q": "Which server is fastest from Pakistan?",
+      "a": "Usually Singapore, UAE, UK or Germany, depending on your ISP."
+    },
+    {
+      "q": "Is this a good way to test ExpressVPN?",
+      "a": "Yes. Three days is enough to check speeds on your own ISP before buying a longer plan."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "expressvpn 3 days price",
+      "expressvpn short plan pakistan"
+    ],
+    "Compare": [
+      "expressvpn 3 days vs 1 month",
+      "expressvpn trial alternative"
+    ],
+    "How-to": [
+      "expressvpn activation key how to use",
+      "fastest expressvpn server pakistan"
+    ],
+    "Local / Roman Urdu": [
+      "expressvpn 3 din",
+      "vpn sasta pakistan"
+    ]
+  },
+  "entities": [
+    "ExpressVPN",
+    "VPN",
+    "activation key",
+    "Pakistan",
+    "PKR"
+  ],
+  "images": [
+    {
+      "file": "expressvpn-72-hour-pass-activation-key.webp",
+      "alt": "ExpressVPN – 3-Day Pass (PC, Android & iOS + Key), Rs 300"
+    }
+  ],
+  "share": {
+    "title": "ExpressVPN 72 hours – Rs. 300",
+    "description": "Login + activation key, PC and mobile.",
+    "type": "product"
+  },
+  "schema_description": "72-hour ExpressVPN pass on a ready provisioned account with activation key and a 3-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Testing a VPN on Your Pakistani ISP",
+    "VPN Checklist for Travelling Abroad",
+    "Activation Key vs Login: Which to Use"
+  ],
+  "howto": {
+    "name": "Start Your 72 Hours",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get email, password and key on WhatsApp."
+      },
+      {
+        "name": "Connect",
+        "text": "Pick a nearby server and connect."
+      }
+    ]
+  }
+}

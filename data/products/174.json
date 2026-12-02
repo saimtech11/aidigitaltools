@@ -1,0 +1,162 @@
+{
+  "id": 174,
+  "name": "PureVPN Random Tier – 500 to 1,000 Days",
+  "brand": "PureVPN",
+  "brand_owner": "",
+  "group": "purevpn",
+  "category": "vpn-security",
+  "hub_name": "PureVPN",
+  "hub_slug": "purevpn",
+  "price_pkr": 4000,
+  "availability": "InStock",
+  "sku": "PURE-RND-4000",
+  "slug": "purevpn-random-500-1000-days",
+  "seo_title": "PureVPN 500–1,000 Days – Rs. 4,000 | Longest Horizon",
+  "meta_description": "PureVPN with 500 to 1,000 days remaining (about 1.4 to 2.7 years) on a random tier, from one payment. No-OTP app login, 100-day warranty. Rs. 4,000.",
+  "h1": "Up to Nearly Three Years of PureVPN in One Payment",
+  "subheadline": "A ready app login with 500 to 1,000 days remaining on a random Standard, Plus or Max tier.",
+  "one_line_answer": "The PureVPN random-tier login costs Rs. 4,000 at AI Digital Tools. It has 500 to 1,000 days of remaining validity on a randomly allocated Standard, Plus or Max tier, signs in through the PureVPN app with no OTP, and has a 100 days warranty from purchase.",
+  "spec": {
+    "Price": "Rs. 4,000",
+    "Duration": "Random 500 to 1,000 days remaining",
+    "Warranty": "100 days from purchase",
+    "Type": "Ready app login (no OTP), random tier",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "How the Lucky Dip Works",
+      "paragraphs": [
+        "Our longest PureVPN option: at least 500 days, up to 1,000. For someone who wants to set up a VPN once and not think about renewals for a long time."
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Read Before Buying",
+      "intro": "",
+      "items": [
+        {
+          "myth": "The warranty lasts as long as the account.",
+          "fact": "The warranty is 100 days from purchase, even if your account has longer left."
+        },
+        {
+          "myth": "Tier affects the core VPN.",
+          "fact": "Every tier includes full core VPN access. Tiers differ in extras."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Sign In",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 4,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get email and password.",
+          "what": ""
+        },
+        {
+          "when": "App only — Sign in through the PureVPN app.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "PureVPN app login only, with no web billing portal edits.",
+        "Never change the email, password or billing settings."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "PureVPN Random FAQ",
+  "faqs": [
+    {
+      "q": "How much is PureVPN with 500 to 1,000 days?",
+      "a": "Rs. 4,000 at AI Digital Tools with a 100 days warranty."
+    },
+    {
+      "q": "Can I choose the exact days or tier?",
+      "a": "No. Both are allocated randomly per batch."
+    },
+    {
+      "q": "Do I need an OTP?",
+      "a": "No. Sign in directly in the app."
+    },
+    {
+      "q": "Is the whole period covered by warranty?",
+      "a": "No, the warranty is 100 days from purchase."
+    },
+    {
+      "q": "PureVPN lambi muddat?",
+      "a": "Rs. 4,000 mein 500 to 1,000 din, tier random."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "purevpn long term price",
+      "purevpn 1 year pakistan"
+    ],
+    "Compare": [
+      "purevpn random vs monthly",
+      "long term vpn deal"
+    ],
+    "How-to": [
+      "purevpn app login",
+      "purevpn tiers explained"
+    ],
+    "Local / Roman Urdu": [
+      "purevpn saal ka",
+      "vpn lambi muddat"
+    ]
+  },
+  "entities": [
+    "PureVPN",
+    "VPN",
+    "long-term plan",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "purevpn-random-500-1000-days.webp",
+      "alt": "PureVPN Random Tier – 500 to 1,000 Days, Rs 4,000"
+    }
+  ],
+  "share": {
+    "title": "PureVPN 500 to 1,000 days – Rs. 4,000",
+    "description": "Random tier, no OTP.",
+    "type": "product"
+  },
+  "schema_description": "PureVPN app login with 500 to 1,000 days remaining on a random tier, 100 days warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "How Random-Tier VPN Deals Work",
+    "PureVPN Standard vs Plus vs Max",
+    "Long-Term VPN: Pay Once or Monthly?"
+  ],
+  "howto": {
+    "name": "Sign In",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 4,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get email and password."
+      },
+      {
+        "name": "App only",
+        "text": "Sign in through the PureVPN app."
+      }
+    ]
+  }
+}

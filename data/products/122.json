@@ -1,0 +1,171 @@
+{
+  "id": 122,
+  "name": "iQIYI Premium VIP – 3 Months (1-Device Slot)",
+  "brand": "iQIYI",
+  "brand_owner": "iQIYI, Inc",
+  "group": "iqiyi",
+  "category": "streaming-entertainment",
+  "hub_name": "iQIYI",
+  "hub_slug": "iqiyi",
+  "price_pkr": 1500,
+  "availability": "InStock",
+  "sku": "IQIYI-VIP-3M",
+  "slug": "iqiyi-premium-vip-c-drama-3-months",
+  "seo_title": "iQIYI Premium VIP 3 Months – Rs. 1,500 | C-Dramas in 4K",
+  "meta_description": "Three months of iQIYI Premium VIP: early episodes of C-dramas and K-dramas, donghua and Originals in 4K with Dolby Vision. 1-device slot. Rs. 1,500.",
+  "h1": "First in Line for Every New C-Drama Episode",
+  "subheadline": "iQIYI VIP members watch new episodes early, without pre-roll ads, in up to 4K.",
+  "one_line_answer": "iQIYI Premium VIP for 3 months costs Rs. 1,500 at AI Digital Tools, about Rs. 500 a month. It's a preloaded VIP slot for 1 simultaneous screen with early episode access, 4K, Dolby Vision and Atmos on supported titles, and a 3-month package warranty.",
+  "spec": {
+    "Price": "Rs. 1,500 (≈ Rs. 500 a month)",
+    "Duration": "3 months",
+    "Warranty": "3 months",
+    "Type": "Preloaded VIP slot (1 screen at a time)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Spoilers Travel Fast in Fan Groups",
+      "paragraphs": [
+        "C-drama fan groups light up the moment a new episode drops in China. Free viewers wait. VIP members watch early, so you're part of the discussion instead of avoiding it."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "VIP Perks",
+      "intro": "",
+      "items": [
+        {
+          "label": "Early episodes",
+          "text": "of trending C-dramas and K-dramas."
+        },
+        {
+          "label": "4K, Dolby Vision and Atmos",
+          "text": "on supported titles."
+        },
+        {
+          "label": "No pre-roll ads",
+          "text": "and offline downloads on mobile."
+        },
+        {
+          "label": "Donghua and variety shows",
+          "text": "plus iQIYI Originals."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Start Watching",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your VIP slot login.",
+          "what": ""
+        },
+        {
+          "when": "Watch — Use the iQIYI app on TV, phone or web.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "1 device at a time.",
+        "Don't change the email, password or profile settings. Doing so voids the warranty."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "iQIYI VIP FAQ",
+  "faqs": [
+    {
+      "q": "How much is iQIYI VIP for 3 months in Pakistan?",
+      "a": "Rs. 1,500 at AI Digital Tools on a 1-screen VIP slot."
+    },
+    {
+      "q": "Do I get early episodes?",
+      "a": "Yes. VIP includes early episode access where iQIYI offers it."
+    },
+    {
+      "q": "Can I watch on two devices?",
+      "a": "No. One device at a time."
+    },
+    {
+      "q": "Is 4K available?",
+      "a": "Yes, on supported titles and devices."
+    },
+    {
+      "q": "C-drama kahan dekhein?",
+      "a": "iQIYI VIP Rs. 1,500 mein 3 mahine, naye episode pehle."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "iqiyi vip price pakistan",
+      "iqiyi premium 3 months"
+    ],
+    "Compare": [
+      "iqiyi vs viki",
+      "iqiyi vs wetv"
+    ],
+    "How-to": [
+      "iqiyi early access episodes",
+      "watch c drama with subtitles"
+    ],
+    "Local / Roman Urdu": [
+      "iqiyi vip sasta",
+      "c drama app"
+    ]
+  },
+  "entities": [
+    "iQIYI",
+    "C-drama",
+    "K-drama",
+    "donghua",
+    "Dolby Vision"
+  ],
+  "images": [
+    {
+      "file": "iqiyi-premium-vip-c-drama-3-months.webp",
+      "alt": "iQIYI Premium VIP – 3 Months (1-Device Slot), Rs 1,500"
+    }
+  ],
+  "share": {
+    "title": "iQIYI VIP 3M – Rs. 1,500",
+    "description": "Early C-drama episodes in 4K.",
+    "type": "product"
+  },
+  "schema_description": "Three-month iQIYI Premium VIP slot for 1 simultaneous screen with a 3-month package warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Best C-Dramas to Start With",
+    "iQIYI vs WeTV vs Viki",
+    "Watching Donghua Legally"
+  ],
+  "howto": {
+    "name": "Start Watching",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,500 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your VIP slot login."
+      },
+      {
+        "name": "Watch",
+        "text": "Use the iQIYI app on TV, phone or web."
+      }
+    ]
+  }
+}

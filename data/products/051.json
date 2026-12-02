@@ -1,0 +1,199 @@
+{
+  "id": 51,
+  "name": "CURSOR PRO POOL – 400 REQUESTS/DAY, 1 DAY",
+  "brand": "Cursor",
+  "brand_owner": "",
+  "group": "cursor",
+  "category": "developer-tools",
+  "hub_name": "Cursor",
+  "hub_slug": "cursor",
+  "price_pkr": null,
+  "availability": "MadeToOrder",
+  "sku": "AIDT-051",
+  "slug": "cursor-pro-pool-24-hour-trial",
+  "seo_title": "Cursor Pro for 24 Hours – 400 Requests | Try It First",
+  "meta_description": "Try Cursor Pro AI coding for one day through a pool login in your IDE: 200 requests up front plus 200 more at 7 PM. Self-setup. Quote on WhatsApp.",
+  "h1": "One Day to Find Out If Cursor Pro Fits Your Workflow",
+  "subheadline": "A low-risk 24-hour test of AI coding inside your editor before you commit to a week or month.",
+  "one_line_answer": "This Cursor Pro plan from AI Digital Tools gives up to 400 requests a day (200 at start + 200 at the 7 PM refresh) for 24 hours through a Cursor Pool login inside a supported IDE extension. It's a self-setup product with a 1 day warranty on access, and the price is quoted on WhatsApp.",
+  "spec": {
+    "Price": "Live PKR quote on WhatsApp",
+    "Duration": "24 hours",
+    "Warranty": "1 day (access) · no refund for setup issues",
+    "Type": "Cursor Pool login via IDE extension · up to 400/day · self-setup",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Test Before You Commit",
+      "paragraphs": [
+        "Every developer has an opinion on AI coding tools until they try one on their own codebase. This pass gives you a day to see whether Cursor Pro's completions, chat and multi-file edits actually speed you up, and whether the extension setup works on your machine."
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "How the 400 Requests Arrive",
+      "intro": "",
+      "note": "",
+      "head": [
+        "Time",
+        "Requests"
+      ],
+      "rows": [
+        [
+          "On activation",
+          "200"
+        ],
+        [
+          "7 PM refresh",
+          "+200"
+        ],
+        [
+          "Day total",
+          "Up to 400"
+        ]
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "⚠️ Self-Setup Product: Read Before Paying",
+      "intro": "",
+      "items": [
+        "You install and configure the IDE extension yourself using the private guide and error-code file.",
+        "No live installation support is provided.",
+        "No refunds or exchanges if you can't configure or use the extension, so make sure you're comfortable with IDE extensions first."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Quote to First Completion",
+      "intro": "",
+      "items": [
+        {
+          "when": "Quote — Ask on WhatsApp for today's PKR price.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Install — Follow the private setup file to add the extension and sign in to the Cursor Pool.",
+          "what": ""
+        },
+        {
+          "when": "Code — Start using requests. Keep the error-code guide handy.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "Active Cursor Pool access is covered for 1 day. Setup difficulties on your side aren't covered, because this is a technical self-setup product."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Requests reset daily (200 + 200 at 7 PM) and don't stack across days.",
+        "Commit and push your code to Git regularly."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Cursor Pool FAQ",
+  "faqs": [
+    {
+      "q": "How much is this Cursor Pro plan?",
+      "a": "AI Digital Tools quotes the PKR price live on WhatsApp. It includes up to 400 requests a day (200 at start + 200 at the 7 PM refresh) for 24 hours."
+    },
+    {
+      "q": "Do you help install the extension?",
+      "a": "No live installation support is provided. You get a detailed private setup guide and an error-code troubleshooting file."
+    },
+    {
+      "q": "Can I get a refund if I can't set it up?",
+      "a": "No. Refunds and exchanges don't apply to setup difficulties, so check you're comfortable with IDE extensions before ordering."
+    },
+    {
+      "q": "Is this an official Cursor subscription?",
+      "a": "No. It's access through a Cursor Pool login via a supported IDE extension."
+    },
+    {
+      "q": "Cursor Pro ek din test karna hai?",
+      "a": "24 ghante ka pass, 200 requests shuru mein aur 200 shaam 7 baje. Setup khud karna hoga. Price WhatsApp par."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "cursor pro price pakistan",
+      "cursor pro 400 requests"
+    ],
+    "Compare": [
+      "cursor vs github copilot",
+      "cursor daily vs monthly requests"
+    ],
+    "How-to": [
+      "cursor extension setup",
+      "ai coding in vs code"
+    ],
+    "Local / Roman Urdu": [
+      "cursor pro kaise lein",
+      "cursor ai sasta"
+    ]
+  },
+  "entities": [
+    "Cursor",
+    "Cursor Pro",
+    "AI coding",
+    "IDE extension",
+    "VS Code",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "cursor-pro-pool-24-hour-trial.webp",
+      "alt": "Cursor Pro 400 requests per day for 24 hours"
+    }
+  ],
+  "share": {
+    "title": "One Day to Find Out If Cursor Pro Fits Your Workflow",
+    "description": "Cursor Pro, up to 400 requests a day (200 at start + 200 at the 7 PM refresh). Self-setup. Quote on WhatsApp.",
+    "type": "product"
+  },
+  "schema_description": "Cursor Pool access via IDE extension with up to 400 requests a day (200 at start + 200 at the 7 PM refresh) for 24 hours, self-setup, 1 day access warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Getting the Most from 400 Cursor Requests",
+    "Cursor Extension Setup: Common Errors and Fixes",
+    "AI Pair-Programming Habits That Save Requests"
+  ],
+  "howto": {
+    "name": "Quote to First Completion",
+    "steps": [
+      {
+        "name": "Quote",
+        "text": "Ask on WhatsApp for today's PKR price."
+      },
+      {
+        "name": "Pay",
+        "text": "Transfer by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Install",
+        "text": "Follow the private setup file to add the extension and sign in to the Cursor Pool."
+      },
+      {
+        "name": "Code",
+        "text": "Start using requests. Keep the error-code guide handy."
+      }
+    ]
+  }
+}

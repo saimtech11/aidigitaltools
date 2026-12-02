@@ -1,0 +1,201 @@
+{
+  "id": 6,
+  "name": "Autodesk All Apps (68 Applications) – 1 Year",
+  "brand": "Autodesk",
+  "brand_owner": "Autodesk, Inc",
+  "group": "autodesk",
+  "category": "design-editing",
+  "hub_name": "Autodesk",
+  "hub_slug": "autodesk",
+  "price_pkr": 1200,
+  "availability": "InStock",
+  "sku": "ADSK-ALL-12M",
+  "slug": "autodesk-68-apps-yearly-account",
+  "seo_title": "Autodesk All 68 Apps for 1 Year – Rs. 1,200 | AutoCAD, Revit",
+  "meta_description": "AutoCAD, Revit, 3ds Max, Maya, Fusion, Civil 3D and 62 more Autodesk apps for a full year on your own pre-activated account. Rs. 1,200, 1-year warranty.",
+  "h1": "68 Autodesk Apps, 365 Days, Rs. 1,200",
+  "subheadline": "From your first AutoCAD floor plan to a final-year Revit model: the whole Autodesk toolbox for engineering and architecture students and professionals.",
+  "one_line_answer": "Autodesk All Apps for 1 year costs Rs. 1,200 at AI Digital Tools. It is a dedicated pre-activated account with 68 Autodesk applications, including AutoCAD, Revit, Civil 3D, Inventor, Fusion, 3ds Max and Maya. You set your own password, and a 1-year warranty is included.",
+  "spec": {
+    "Price": "Rs. 1,200 (about Rs. 100 a month)",
+    "Duration": "1 year",
+    "Warranty": "1 year",
+    "Type": "Dedicated pre-activated account · you set the password",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The Lab Computer Shouldn't Be Your Only Option",
+      "paragraphs": [
+        "Every civil, mechanical and architecture student in Pakistan knows the routine: queue for the university lab, pray the licence works, and save your DWG to a USB before someone restarts the PC. Working from home means a heavy price tag or a cracked install that crashes the night before submission. This account puts all 68 Autodesk applications on your own machine for a full year, for roughly what a single textbook costs."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Pick Your Discipline, Find Your Tools",
+      "intro": "",
+      "items": [
+        {
+          "label": "Architecture & BIM",
+          "text": "Revit, AutoCAD Architecture, Navisworks Manage, InfraWorks."
+        },
+        {
+          "label": "Civil & structural",
+          "text": "AutoCAD Civil 3D, Robot Structural Analysis Professional, Advance Steel."
+        },
+        {
+          "label": "Mechanical & electrical",
+          "text": "Inventor, Fusion, AutoCAD Mechanical, AutoCAD Electrical, AutoCAD MEP."
+        },
+        {
+          "label": "3D, animation & VFX",
+          "text": "3ds Max, Maya, Arnold, MotionBuilder, Flame, VRED Professional."
+        },
+        {
+          "label": "Plus",
+          "text": "AutoCAD for Mac and Web, ReCap Pro, Tinkercad, Moldflow, CFD Ultimate and more."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "From Payment to First Drawing",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Sign in — Follow the private verification-code steps we send, then set your own password right away.",
+          "what": ""
+        },
+        {
+          "when": "Download — Install apps from Autodesk's software portal. If one doesn't appear, open the welcome email and click 'Get Software'.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "A Warranty That Lasts as Long as the Plan",
+      "paragraphs": [
+        "Your 1-year warranty covers active account access and All Apps licence status for 12 months. If access drops because of a supplier-side issue, send a screenshot on WhatsApp. Changing the linked email or breaking Autodesk's account terms can void cover."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Golden Rules",
+      "intro": "",
+      "items": [
+        "Set your own password immediately after first sign-in.",
+        "Never change the linked email address.",
+        "Install only from Autodesk's own portal.",
+        "Keep local copies of DWG, RVT and 3D files on your PC or an external drive."
+      ],
+      "note": ""
+    },
+    {
+      "type": "fit",
+      "heading": "Who Should Grab It",
+      "intro": "",
+      "yes": [
+        "Engineering and architecture students from first year to FYP",
+        "Freelance drafters taking AutoCAD gigs",
+        "3D artists who want Maya and 3ds Max in one place"
+      ],
+      "no": [
+        "You need a corporate licence billed to your company for audit purposes"
+      ]
+    }
+  ],
+  "faq_heading": "Autodesk Questions from Students and Drafters",
+  "faqs": [
+    {
+      "q": "How much does Autodesk All Apps cost for a year in Pakistan?",
+      "a": "Rs. 1,200 at AI Digital Tools for a dedicated pre-activated account with 68 Autodesk apps and a 1-year warranty."
+    },
+    {
+      "q": "Are AutoCAD and Revit both included?",
+      "a": "Yes. AutoCAD, Revit, Civil 3D, Inventor, Fusion, 3ds Max, Maya and 60+ more are part of the 68-app bundle."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "Yes, and you should set your own straight after first sign-in. Don't change the linked email address."
+    },
+    {
+      "q": "An app isn't showing in my portal. What now?",
+      "a": "Open the Autodesk welcome email and click 'Get Software', or message WhatsApp for help."
+    },
+    {
+      "q": "AutoCAD aur Revit saal bhar ke liye kaise lein?",
+      "a": "Rs. 1,200 bhejein, receipt WhatsApp karein, phir verification code se login karke apna password set karein. Email kabhi na badlein. Saal bhar ki warranty hai."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "autodesk all apps price pakistan",
+      "autocad 1 year buy pakistan"
+    ],
+    "Compare": [
+      "autodesk student vs paid licence",
+      "revit vs autocad which to learn"
+    ],
+    "How-to": [
+      "how to install autocad from autodesk portal",
+      "autocad without credit card pakistan"
+    ],
+    "Local / Roman Urdu": [
+      "autocad kaise lein",
+      "revit sasta pakistan"
+    ]
+  },
+  "entities": [
+    "Autodesk",
+    "AutoCAD",
+    "Revit",
+    "Civil 3D",
+    "Inventor",
+    "Fusion",
+    "3ds Max",
+    "Maya",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "autodesk-68-apps-yearly-account.webp",
+      "alt": "Autodesk All Apps with AutoCAD and Revit for 1 year, Rs 1,200"
+    }
+  ],
+  "share": {
+    "title": "68 Autodesk apps for a year – Rs. 1,200",
+    "description": "AutoCAD, Revit, Civil 3D, Maya and more on your own account. 1-year warranty.",
+    "type": "product"
+  },
+  "schema_description": "Dedicated pre-activated Autodesk account with 68 applications including AutoCAD, Revit, Inventor and 3ds Max for one year, with a 1-year warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Which Autodesk Software Should Civil, Mechanical and Architecture Students Learn First?",
+    "Your FYP Toolkit: Revit, Navisworks and Civil 3D Explained",
+    "Starting AutoCAD Drafting Gigs on Fiverr from Pakistan"
+  ],
+  "howto": {
+    "name": "From Payment to First Drawing",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 1,200 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Sign in",
+        "text": "Follow the private verification-code steps we send, then set your own password right away."
+      },
+      {
+        "name": "Download",
+        "text": "Install apps from Autodesk's software portal. If one doesn't appear, open the welcome email and click 'Get Software'."
+      }
+    ]
+  }
+}

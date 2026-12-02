@@ -1,0 +1,163 @@
+{
+  "id": 225,
+  "name": "Crunchyroll Fan Premium – 1-Month Activation Link",
+  "brand": "Crunchyroll",
+  "brand_owner": "",
+  "group": "crunchyroll",
+  "category": "streaming-entertainment",
+  "hub_name": "Crunchyroll",
+  "hub_slug": "crunchyroll",
+  "price_pkr": 850,
+  "availability": "InStock",
+  "sku": "CR-FAN-1M",
+  "slug": "crunchyroll-fan-premium-1-month-link",
+  "seo_title": "Crunchyroll Fan 1 Month – Rs. 850 | Ad-Free Anime Link",
+  "meta_description": "A non-expiring 1-month Crunchyroll Fan Premium link for your own new or eligible account: ad-free HD anime and simulcasts. Own card for the $0 check. Rs. 850.",
+  "h1": "Ad-Free Anime, Simulcast the Week It Airs",
+  "subheadline": "A self-activation link for your own account that doesn't expire until you redeem it.",
+  "one_line_answer": "The Crunchyroll Fan Premium link costs Rs. 850 at AI Digital Tools. It's a non-expiring self-activation link for 1 month on your own new or eligible Crunchyroll account, with no password shared. You attach your own card for a $0 check. There's a 1-month package warranty and a 24-hour link warranty, excluding card declines and redeemed links.",
+  "spec": {
+    "Price": "Rs. 850",
+    "Duration": "1 month (link doesn't expire unused)",
+    "Warranty": "1-month package + 24-hour link (excludes card declines)",
+    "Type": "Self-activation link on your own account (own card for $0 check)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Simulcasts Without the Ad Breaks",
+      "paragraphs": [
+        "New episodes land on Crunchyroll an hour after Japan. Fan Premium removes ads and unlocks the full HD catalogue. Redeem the link whenever your season starts, because it doesn't expire."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Eligibility",
+      "intro": "**Works if**",
+      "items": [
+        "✅ Your account has never had Premium or a trial (or you create a new one)",
+        "✅ You have a card matching your account country",
+        "❌ Your account used Premium or a trial before"
+      ],
+      "note": "**May be rejected if**"
+    },
+    {
+      "type": "timeline",
+      "heading": "Redeem",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 850 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Open link — Sign in to your Crunchyroll account.",
+          "what": ""
+        },
+        {
+          "when": "$0 check — Attach your card.",
+          "what": ""
+        },
+        {
+          "when": "Cancel renewal — Turn off auto-renewal.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warranty",
+      "paragraphs": [
+        "1-month package warranty and 24-hour link warranty. Declined cards and previously redeemed links aren't covered."
+      ]
+    }
+  ],
+  "faq_heading": "Crunchyroll FAQ",
+  "faqs": [
+    {
+      "q": "How much is Crunchyroll Premium in Pakistan?",
+      "a": "Rs. 850 for a 1-month Fan link at AI Digital Tools."
+    },
+    {
+      "q": "Does the link expire?",
+      "a": "Not until it's redeemed."
+    },
+    {
+      "q": "Do I need a card?",
+      "a": "Yes, for the $0 check."
+    },
+    {
+      "q": "My account had a trial before. What now?",
+      "a": "Create a new Crunchyroll account."
+    },
+    {
+      "q": "Crunchyroll sasta?",
+      "a": "Rs. 850 ka link, apna card lagana hoga."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "crunchyroll premium price pakistan",
+      "crunchyroll fan"
+    ],
+    "Compare": [
+      "crunchyroll fan vs mega fan",
+      "crunchyroll vs netflix anime"
+    ],
+    "How-to": [
+      "crunchyroll simulcast schedule",
+      "cancel crunchyroll renewal"
+    ],
+    "Local / Roman Urdu": [
+      "anime app sasta",
+      "crunchyroll kaise lein"
+    ]
+  },
+  "entities": [
+    "Crunchyroll",
+    "anime",
+    "simulcast",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "crunchyroll-fan-premium-1-month-link.webp",
+      "alt": "Crunchyroll Fan Premium – 1-Month Activation Link, Rs 850"
+    }
+  ],
+  "share": {
+    "title": "Crunchyroll Fan – Rs. 850",
+    "description": "Ad-free anime, your account.",
+    "type": "product"
+  },
+  "schema_description": "Non-expiring 1-month Crunchyroll Fan Premium activation link for eligible accounts.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "This Season's Must-Watch Anime",
+    "Crunchyroll Fan vs Mega Fan",
+    "Watching Anime Legally in Pakistan"
+  ],
+  "howto": {
+    "name": "Redeem",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 850 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Open link",
+        "text": "Sign in to your Crunchyroll account."
+      },
+      {
+        "name": "$0 check",
+        "text": "Attach your card."
+      },
+      {
+        "name": "Cancel renewal",
+        "text": "Turn off auto-renewal."
+      }
+    ]
+  }
+}

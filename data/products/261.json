@@ -1,0 +1,163 @@
+{
+  "id": 261,
+  "name": "Chaupal – 1 Month",
+  "brand": "Chaupal",
+  "brand_owner": "",
+  "group": "chaupal",
+  "category": "streaming-entertainment",
+  "hub_name": "Chaupal",
+  "hub_slug": "chaupal",
+  "price_pkr": 750,
+  "availability": "InStock",
+  "sku": "CHAUPAL-1M",
+  "slug": "chaupal-1-month-punjabi-cinema",
+  "seo_title": "Chaupal 1 Month – Rs. 750 | Punjabi Films & Web Series",
+  "meta_description": "A month of Chaupal: Punjabi cinema, comedy hits, thrillers and web series in HD, starring Gippy Grewal, Diljit Dosanjh and Ammy Virk. Rs. 750.",
+  "h1": "Punjabi Cinema in HD, All Month",
+  "subheadline": "30 days of Chaupal, paid in PKR, with replacement support.",
+  "one_line_answer": "Chaupal for 1 month costs Rs. 750 at AI Digital Tools. It's a streaming account for 30 days, with profile, device and VPN requirements confirmed on WhatsApp, and replacement support for the full month.",
+  "spec": {
+    "Price": "Rs. 750",
+    "Duration": "1 month (30 days)",
+    "Warranty": "Replacement support for the full term",
+    "Type": "Streaming account (profile/device/VPN rules confirmed on WhatsApp)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Made for Punjabi Movie Lovers",
+      "paragraphs": [
+        "New Punjabi films take ages to reach YouTube, often in poor quality. Chaupal streams them in HD alongside exclusive Punjabi web series, which suits a big audience on both sides of the border."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Before You Order",
+      "intro": "",
+      "items": [
+        "Confirm whether a VPN is needed for specific regional titles on your ISP.",
+        "Ask about profile and simultaneous-device rules."
+      ],
+      "note": ""
+    },
+    {
+      "type": "timeline",
+      "heading": "Get Started",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 750 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Confirm details — Check device, VPN or login rules on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Receive — Get your access and start.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Replacement Support",
+      "paragraphs": [
+        "Replacement support for the whole term: if the account has an issue, it's replaced. Keep your WhatsApp receipt."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "Don't change the email, password or subscription settings.",
+        "Follow the profile and device rules shared at delivery."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Chaupal FAQ",
+  "faqs": [
+    {
+      "q": "How much is Chaupal for a month?",
+      "a": "Rs. 750 at AI Digital Tools."
+    },
+    {
+      "q": "Do I need a VPN?",
+      "a": "Confirm whether a VPN is needed for specific regional titles on your ISP."
+    },
+    {
+      "q": "What if the account stops working?",
+      "a": "It's replaced during your month."
+    },
+    {
+      "q": "Can I change the password?",
+      "a": "No."
+    },
+    {
+      "q": "Punjabi movies kahan dekhein?",
+      "a": "Chaupal Rs. 750 mahina, PKR mein."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "chaupal price pakistan",
+      "chaupal subscription"
+    ],
+    "Compare": [
+      "chaupal vs pitaara",
+      "best punjabi movie app"
+    ],
+    "How-to": [
+      "chaupal vpn setup",
+      "streaming in pakistan guide"
+    ],
+    "Local / Roman Urdu": [
+      "chaupal sasta",
+      "streaming app pakistan"
+    ]
+  },
+  "entities": [
+    "Chaupal",
+    "streaming",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "chaupal-1-month-punjabi-cinema.webp",
+      "alt": "Chaupal – 1 Month, Rs 750"
+    }
+  ],
+  "share": {
+    "title": "Chaupal – Rs. 750",
+    "description": "1 month, replacement support.",
+    "type": "product"
+  },
+  "schema_description": "One-month Chaupal streaming account with replacement support.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "What to Watch on Chaupal",
+    "Streaming Geo-Restricted Services From Pakistan",
+    "Which Streaming Service Is Worth It?"
+  ],
+  "howto": {
+    "name": "Get Started",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 750 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Confirm details",
+        "text": "Check device, VPN or login rules on WhatsApp."
+      },
+      {
+        "name": "Receive",
+        "text": "Get your access and start."
+      }
+    ]
+  }
+}

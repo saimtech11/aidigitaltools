@@ -1,0 +1,186 @@
+{
+  "id": 151,
+  "name": "MiniMax M Plan Explore – 1 Month",
+  "brand": "MiniMax",
+  "brand_owner": "",
+  "group": "minimax",
+  "category": "ai-productivity",
+  "hub_name": "MiniMax",
+  "hub_slug": "minimax",
+  "price_pkr": 11000,
+  "availability": "InStock",
+  "sku": "MMX-EXPLORE-1M",
+  "slug": "minimax-m-plan-explore-coding-agent",
+  "seo_title": "MiniMax M Plan Explore 1 Month – Rs. 11,000 | 3x Quota",
+  "meta_description": "MiniMax Explore: 3x the Go plan quota, M3.1-Flash with 1M context, MiniMax Code and an API key for Claude Code, Cursor and Codex. Rs. 11,000, 20-day warranty.",
+  "h1": "MiniMax as Your Daily Coding Engine",
+  "subheadline": "Three times the base quota, a 1M-context model and an API key that plugs into your IDE agents.",
+  "one_line_answer": "MiniMax M Plan Explore for 1 month costs Rs. 11,000 at AI Digital Tools. It gives 3x the Go plan's rolling 5-hour and weekly quota, MiniMax M3.1-Flash with 1M context, MiniMax Code and an agent API key for tools like Claude Code, Cursor, Codex and OpenCode, with a 20-day warranty. The delivery format is confirmed on WhatsApp.",
+  "spec": {
+    "Price": "Rs. 11,000",
+    "Duration": "1 month (rolling 5-hour + weekly windows)",
+    "Warranty": "20 days",
+    "Type": "Active Explore subscription (format confirmed on WhatsApp)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "A Coding Plan That Works Inside Your Tools",
+      "paragraphs": [
+        "Many developers already live in Claude Code or Cursor. Explore includes an API key that plugs MiniMax's models straight into those agents, so you can use them in the workflow you already have."
+      ]
+    },
+    {
+      "type": "labeled",
+      "heading": "Explore Includes",
+      "intro": "",
+      "items": [
+        {
+          "label": "3x quota",
+          "text": "over the Go plan."
+        },
+        {
+          "label": "M3.1-Flash",
+          "text": "with a 1M-token context."
+        },
+        {
+          "label": "MiniMax Code",
+          "text": "on web, desktop, terminal and mobile."
+        },
+        {
+          "label": "Agent API key",
+          "text": "for Claude Code, Cursor, Codex and OpenCode."
+        }
+      ]
+    },
+    {
+      "type": "myths",
+      "heading": "Quota Facts",
+      "intro": "",
+      "items": [
+        {
+          "myth": "Unused quota rolls over.",
+          "fact": "Unused 5-hour and weekly window capacity doesn't roll over."
+        },
+        {
+          "myth": "Video is separate.",
+          "fact": "H3 video renders count toward your weekly quota."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "heading": "Get Started",
+      "intro": "",
+      "items": [
+        {
+          "when": "Pay — Send Rs. 11,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Confirm format — Ask support how this batch is delivered.",
+          "what": ""
+        },
+        {
+          "when": "Connect — Add your API key to your IDE agent.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Rules",
+      "intro": "",
+      "items": [
+        "For individual interactive use, not bulk scraping.",
+        "Download H3 videos and images."
+      ],
+      "note": ""
+    }
+  ],
+  "faq_heading": "Explore Plan FAQ",
+  "faqs": [
+    {
+      "q": "How much is MiniMax Explore?",
+      "a": "Rs. 11,000 a month at AI Digital Tools with a 20-day warranty."
+    },
+    {
+      "q": "Can I use it in Cursor or Claude Code?",
+      "a": "Yes. The plan includes an agent API key for those tools."
+    },
+    {
+      "q": "How does the quota work?",
+      "a": "Rolling 5-hour and weekly windows, with no rollover."
+    },
+    {
+      "q": "Does video count?",
+      "a": "Yes. H3 video renders count toward the weekly quota."
+    },
+    {
+      "q": "MiniMax coding plan kaisa hai?",
+      "a": "Rs. 11,000 mahina, Cursor aur Claude Code mein key laga sakte hain."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "minimax plan price pakistan",
+      "minimax explore"
+    ],
+    "Compare": [
+      "minimax vs claude code",
+      "minimax m3 vs deepseek"
+    ],
+    "How-to": [
+      "minimax api key cursor",
+      "minimax code terminal"
+    ],
+    "Local / Roman Urdu": [
+      "minimax coding plan",
+      "minimax kya hai"
+    ]
+  },
+  "entities": [
+    "MiniMax",
+    "MiniMax Code",
+    "M3.1-Flash",
+    "Cursor",
+    "Claude Code"
+  ],
+  "images": [
+    {
+      "file": "minimax-m-plan-explore-coding-agent.webp",
+      "alt": "MiniMax M Plan Explore – 1 Month, Rs 11,000"
+    }
+  ],
+  "share": {
+    "title": "MiniMax Explore – Rs. 11,000",
+    "description": "3x quota, 1M context, IDE key.",
+    "type": "product"
+  },
+  "schema_description": "One-month MiniMax M Plan Explore subscription with 3x quota and agent API key, 20-day warranty.",
+  "last_updated": "2026-11-30",
+  "blog_ideas": [
+    "Using Alternative Models in Claude Code",
+    "Rolling Quota Windows Explained",
+    "MiniMax M3.1 for Long-Context Coding"
+  ],
+  "howto": {
+    "name": "Get Started",
+    "steps": [
+      {
+        "name": "Pay",
+        "text": "Send Rs. 11,000 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt on WhatsApp."
+      },
+      {
+        "name": "Confirm format",
+        "text": "Ask support how this batch is delivered."
+      },
+      {
+        "name": "Connect",
+        "text": "Add your API key to your IDE agent."
+      }
+    ]
+  }
+}
