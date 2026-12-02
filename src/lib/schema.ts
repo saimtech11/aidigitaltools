@@ -1,6 +1,6 @@
 import { SITE } from '../config/site';
 import { categoryOf } from '../config/categories';
-import type { Product } from '../content.config';
+import type { Product } from './content';
 import { buildDateISO, formatPKR } from './format';
 import { productPath } from './catalog';
 

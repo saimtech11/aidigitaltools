@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const root = process.cwd();
-const dist = path.join(root, 'dist');
+const dist = path.join(root, 'out');
 const SITE_URL = (process.env.SITE_URL || 'https://aidigitaltools.pk').replace(/\/+$/, '');
 const today = new Date().toISOString().slice(0, 10);
 
@@ -82,7 +82,7 @@ const headers = `/*
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://www.googletagmanager.com https://www.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://*.clarity.ms; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
   Cache-Control: public, max-age=0, must-revalidate
 
-/_astro/*
+/_next/static/*
   Cache-Control: public, max-age=31536000, immutable
 
 /images/*
@@ -96,12 +96,13 @@ const headers = `/*
 `;
 fs.writeFileSync(path.join(dist, '_headers'), headers);
 
-// Cloudflare Pages redirects (www <-> apex; Pages handles http -> https)
-const canonicalHost = new URL(SITE_URL).host;
-const bareHost = canonicalHost.replace(/^www\./, '');
-const redirectFrom = canonicalHost === bareHost ? `www.${bareHost}` : bareHost;
-const redirects = `https://${redirectFrom}/* ${SITE_URL}/:splat 301!\n`;
-fs.writeFileSync(path.join(dist, '_redirects'), redirects);
+// Cloudflare Pages only accepts relative source paths in _redirects, so the
+// www -> apex redirect cannot live here. Configure it with a Cloudflare
+// Redirect Rule on the zone (Pages handles http -> https automatically).
+fs.writeFileSync(
+  path.join(dist, '_redirects'),
+  '# www -> apex redirect is configured in Cloudflare Redirect Rules.\n',
+);
 
 // IndexNow key file
 const key = process.env.INDEXNOW_KEY || 'a7f3c9e1b64d4f8a9c2d5e7b1f0a3c68';

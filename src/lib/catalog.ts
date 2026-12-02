@@ -1,5 +1,4 @@
-import { getCollection } from 'astro:content';
-import type { Product } from '../content.config';
+import { loadProducts, type Product } from './content';
 
 export type CatalogProduct = Product;
 
@@ -13,17 +12,8 @@ export type Hub = {
   pricedCount: number;
 };
 
-const byId = (a: CatalogProduct, b: CatalogProduct) => a.id - b.id;
-
-let productsPromise: Promise<CatalogProduct[]> | null = null;
-
 export function allProducts(): Promise<CatalogProduct[]> {
-  if (!productsPromise) {
-    productsPromise = getCollection('products').then((entries) =>
-      entries.map((entry) => entry.data as CatalogProduct).sort(byId),
-    );
-  }
-  return productsPromise;
+  return Promise.resolve(loadProducts());
 }
 
 export function productPath(p: CatalogProduct): string {
@@ -48,7 +38,11 @@ export function maxPriceOf(products: CatalogProduct[]): number | null {
   return prices.length ? Math.max(...prices) : null;
 }
 
+let hubsCache: Hub[] | null = null;
+
 export async function getHubs(): Promise<Hub[]> {
+  if (hubsCache) return hubsCache;
+
   const products = await allProducts();
   const map = new Map<string, Hub>();
   for (const p of products) {
@@ -75,7 +69,8 @@ export async function getHubs(): Promise<Hub[]> {
   }
   const hubs = [...map.values()];
   if (hubs.length !== map.size) throw new Error('Duplicate hub slug detected');
-  return hubs.sort((a, b) => a.name.localeCompare(b.name));
+  hubsCache = hubs.sort((a, b) => a.name.localeCompare(b.name));
+  return hubsCache;
 }
 
 export async function getHub(slug: string): Promise<Hub | undefined> {
@@ -120,7 +115,15 @@ export function durationDays(product: CatalogProduct): number {
   if (!m) return 0;
   const n = Number(m[1]);
   const unit = m[2];
-  const factor = unit.startsWith('hour') ? 1 / 24 : unit.startsWith('day') ? 1 : unit.startsWith('week') ? 7 : unit.startsWith('month') ? 30 : 365;
+  const factor = unit.startsWith('hour')
+    ? 1 / 24
+    : unit.startsWith('day')
+      ? 1
+      : unit.startsWith('week')
+        ? 7
+        : unit.startsWith('month')
+          ? 30
+          : 365;
   return Math.round(n * factor);
 }
 

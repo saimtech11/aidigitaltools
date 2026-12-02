@@ -2,10 +2,10 @@
 
 Static, SEO/AEO/GEO-focused catalogue for **AI Digital Tools**, an independent reseller of AI tools and digital subscriptions in Pakistan. Orders happen on WhatsApp (`+92 304 3140460`); there is no cart, checkout, login or payment gateway on the site.
 
-- **266 product pages**, **94 brand hubs**, **13 categories**, plus A–Z tools, policy pages and 404.
-- **Astro 5**, `output: 'static'`, TypeScript strict, hand-written CSS with golden-ratio tokens.
+- **266 product pages**, **94 brand hubs**, **13 categories**, plus A–Z tools, policy pages and 404 — 383 pages in total.
+- **Next.js 16 App Router**, React 19, `output: 'export'`, TypeScript strict, hand-written CSS with golden-ratio tokens.
 - **Pagefind** search (loaded only when the search dialog opens), **satori + resvg + sharp** for product tiles and OG images.
-- Split sitemaps, `llms.txt` / `llms-full.txt`, IndexNow, Cloudflare `_headers` / `_redirects`.
+- Split sitemaps, `llms.txt` / `llms-full.txt`, IndexNow, Cloudflare `_headers`.
 - `npm run build` ends with `npm run audit` and fails on any SEO/schema/link regression.
 
 ---
@@ -19,23 +19,25 @@ npm install
 # copy env and adjust
 cp .env.example .env
 
-# dev server (rebuilds product JSON first)
+# dev server on http://localhost:4321 (rebuilds product JSON first)
 npm run dev
 
-# production build + search index + sitemaps + audit
+# production export + search index + sitemaps + audit
 npm run build
 
-# preview the built site
+# preview the exported site through the Cloudflare Pages runtime
 npm run preview
 ```
 
-The site is written to `dist/`.
+The static export is written to `out/`.
+
+On Windows, `start-local.bat` runs the same checks, prepares the data and starts the dev server on port 4321. Pass `--no-open` to skip opening the browser.
 
 ---
 
 ## Environment variables
 
-Set these in `.env` (loaded by Astro and by the Node scripts through `scripts/env.mjs`).
+Set these in `.env`. Next.js loads them for the app, and the Node scripts load them through `scripts/env.mjs`.
 
 | Variable | Purpose | Default |
 |---|---|---|
@@ -56,16 +58,16 @@ Set these in `.env` (loaded by Astro and by the Node scripts through `scripts/en
 |---|---|
 | `npm run data` | Parses `data_raw/AI_Digital_Tools_Catalogue.txt` + `.csv` into `data/products/NNN.json`. |
 | `npm run media` | Generates product tiles (`public/images/*.webp|avif`), OG images (`public/og/*.png`), logo, icons, favicon, manifest. Existing files are skipped; use `node scripts/media.mjs --force` to rebuild all. |
-| `npm run build` | data → media → `astro build` → Pagefind → sitemaps/headers → SEO audit. |
-| `npm run build:site` | `astro build` → Pagefind → sitemaps (skips data/media regeneration). |
-| `npm run preview` | Serves `dist/` locally. |
-| `npm run deploy` | Builds, audits, then uploads `dist/` to Cloudflare Pages production (`main`). |
-| `npm run deploy:site` | Uploads the existing `dist/` to Cloudflare Pages without rebuilding. |
-| `npm run cf:dev` | Serves `dist/` through the local Cloudflare Pages runtime (checks `_headers` / `_redirects`). |
-| `npm run check` | `astro check` (TypeScript + Astro diagnostics). |
-| `npm run lint` | ESLint over scripts and `src/**/*.ts`. |
+| `npm run build` | data → media → `next build` → Pagefind → sitemaps/headers → SEO audit. |
+| `npm run build:site` | `next build` → Pagefind → sitemaps (skips data/media regeneration). |
+| `npm run preview` | Serves `out/` through `wrangler pages dev` on port 4321. |
+| `npm run deploy` | Builds, audits, then uploads `out/` to Cloudflare Pages production (`main`). |
+| `npm run deploy:site` | Uploads the existing `out/` to Cloudflare Pages without rebuilding. |
+| `npm run cf:dev` | Serves `out/` through the local Cloudflare Pages runtime (checks `_headers`). |
+| `npm run check` | `next typegen` + `tsc --noEmit`. |
+| `npm run lint` | ESLint over scripts, `src/**/*.{ts,tsx}` and `app/**/*.{ts,tsx}`. |
 | `npm run format` | Prettier write. |
-| `npm run audit` | Crawls `dist/` and fails on SEO, schema, link, asset and orphan-page problems. |
+| `npm run audit` | Crawls `out/` and fails on SEO, schema, link, asset and orphan-page problems. |
 | `npm run indexnow` | Submits every sitemap URL to IndexNow (Bing/Yandex/etc.). Add `-- --changed` to submit only URLs with today's lastmod. |
 
 ---
@@ -82,7 +84,7 @@ The source of truth is the catalogue export in `data_raw/`:
 3. Run `npm run media` to add any new tile/OG images.
 4. Run `npm run build` and fix anything the audit reports.
 
-Each JSON record is validated by Zod in `src/content.config.ts`. A malformed record fails the build with a readable error instead of rendering broken pages.
+Each JSON record is validated by Zod in `src/lib/content.ts`. A malformed record fails the build with a readable error instead of rendering broken pages.
 
 ### Product data rules
 
@@ -102,31 +104,36 @@ Edit `USD_PKR_RATE` in `.env` and rebuild. USD values are display-only; all sche
 
 ```
 data_raw/                 source catalogue (TXT + CSV)
-data/products/            generated per-product JSON (source for Astro content collection)
+data/products/            generated per-product JSON (read by the Zod loader)
+app/                      Next.js App Router
+  layout.tsx              root shell: metadata, theme/analytics scripts, header/footer
+  page.tsx                home
+  [hub]/page.tsx          hub template (“{brand} Price in Pakistan”)
+  [hub]/[slug]/page.tsx   product template
+  category/[category]/    category template
+  tools/page.tsx          A–Z catalogue
+  *.tsx                   FAQ, payment, warranty, about, contact, privacy, terms, 404
+  robots.txt/route.ts     robots.txt
+  llms.txt/route.ts       llms.txt
+  llms-full.txt/route.ts  llms-full.txt
+src/
+  components/             header, footer, buy box, price table, sections, search, sticky bar
+  config/site.ts          brand, phone, payments, USD rate, env-driven values
+  config/categories.ts    the 13 category definitions
+  lib/content.ts          Zod schema + JSON loader
+  lib/catalog.ts          product/hub helpers, URL builders, duration parsing
+  lib/schema.ts           JSON-LD graph builders
+  lib/metadata.ts         Next Metadata helpers (canonical, OG, robots)
+  lib/format.ts           PKR/USD formatting, title/description fitting
+  lib/wa.ts               WhatsApp deep links with prefilled order text
+  styles/                 tokens, global layout and ported component styles
 scripts/
   build-data.mjs          catalogue parser → JSON
   media.mjs               tiles, OG images, logo/icons/favicon/manifest
   sitemaps.mjs            split sitemaps, _headers, _redirects, IndexNow key
-  seo-audit.mjs           quality gate over dist/
+  seo-audit.mjs           quality gate over out/
   indexnow.mjs            post-deploy URL submission
   fonts.mjs               downloads satori fonts into assets/fonts
-src/
-  config/site.ts          brand, phone, payments, USD rate, env-driven values
-  config/categories.ts    the 13 category definitions
-  content.config.ts       Zod schema for products
-  lib/catalog.ts          product/hub helpers, URL builders, duration parsing
-  lib/schema.ts           JSON-LD graph builders
-  lib/format.ts           PKR/USD formatting, title/description fitting
-  lib/wa.ts               WhatsApp deep links with prefilled order text
-  components/             header, footer, buy box, price table, sections, search, sticky bar
-  layouts/                BaseLayout (meta/schema/analytics) + PageLayout
-  pages/
-    [hub]/[slug].astro    product template
-    [hub]/index.astro     hub template (“{brand} Price in Pakistan”)
-    category/[category].astro
-    index.astro           home
-    tools/index.astro     A–Z catalogue
-    *.astro, llms.txt.ts, robots.txt.ts
 public/                   fonts, generated images, OG images, icons, manifest, IndexNow key
 ```
 
@@ -144,7 +151,7 @@ public/                   fonts, generated images, OG images, icons, manifest, I
 
 ### Quality gate
 
-`npm run audit` checks the built `dist/` for:
+`npm run audit` checks the built `out/` for:
 
 - missing/duplicate titles, titles > 62 chars (decoded), missing/duplicate/oversized descriptions;
 - exactly one `<h1>`, no skipped heading levels;
@@ -156,13 +163,13 @@ public/                   fonts, generated images, OG images, icons, manifest, I
 - pages missing from sitemaps and sitemap URLs that do not exist;
 - leftover `[BRAND_NAME]`, `[DOMAIN]`, `TODO`, `lorem` placeholders.
 
-Latest verification (Lighthouse 13.6 against the local production build): **100 Performance, 100 Accessibility, 100 Best Practices, 100 SEO** on the home page, a category, a hub, a priced product and a quote-priced product, in both mobile and desktop modes. No horizontal page overflow at 360, 414, 768, 1366 or 1920 px.
+Latest verification (Lighthouse against the local Next.js export): **100 Performance, 100 Accessibility, 100 Best Practices, 100 SEO** on the home page, a category, a hub and a product. No horizontal page overflow at 360, 414, 768, 1366 or 1920 px. All 382 sitemap URLs return `200` from the Cloudflare Pages runtime.
 
 ---
 
 ## Deploying to Cloudflare Pages
 
-This is a fully static Astro build: no adapter, no Functions, no runtime. `wrangler.toml` pins the Pages project name (`ai-digital-tools`) and the output directory (`./dist`). `_headers` and `_redirects` are generated into `dist/`, so Cloudflare Pages applies the security headers, immutable caching and `www` → apex redirect automatically.
+This is a fully static Next.js export: no adapter, no Functions, no runtime. `wrangler.toml` pins the Pages project name (`ai-digital-tools`) and the output directory (`./out`). `_headers` is generated into `out/`, so Cloudflare Pages applies the security headers and immutable caching automatically.
 
 ### Option A — direct upload (no Git required)
 
@@ -177,16 +184,16 @@ npx wrangler pages project create ai-digital-tools --production-branch main
 npm run deploy
 ```
 
-After the first deploy, `npm run deploy:site` re-uploads an existing `dist/` without rebuilding. Use `npm run cf:dev` to test `_headers` and `_redirects` through the Pages runtime locally.
+After the first deploy, `npm run deploy:site` re-uploads an existing `out/` without rebuilding. Use `npm run cf:dev` to test `_headers` through the Pages runtime locally.
 
 ### Option B — Git integration
 
 1. Push the repository to GitHub/GitLab. `data_raw/` and `data/products/` are committed, so the data build runs from a clean clone.
 2. In Cloudflare Pages, create a project from the repo.
 3. Build settings:
-   - **Framework preset:** Astro (or None)
+   - **Framework preset:** Next.js (Static HTML Export) or None
    - **Build command:** `npm run build`
-   - **Build output directory:** `dist`
+   - **Build output directory:** `out`
    - **Node version:** 20 or newer (`.nvmrc` is included; set `NODE_VERSION=20` if needed)
 4. Environment variables: `SITE_URL`, `USD_PKR_RATE`, and optionally `GA4_ID`, `CLARITY_ID`, `SOCIAL_URLS`, `INDEXNOW_KEY`.
 5. Deploy. Every push to the production branch publishes; other branches become preview deployments.
@@ -196,9 +203,10 @@ After the first deploy, `npm run deploy:site` re-uploads an existing `dist/` wit
 `SITE_URL` must match the final public URL **before** building, because it drives canonicals, Open Graph URLs, JSON-LD and every sitemap.
 
 - Deploying to a free Pages URL: set `SITE_URL=https://ai-digital-tools.pages.dev` in `.env` (direct upload) or in the Pages dashboard (Git).
-- Using the custom domain: add `aidigitaltools.pk` and `www.aidigitaltools.pk` under **Pages → Custom domains**, then set `SITE_URL=https://aidigitaltools.pk`, rebuild and redeploy. The generated `_redirects` sends `www` to the apex domain.
+- Using the custom domain: add `aidigitaltools.pk` and `www.aidigitaltools.pk` under **Pages → Custom domains**, then set `SITE_URL=https://aidigitaltools.pk`, rebuild and redeploy.
+- Cloudflare Pages `_redirects` only accepts relative source paths, so configure the `www` → apex redirect with a **Cloudflare Redirect Rule** on the zone (Pages handles HTTP → HTTPS automatically).
 
-Do **not** add `@astrojs/cloudflare`; that adapter is for SSR, and this site is prerendered.
+Do **not** add an SSR adapter; the site is fully prerendered.
 
 ### After the first deploy
 
@@ -223,8 +231,9 @@ Do **not** add `@astrojs/cloudflare`; that adapter is for SSR, and this site is 
 
 ## Notes for maintainers
 
-- The Astro content loader treats the JSON filename as the entry id; files are written as `001.json … 266.json`.
-- `getStaticPaths` must not reference component-scope variables — fetch data inside the function.
-- Pagefind is imported through a variable path (`/pagefind/pagefind.js`) so Vite does not try to resolve it at build time.
-- Satori renders a content box; the OG root uses `boxSizing: 'border-box'` so image edges are not clipped.
+- Dynamic route `params` are Promises in Next 16: every page awaits them before use.
+- `generateStaticParams` supplies every product, hub and category path; `dynamicParams = false` keeps unknown paths out of the export.
+- Pagefind is imported through a variable path (`/pagefind/pagefind.js`) with `webpackIgnore` / `turbopackIgnore` so the bundler leaves it as a runtime import.
 - Search only indexes pages with `data-pagefind-body` (product and hub templates), which keeps the index small and focused.
+- `og:type=product` is emitted directly in the product page because Next's Metadata API only accepts standard Open Graph types.
+- Satori renders a content box; the OG root uses `boxSizing: 'border-box'` so image edges are not clipped.

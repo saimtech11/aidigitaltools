@@ -37,15 +37,15 @@ call npm run data
 if errorlevel 1 goto :failed
 
 echo.
-echo Starting Astro at http://localhost:4321
+echo Starting Next.js at http://localhost:4321
 echo Press Ctrl+C to stop the server.
 echo.
 
-if /i "%~1"=="--no-open" (
-  call npx astro dev
-) else (
-  call npx astro dev --open
+if /i not "%~1"=="--no-open" (
+  start "" powershell -NoProfile -WindowStyle Hidden -Command "Start-Sleep -Seconds 5; Start-Process 'http://localhost:4321'"
 )
+
+call npx next dev -p 4321
 goto :end
 
 :failed

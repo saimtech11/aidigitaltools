@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const root = process.cwd();
-const dist = path.join(root, 'dist');
+const dist = path.join(root, 'out');
 const SITE_URL = (process.env.SITE_URL || 'https://aidigitaltools.pk').replace(/\/+$/, '');
 const SITE_HOST = new URL(SITE_URL).host;
 
@@ -19,7 +19,9 @@ function walk(dir, out = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
-      if (entry.name === 'pagefind' || entry.name === '_astro') continue;
+      if (entry.name === 'pagefind' || entry.name === '_next') continue;
+      // Next emits internal duplicates of the not-found page; 404.html is the real one.
+      if (entry.name === '_not-found' || entry.name === '404') continue;
       walk(full, out);
     } else if (entry.name.endsWith('.html')) out.push(full);
   }
@@ -155,7 +157,7 @@ for (const file of htmlFiles) {
     if (!/\salt=/.test(tag)) err(url, `img without alt: ${tag.slice(0, 90)}`);
     if (!/\swidth=/.test(tag) || !/\sheight=/.test(tag)) err(url, `img without width/height: ${tag.slice(0, 90)}`);
     const src = tag.match(/\ssrc="([^"]+)"/)?.[1];
-    if (src?.startsWith('/') && !src.startsWith('/_astro/')) {
+    if (src?.startsWith('/') && !src.startsWith('/_next/')) {
       const candidate = path.join(dist, decodeURIComponent(src));
       if (!fs.existsSync(candidate)) err(url, `missing image file ${src}`);
     }
@@ -175,7 +177,7 @@ for (const file of htmlFiles) {
     }
     if (!href.startsWith('/')) continue;
     const [pathPart] = href.split(/[?#]/);
-    if (pathPart.startsWith('/pagefind/') || pathPart.startsWith('/_astro/')) continue;
+    if (pathPart.startsWith('/pagefind/') || pathPart.startsWith('/_next/')) continue;
     internalLinks.push({ from: url, to: pathPart });
     let target = path.join(dist, decodeURIComponent(pathPart));
     if (pathPart.endsWith('/')) target = path.join(target, 'index.html');
@@ -228,7 +230,7 @@ for (const loc of sitemapUrls) {
     continue;
   }
   const url = loc.slice(SITE_URL.length);
-  if (!pages.has(url)) err('sitemap', `URL does not exist in dist: ${loc}`);
+  if (!pages.has(url)) err('sitemap', `URL does not exist in out: ${loc}`);
 }
 
 if (!fs.existsSync(path.join(dist, 'robots.txt'))) err('robots.txt', 'missing');

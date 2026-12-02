@@ -1,7 +1,7 @@
 /**
  * Minimal .env loader for the plain Node scripts (sitemaps, IndexNow, config).
- * Astro loads .env for import.meta.env on its own; this keeps process.env in
- * sync so canonicals, sitemaps and robots.txt always agree on SITE_URL.
+ * Next.js loads .env for the app itself; this keeps process.env in sync for
+ * the post-build scripts so canonicals, sitemaps and robots.txt agree.
  */
 import fs from 'node:fs';
 import path from 'node:path';
