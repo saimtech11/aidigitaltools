@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "private": true,
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12.0"
   },
   "scripts": {
     "dev": "npm run data && next dev -p 4321",
@@ -12,10 +12,10 @@
     "media": "node scripts/media.mjs",
     "build": "npm run data && node scripts/media.mjs && next build && pagefind --site out && node scripts/sitemaps.mjs && node scripts/seo-audit.mjs",
     "build:site": "next build && pagefind --site out && node scripts/sitemaps.mjs",
-    "preview": "wrangler pages dev out --port 4321",
-    "deploy": "npm run build && wrangler pages deploy out --branch main",
-    "deploy:site": "wrangler pages deploy out --branch main",
-    "cf:dev": "wrangler pages dev out --port 4321",
+    "preview": "wrangler dev --port 4321",
+    "deploy": "npm run build && wrangler deploy",
+    "deploy:site": "wrangler deploy",
+    "cf:dev": "wrangler dev --port 4321",
     "check": "next typegen && tsc --noEmit",
     "lint": "eslint \"scripts/**/*.mjs\" \"src/**/*.{ts,tsx}\" \"app/**/*.{ts,tsx}\"",
     "format": "prettier --write .",

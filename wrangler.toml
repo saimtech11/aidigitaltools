@@ -1,7 +1,9 @@
-# Cloudflare Pages project settings.
-# Docs: https://developers.cloudflare.com/pages/configuration/wrangler-configuration/
+# Cloudflare Workers static assets configuration.
+# The build writes the exported site to ./out and `wrangler deploy` uploads it.
 name = "ai-digital-tools"
-pages_build_output_dir = "./out"
 compatibility_date = "2026-12-02"
 
-# This is a fully static site: no Functions, bindings or runtime compatibility flags.
+[assets]
+directory = "./out"
+# Serve the exported 404.html for unknown paths instead of a generic error.
+not_found_handling = "404-page"

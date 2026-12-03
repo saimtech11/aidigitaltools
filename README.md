@@ -2,7 +2,7 @@
 
 Static, SEO/AEO/GEO-focused catalogue for **AI Digital Tools**, an independent reseller of AI tools and digital subscriptions in Pakistan. Orders happen on WhatsApp (`+92 304 3140460`); there is no cart, checkout, login or payment gateway on the site.
 
-- **266 product pages**, **94 brand hubs**, **13 categories**, plus A–Z tools, policy pages and 404 — 383 pages in total.
+- **266 product pages**, **94 brand hubs**, **13 categories**, plus A–Z tools, policy pages and 404 — 386 pages in total.
 - **Next.js 16 App Router**, React 19, `output: 'export'`, TypeScript strict, hand-written CSS with golden-ratio tokens.
 - **Pagefind** search (loaded only when the search dialog opens), **satori + resvg + sharp** for product tiles and OG images.
 - Split sitemaps, `llms.txt` / `llms-full.txt`, IndexNow, Cloudflare `_headers`.
@@ -13,7 +13,7 @@ Static, SEO/AEO/GEO-focused catalogue for **AI Digital Tools**, an independent r
 ## Quick start
 
 ```bash
-# Node 20+ required
+# Node 22.12+ required (Wrangler 4.170+)
 npm install
 
 # copy env and adjust
@@ -60,10 +60,10 @@ Set these in `.env`. Next.js loads them for the app, and the Node scripts load t
 | `npm run media` | Generates product tiles (`public/images/*.webp|avif`), OG images (`public/og/*.png`), logo, icons, favicon, manifest. Existing files are skipped; use `node scripts/media.mjs --force` to rebuild all. |
 | `npm run build` | data → media → `next build` → Pagefind → sitemaps/headers → SEO audit. |
 | `npm run build:site` | `next build` → Pagefind → sitemaps (skips data/media regeneration). |
-| `npm run preview` | Serves `out/` through `wrangler pages dev` on port 4321. |
-| `npm run deploy` | Builds, audits, then uploads `out/` to Cloudflare Pages production (`main`). |
-| `npm run deploy:site` | Uploads the existing `out/` to Cloudflare Pages without rebuilding. |
-| `npm run cf:dev` | Serves `out/` through the local Cloudflare Pages runtime (checks `_headers`). |
+| `npm run preview` | Serves `out/` through `wrangler dev` on port 4321. |
+| `npm run deploy` | Builds, audits, then deploys `out/` with `wrangler deploy`. |
+| `npm run deploy:site` | Deploys the existing `out/` without rebuilding. |
+| `npm run cf:dev` | Serves `out/` through the local Workers runtime on port 4321. |
 | `npm run check` | `next typegen` + `tsc --noEmit`. |
 | `npm run lint` | ESLint over scripts, `src/**/*.{ts,tsx}` and `app/**/*.{ts,tsx}`. |
 | `npm run format` | Prettier write. |
@@ -163,48 +163,46 @@ public/                   fonts, generated images, OG images, icons, manifest, I
 - pages missing from sitemaps and sitemap URLs that do not exist;
 - leftover `[BRAND_NAME]`, `[DOMAIN]`, `TODO`, `lorem` placeholders.
 
-Latest verification (Lighthouse against the local Next.js export): **100 Performance, 100 Accessibility, 100 Best Practices, 100 SEO** on the home page, a category, a hub and a product. No horizontal page overflow at 360, 414, 768, 1366 or 1920 px. All 382 sitemap URLs return `200` from the Cloudflare Pages runtime.
+Latest verification (Lighthouse against the local Next.js export): **100 Performance, 100 Accessibility, 100 Best Practices, 100 SEO** on the home page, a category, a hub and a product. No horizontal page overflow at 360, 414, 768, 1366 or 1920 px. All 385 sitemap URLs return `200` from the Workers runtime.
 
 ---
 
-## Deploying to Cloudflare Pages
+## Deploying to Cloudflare (Workers static assets)
 
-This is a fully static Next.js export: no adapter, no Functions, no runtime. `wrangler.toml` pins the Pages project name (`ai-digital-tools`) and the output directory (`./out`). `_headers` is generated into `out/`, so Cloudflare Pages applies the security headers and immutable caching automatically.
+This is a fully static Next.js export: no adapter, no Functions, no runtime. `wrangler.toml` sets the Worker name (`ai-digital-tools`) and uploads `out/` as static assets. `_headers` is generated into `out/`, so Cloudflare applies the security headers and immutable caching automatically.
 
-### Option A — direct upload (no Git required)
+**Node 22.12 or newer is required** by Wrangler 4.170+. `.nvmrc` pins Node 22 and `package.json` enforces `>=22.12.0`.
+
+### Git integration (recommended)
+
+1. Push the repository to GitHub/GitLab. `data_raw/` and `data/products/` are committed, so the data build runs from a clean clone.
+2. In Cloudflare, create a Worker from the repo (**Workers & Pages → Create → Import a repository**).
+3. Build settings:
+   - **Build command:** `npm run build`
+   - **Deploy command:** `npx wrangler deploy`
+   - **Node version:** 22.12 or newer (`.nvmrc` is read automatically; set `NODE_VERSION=22` if the dashboard asks)
+4. Environment variables: `SITE_URL`, `USD_PKR_RATE`, and optionally `GA4_ID`, `CLARITY_ID`, `SOCIAL_URLS`, `INDEXNOW_KEY`.
+5. Deploy. Every push to the production branch publishes; other branches become preview deployments.
+
+### Direct upload (no Git required)
 
 ```bash
 # once per machine
 npx wrangler login
 
-# first deployment only: create the Pages project
-npx wrangler pages project create ai-digital-tools --production-branch main
-
 # build + audit + upload
 npm run deploy
 ```
 
-After the first deploy, `npm run deploy:site` re-uploads an existing `out/` without rebuilding. Use `npm run cf:dev` to test `_headers` through the Pages runtime locally.
-
-### Option B — Git integration
-
-1. Push the repository to GitHub/GitLab. `data_raw/` and `data/products/` are committed, so the data build runs from a clean clone.
-2. In Cloudflare Pages, create a project from the repo.
-3. Build settings:
-   - **Framework preset:** Next.js (Static HTML Export) or None
-   - **Build command:** `npm run build`
-   - **Build output directory:** `out`
-   - **Node version:** 20 or newer (`.nvmrc` is included; set `NODE_VERSION=20` if needed)
-4. Environment variables: `SITE_URL`, `USD_PKR_RATE`, and optionally `GA4_ID`, `CLARITY_ID`, `SOCIAL_URLS`, `INDEXNOW_KEY`.
-5. Deploy. Every push to the production branch publishes; other branches become preview deployments.
+After the first deploy, `npm run deploy:site` re-uploads an existing `out/` without rebuilding. Use `npm run cf:dev` to preview through the Workers runtime locally. Do **not** use `wrangler pages deploy` — this project is configured for Workers static assets.
 
 ### Canonical URL and custom domain
 
 `SITE_URL` must match the final public URL **before** building, because it drives canonicals, Open Graph URLs, JSON-LD and every sitemap.
 
-- Deploying to a free Pages URL: set `SITE_URL=https://ai-digital-tools.pages.dev` in `.env` (direct upload) or in the Pages dashboard (Git).
-- Using the custom domain: add `aidigitaltools.pk` and `www.aidigitaltools.pk` under **Pages → Custom domains**, then set `SITE_URL=https://aidigitaltools.pk`, rebuild and redeploy.
-- Cloudflare Pages `_redirects` only accepts relative source paths, so configure the `www` → apex redirect with a **Cloudflare Redirect Rule** on the zone (Pages handles HTTP → HTTPS automatically).
+- Deploying to a free Workers URL: set `SITE_URL=https://<worker-name>.<account-subdomain>.workers.dev` in `.env` (direct upload) or in the Cloudflare dashboard (Git).
+- Using the custom domain: add `aidigitaltools.pk` and `www.aidigitaltools.pk` under **Worker → Settings → Domains & Routes**, then set `SITE_URL=https://aidigitaltools.pk`, rebuild and redeploy.
+- Workers `_redirects` only accepts relative source paths, so configure the `www` → apex redirect with a **Cloudflare Redirect Rule** on the zone (Cloudflare handles HTTP → HTTPS automatically).
 
 Do **not** add an SSR adapter; the site is fully prerendered.
 
