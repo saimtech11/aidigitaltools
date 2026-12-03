@@ -16,9 +16,10 @@ import { formatPKR } from '@/lib/format';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import AnswerBox from '@/components/AnswerBox';
 import BuyBox from '@/components/BuyBox';
+import QuickFacts from '@/components/QuickFacts';
 import SectionBlock from '@/components/Section';
 import Faq from '@/components/Faq';
-import ProductCard from '@/components/ProductCard';
+import PriceBlock from '@/components/PriceBlock';
 import Disclaimer from '@/components/Disclaimer';
 import StickyBar from '@/components/StickyBar';
 
@@ -60,7 +61,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
   const url = `${SITE.url}${path}`;
   const crumbs = productCrumbs(product);
   const schema = serialise(productGraph(product, url, crumbs));
-  const others = await otherPlans(product, 3);
+  const others = await otherPlans(product, 4);
   const related = await relatedProducts(product, 4);
 
   const localTerms = product.intent_map['Local / Roman Urdu'] ?? [];
@@ -97,8 +98,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
         data-pagefind-body
         data-pagefind-meta={`brand:${product.brand}`}
       >
-        <div className="product-head">
+        <div className="product-crumbs">
           <Breadcrumbs items={crumbs} />
+        </div>
+
+        <div className="product-head">
           <h1>{product.h1}</h1>
           <p className="lead">{product.subheadline}</p>
           <AnswerBox answer={product.one_line_answer} />
@@ -109,23 +113,12 @@ export default async function ProductPage({ params }: ProductPageProps) {
         </aside>
 
         <article className="product-body">
-          <figure className="product-media">
-            <picture>
-              <source
-                srcSet={`/images/${product.images[0].file.replace(/\.webp$/, '.avif')}`}
-                type="image/avif"
-              />
-              <img
-                src={`/images/${product.images[0].file}`}
-                alt={product.images[0].alt}
-                width="1214"
-                height="750"
-                loading="eager"
-                fetchPriority="high"
-                decoding="async"
-              />
-            </picture>
-          </figure>
+          <QuickFacts
+            price={product.price_pkr === null ? 'Live PKR quote' : formatPKR(product.price_pkr)}
+            duration={product.spec.Duration ?? '—'}
+            warranty={product.spec.Warranty ?? 'See plan details'}
+            type={product.spec.Type ?? '—'}
+          />
 
           {product.sections.map((section, index) => (
             <SectionBlock section={section} key={index} />
@@ -136,36 +129,40 @@ export default async function ProductPage({ params }: ProductPageProps) {
           )}
 
           {others.length > 0 && (
-            <section className="more">
+            <section className="ps">
               <h2>Other {product.hub_name} plans</h2>
-              <div className="grid grid--cards">
+              <ul className="plan-list">
                 {others.map((item) => (
-                  <ProductCard product={item} key={item.id} />
+                  <li key={item.id}>
+                    <a href={productPath(item)}>{item.name}</a>
+                    <PriceBlock price={item.price_pkr} compact />
+                  </li>
                 ))}
-              </div>
+              </ul>
             </section>
           )}
 
           {related.length > 0 && (
-            <section className="more">
+            <section className="ps">
               <h2>People also buy</h2>
-              <div className="grid grid--cards">
+              <ul className="plan-list">
                 {related.map((item) => (
-                  <ProductCard product={item} key={item.id} />
+                  <li key={item.id}>
+                    <a href={productPath(item)}>{item.name}</a>
+                    <PriceBlock price={item.price_pkr} compact />
+                  </li>
                 ))}
-              </div>
+              </ul>
             </section>
           )}
 
           {chips.length > 0 && (
-            <section className="more">
+            <section className="ps">
               <h2>People also search</h2>
-              <ul className="chip-row">
+              <ul className="term-links">
                 {chips.map((chip) => (
                   <li key={chip.term}>
-                    <a className="chip" href={chip.href}>
-                      {chip.term}
-                    </a>
+                    <a href={chip.href}>{chip.term}</a>
                   </li>
                 ))}
               </ul>

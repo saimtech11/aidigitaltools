@@ -1,6 +1,8 @@
 import type { Product } from '@/lib/content';
-import { productPath } from '@/lib/catalog';
-import { formatPKR, formatUSD } from '@/lib/format';
+import { isOrderable, productPath } from '@/lib/catalog';
+import { SITE } from '@/config/site';
+import { waLink } from '@/lib/wa';
+import PriceBlock from './PriceBlock';
 
 type PriceTableProps = {
   products: Product[];
@@ -15,36 +17,54 @@ export default function PriceTable({ products, caption }: PriceTableProps) {
         <thead>
           <tr>
             <th scope="col">Plan</th>
+            <th scope="col" className="num">
+              Price
+            </th>
             <th scope="col">Duration</th>
             <th scope="col">Warranty</th>
-            <th scope="col">Price (PKR)</th>
-            <th scope="col">≈ USD</th>
-            <th scope="col">
-              <span className="visually-hidden">View</span>
-            </th>
+            <th scope="col">Order</th>
           </tr>
         </thead>
         <tbody>
-          {products.map((product) => (
-            <tr key={product.id}>
-              <th scope="row">
-                <a href={productPath(product)}>{product.name}</a>
-              </th>
-              <td>{product.spec.Duration ?? '—'}</td>
-              <td>{product.spec.Warranty ?? '—'}</td>
-              <td className="num">
-                {product.price_pkr === null ? 'Live quote' : formatPKR(product.price_pkr)}
-              </td>
-              <td className="num muted">
-                {product.price_pkr === null ? '—' : formatUSD(product.price_pkr)}
-              </td>
-              <td className="num">
-                <a href={productPath(product)} aria-label={`View ${product.name}`}>
-                  View
-                </a>
-              </td>
-            </tr>
-          ))}
+          {products.map((product) => {
+            const orderable = isOrderable(product.availability);
+            const href = orderable
+              ? waLink({
+                  name: product.name,
+                  price: product.price_pkr,
+                  sku: product.sku,
+                  url: `${SITE.url}${productPath(product)}`,
+                })
+              : productPath(product);
+            return (
+              <tr key={product.id}>
+                <th scope="row" className="price-table__plan">
+                  <a href={productPath(product)}>{product.name}</a>
+                </th>
+                <td className="price-table__price num">
+                  <PriceBlock price={product.price_pkr} compact />
+                </td>
+                <td className="price-table__duration">{product.spec.Duration ?? '—'}</td>
+                <td className="price-table__warranty warranty-cell">{product.spec.Warranty ?? '—'}</td>
+                <td className="price-table__order">
+                  <a
+                    className="order-link"
+                    href={href}
+                    rel={orderable ? 'noopener noreferrer' : undefined}
+                    data-item-id={String(product.id)}
+                    data-item-name={product.name}
+                    data-value={product.price_pkr ?? ''}
+                  >
+                    {orderable
+                      ? product.price_pkr === null
+                        ? 'Get price'
+                        : 'Order on WhatsApp'
+                      : 'View plan'}
+                  </a>
+                </td>
+              </tr>
+            );
+          })}
         </tbody>
       </table>
     </div>

@@ -13,13 +13,13 @@ import {
   webPageNode,
   websiteNode,
 } from '@/lib/schema';
-import { formatPKR, fitTitle, monthYear, shortDate, truncate } from '@/lib/format';
+import { formatPKR, fitTitle, monthYear, plural, shortDate, truncate } from '@/lib/format';
 import { pageMetadata } from '@/lib/metadata';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import AnswerBox from '@/components/AnswerBox';
 import PriceTable from '@/components/PriceTable';
-import ProductCard from '@/components/ProductCard';
 import Faq from '@/components/Faq';
-import PriceBlock from '@/components/PriceBlock';
+import Icon from '@/components/Icon';
 
 type HubPageProps = {
   params: Promise<{ hub: string }>;
@@ -85,7 +85,8 @@ export default async function HubPage({ params }: HubPageProps) {
   const checked = hub.products.map((product) => product.last_updated).sort().at(-1) ?? '';
   const siblings = hubs
     .filter((item) => item.category === hub.category && item.slug !== hub.slug)
-    .slice(0, 4);
+    .slice(0, 8);
+  const compareIds = hub.products.slice(0, 3).map((product) => product.id);
 
   const { description } = hubSeo(hub);
 
@@ -149,50 +150,61 @@ export default async function HubPage({ params }: HubPageProps) {
 
   return (
     <>
-      <div className="wrap hub" data-pagefind-body data-pagefind-meta={`brand:${hub.name}`}>
+      <div className="wrap" data-pagefind-body data-pagefind-meta={`brand:${hub.name}`}>
         <Breadcrumbs items={crumbs} />
 
-        <header className="hub__head">
+        <header className="hub-head">
           <p className="eyebrow">{category.label}</p>
           <h1>
-            {hub.name} Price in Pakistan <span className="h1-note">(Updated {monthYear()})</span>
+            {hub.name} Price in Pakistan{' '}
+            <span className="h1-note">(Updated {monthYear()})</span>
           </h1>
-          <p className="answer" id="answer">
-            <span className="answer__label">Quick answer</span>
-            {oneLine}
-          </p>
-          <p className="small muted">
-            {hub.products.length} plans ·{' '}
+          <AnswerBox answer={oneLine} />
+          <ul className="trust-line">
+            <li>
+              <Icon name="card" size={16} />
+              Pay in PKR locally
+            </li>
+            <li>
+              <Icon name="clock" size={16} />
+              Delivery on WhatsApp
+            </li>
+            <li>
+              <Icon name="shield" size={16} />
+              Warranty shown upfront
+            </li>
+          </ul>
+          <p className="hub__meta">
+            {hub.products.length} {plural(hub.products.length, 'plan')} ·{' '}
             {min === null ? 'Live PKR quote' : `From ${formatPKR(min)}`} · Prices checked{' '}
             {shortDate(checked)}
           </p>
         </header>
 
-        <section aria-labelledby="plans-heading">
-          <h2 id="plans-heading">{hub.name} Plans &amp; Prices in PKR</h2>
+        <section className="hub-section" aria-labelledby="plans-heading">
+          <h2 id="plans-heading">Available Plans &amp; Pricing</h2>
           <PriceTable products={hub.products} caption={`${hub.name} plans compared by price`} />
         </section>
 
-        <section className="hub__grid-section" aria-labelledby="all-plans">
-          <h2 id="all-plans">All {hub.name} plans</h2>
-          <div className="grid grid--cards">
-            {hub.products.map((product) => (
-              <ProductCard product={product} key={product.id} />
-            ))}
-          </div>
-        </section>
-
-        <section aria-labelledby="how-to-buy">
+        <section className="hub-section" aria-labelledby="how-to-buy">
           <h2 id="how-to-buy">How to buy {hub.name} in Pakistan</h2>
-          <ol className="steps">
+          <ol className="hub-steps">
             <li>
-              Pick the {hub.name} plan that matches your duration and budget from the table above.
+              <span>
+                Pick the {hub.name} plan that matches your duration and budget from the table above.
+              </span>
             </li>
-            <li>Tap “Order on WhatsApp” and send us the plan name and SKU.</li>
-            <li>Pay in PKR with {SITE.payments.join(', ')}.</li>
             <li>
-              Receive your access details, key or account instructions on WhatsApp once payment is
-              confirmed.
+              <span>Tap “Order on WhatsApp” and send us the plan name and SKU.</span>
+            </li>
+            <li>
+              <span>Pay in PKR with {SITE.payments.join(', ')}.</span>
+            </li>
+            <li>
+              <span>
+                Receive your access details, key or account instructions on WhatsApp once payment is
+                confirmed.
+              </span>
             </li>
           </ol>
           <p className="small muted">
@@ -201,20 +213,40 @@ export default async function HubPage({ params }: HubPageProps) {
           </p>
         </section>
 
+        {compareIds.length > 1 && (
+          <section className="hub-section" aria-labelledby="hub-compare">
+            <h2 id="hub-compare">Compare {hub.name} plans</h2>
+            <p className="prose">
+              Not sure which duration fits? Open the comparison tool to see {hub.name} plans side by
+              side — price, duration, warranty and cost per month.
+            </p>
+            <p>
+              <a className="view-all" href={`/compare/#plans=${compareIds.join(',')}`}>
+                Compare {hub.name} plans side by side →
+              </a>
+            </p>
+          </section>
+        )}
+
         <Faq heading={`${hub.name} buying questions`} faqs={faqs} id="hub-faq" />
 
         {siblings.length > 0 && (
-          <section aria-labelledby="siblings">
-            <h2 id="siblings">Other {category.label.toLowerCase()} brands</h2>
-            <div className="grid grid--hubs">
+          <section className="hub-section" aria-labelledby="siblings">
+            <h2 id="siblings">Other brands in {category.label}</h2>
+            <ul className="related-list">
               {siblings.map((sibling) => (
-                <a className="sibling" href={hubPath(sibling.slug)} key={sibling.slug}>
-                  <span className="sibling__name">{sibling.name}</span>
-                  <span className="small muted">{sibling.products.length} plans</span>
-                  <PriceBlock price={sibling.minPrice} compact />
-                </a>
+                <li key={sibling.slug}>
+                  <a href={hubPath(sibling.slug)}>{sibling.name}</a>{' '}
+                  <span className="muted small">
+                    ({sibling.products.length} {plural(sibling.products.length, 'plan')}
+                    {sibling.minPrice !== null
+                      ? `, from Rs. ${sibling.minPrice.toLocaleString('en-PK')}`
+                      : ', live quote'}
+                    )
+                  </span>
+                </li>
               ))}
-            </div>
+            </ul>
           </section>
         )}
       </div>

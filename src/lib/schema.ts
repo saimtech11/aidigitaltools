@@ -116,7 +116,7 @@ export function productNode(p: Product, url: string) {
         servicePhone: { '@type': 'ContactPoint', telephone: '+92-304-3140460' },
       },
       brand: { '@type': 'Brand', name: p.brand },
-      image: `${SITE.url}/images/${p.images[0].file}`,
+      image: `${SITE.url}/icon-512.png`,
     };
   }
 
@@ -125,7 +125,7 @@ export function productNode(p: Product, url: string) {
     '@id': `${url}#product`,
     name: p.name,
     description: p.schema_description,
-    image: [`${SITE.url}/images/${p.images[0].file}`],
+    image: [`${SITE.url}/icon-512.png`],
     sku: p.sku,
     category: categoryOf(p.category).label,
     brand: { '@type': 'Brand', name: p.brand },
@@ -242,7 +242,7 @@ export function productGraph(p: Product, url: string, crumbs: Crumb[]) {
       description: p.meta_description,
       dateModified: p.last_updated,
       speakable: ['.one-line-answer', '.spec-card'],
-      primaryImage: `${SITE.url}/images/${p.images[0].file}`,
+      primaryImage: `${SITE.url}/icon-512.png`,
     }),
     productNode(p, url),
     breadcrumbNode(crumbs, url),

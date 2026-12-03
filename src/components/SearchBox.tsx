@@ -1,6 +1,8 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { Fragment, useEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from 'react';
+import Icon from './Icon';
+import { waGeneric } from '@/lib/wa';
 
 type PagefindResult = {
   data: () => Promise<{ url: string; excerpt: string; meta: Record<string, string> }>;
@@ -10,18 +12,31 @@ type Pagefind = {
   options?: (options: object) => void;
 };
 
-type Result = { url: string; title: string; excerpt: string };
+type Group = 'Brands' | 'Plans' | 'Categories' | 'Pages';
+type Result = { url: string; title: string; excerpt: string; group: Group };
 
 const strip = (html: string) => html.replace(/<[^>]+>/g, '').trim();
+
+function groupFor(url: string): Group {
+  if (url.startsWith('/category/')) return 'Categories';
+  const segments = url.split('/').filter(Boolean);
+  if (segments.length === 0) return 'Pages';
+  if (segments.length === 1) return 'Brands';
+  if (segments.length === 2) return 'Plans';
+  return 'Pages';
+}
+
+const GROUP_ORDER: Group[] = ['Brands', 'Plans', 'Categories', 'Pages'];
 
 export default function SearchBox() {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const listRef = useRef<HTMLUListElement>(null);
   const pagefindRef = useRef<Pagefind | null>(null);
   const loadingRef = useRef<Promise<void> | null>(null);
   const timerRef = useRef<number | undefined>(undefined);
   const [results, setResults] = useState<Result[]>([]);
-  const [message, setMessage] = useState('Type a tool, brand or plan name.');
+  const [message, setMessage] = useState('Type a brand, plan or page name.');
   const [searching, setSearching] = useState(false);
 
   const load = () => {
@@ -47,7 +62,7 @@ export default function SearchBox() {
     if (!dialog) return;
     if (!dialog.open) dialog.showModal();
     void load();
-    inputRef.current?.focus();
+    window.setTimeout(() => inputRef.current?.focus(), 0);
   };
 
   useEffect(() => {
@@ -72,10 +87,34 @@ export default function SearchBox() {
     };
   }, []);
 
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      const target = event.target as HTMLElement | null;
+      const typing =
+        target &&
+        (target.tagName === 'INPUT' ||
+          target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT' ||
+          target.isContentEditable);
+
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
+        open();
+        return;
+      }
+      if (event.key === '/' && !typing) {
+        event.preventDefault();
+        open();
+      }
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, []);
+
   const render = async (query: string) => {
     if (!query.trim()) {
       setResults([]);
-      setMessage('Type a tool, brand or plan name.');
+      setMessage('Type a brand, plan or page name.');
       return;
     }
 
@@ -86,16 +125,17 @@ export default function SearchBox() {
     setSearching(true);
     try {
       const found = await pagefind.search(query.trim());
-      const items = await Promise.all(found.results.slice(0, 8).map((result) => result.data()));
+      const items = await Promise.all(found.results.slice(0, 10).map((result) => result.data()));
       if (!items.length) {
         setResults([]);
-        setMessage('No matches. Try a brand name, or browse all tools.');
+        setMessage('No match.');
       } else {
         setResults(
           items.map((item) => ({
             url: item.url,
             title: item.meta.title || item.url,
             excerpt: strip(item.excerpt),
+            group: groupFor(item.url),
           })),
         );
       }
@@ -110,61 +150,98 @@ export default function SearchBox() {
     timerRef.current = window.setTimeout(() => void render(value), 120);
   };
 
-  return (
-    <>
-      <button
-        type="button"
-        className="icon-btn"
-        data-search-open
-        aria-label="Search tools"
-        title="Search tools"
-      >
-        <svg
-          viewBox="0 0 24 24"
-          width="18"
-          height="18"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.9"
-          aria-hidden="true"
-        >
-          <circle cx="11" cy="11" r="6.5" />
-          <path d="m16 16 4.5 4.5" />
-        </svg>
-      </button>
+  const move = (direction: 1 | -1) => {
+    const links = Array.from(listRef.current?.querySelectorAll<HTMLAnchorElement>('a') ?? []);
+    if (!links.length) return;
+    const active = document.activeElement as HTMLElement | null;
+    const index = links.indexOf(active as HTMLAnchorElement);
+    const next =
+      index === -1
+        ? direction === 1
+          ? 0
+          : links.length - 1
+        : (index + direction + links.length) % links.length;
+    links[next].focus();
+  };
 
-      <dialog className="search-dialog" id="search-dialog" aria-label="Search AI Digital Tools" ref={dialogRef}>
-        <div className="search-dialog__head">
-          <input
-            type="search"
-            id="search-input"
-            placeholder="ChatGPT, Canva, Netflix…"
-            autoComplete="off"
-            aria-label="Search tools"
-            ref={inputRef}
-            onInput={onInput}
-          />
-          <button type="button" className="btn btn--ghost" data-search-close>
-            Close
-          </button>
-        </div>
-        <ul className="search-results" id="search-results" aria-live="polite">
-          {results.length > 0 ? (
-            results.map((item) => (
+  const onKeyDown = (event: ReactKeyboardEvent<HTMLInputElement>) => {
+    if (event.key === 'ArrowDown') {
+      event.preventDefault();
+      move(1);
+    } else if (event.key === 'ArrowUp') {
+      event.preventDefault();
+      move(-1);
+    }
+  };
+
+  const grouped = GROUP_ORDER.map((group) => ({
+    group,
+    items: results.filter((result) => result.group === group),
+  })).filter((entry) => entry.items.length > 0);
+
+  return (
+    <dialog
+      className="search-dialog"
+      id="search-dialog"
+      aria-label="Search AI Digital Tools"
+      ref={dialogRef}
+    >
+      <div className="search-dialog__head">
+        <Icon name="search" size={20} />
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Search ChatGPT, Canva, Netflix, VPN…"
+          autoComplete="off"
+          aria-label="Search tools"
+          ref={inputRef}
+          onInput={onInput}
+          onKeyDown={onKeyDown}
+        />
+        <button type="button" className="search-close" data-search-close>
+          Esc
+        </button>
+      </div>
+
+      <ul className="search-results" id="search-results" aria-live="polite" ref={listRef}>
+        {grouped.map(({ group, items }) => (
+          <Fragment key={group}>
+            <li>
+              <p className="search-group">{group}</p>
+            </li>
+            {items.map((item) => (
               <li key={item.url}>
                 <a href={item.url}>
-                  <span className="r-title">{item.title}</span>
-                  <span className="r-meta">{item.excerpt}</span>
+                  <span>
+                    <span className="r-title">{item.title}</span>
+                    <span className="r-meta">{item.excerpt}</span>
+                  </span>
                 </a>
               </li>
-            ))
-          ) : (
-            <li className="muted small" style={{ padding: 'var(--s-3) var(--s-4)' }}>
-              {searching ? 'Searching…' : message}
-            </li>
-          )}
-        </ul>
-      </dialog>
-    </>
+            ))}
+          </Fragment>
+        ))}
+        {grouped.length === 0 && (
+          <li className="search-empty">
+            {searching ? (
+              'Searching…'
+            ) : (
+              <>
+                {message}{' '}
+                <a href={waGeneric()} rel="noopener noreferrer">
+                  Ask us on WhatsApp →
+                </a>
+              </>
+            )}
+          </li>
+        )}
+      </ul>
+
+      <div className="search-foot">
+        <span>↑↓ to navigate</span>
+        <span>↵ to open</span>
+        <span>esc to close</span>
+      </div>
+    </dialog>
   );
 }

@@ -137,11 +137,17 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             label: category.label,
           }))}
           counts={counts}
+          brands={hubs.map((hub) => ({
+            slug: hub.slug,
+            name: hub.name,
+            category: hub.category,
+            count: hub.products.length,
+          }))}
           productCount={products.length}
           hubCount={hubs.length}
         />
         <main id="main">{children}</main>
-        <Footer hubs={hubs} />
+        <Footer />
         <FloatingWa />
         {analyticsScript && <script dangerouslySetInnerHTML={{ __html: analyticsScript }} />}
       </body>

@@ -1,8 +1,15 @@
 import type { Metadata } from 'next';
 import { SITE } from '@/config/site';
 import { CATEGORIES } from '@/config/categories';
-import { allProducts, categoryPath, getHubs, hubPath, type Hub } from '@/lib/catalog';
-import { monthYear, shortDate } from '@/lib/format';
+import {
+  allProducts,
+  categoryPath,
+  getHubs,
+  hubPath,
+  minPriceOf,
+  type Hub,
+} from '@/lib/catalog';
+import { monthYear, plural, shortDate } from '@/lib/format';
 import {
   faqNode,
   itemListNode,
@@ -14,7 +21,9 @@ import {
 import { pageMetadata } from '@/lib/metadata';
 import { waGeneric } from '@/lib/wa';
 import PriceBlock from '@/components/PriceBlock';
+import PriceTable from '@/components/PriceTable';
 import Faq from '@/components/Faq';
+import Icon from '@/components/Icon';
 import WaIcon from '@/components/WaIcon';
 
 export const metadata: Metadata = pageMetadata({
@@ -52,19 +61,24 @@ const faqs = [
   },
 ];
 
-const popularSlugs = [
+const heroPriceSlugs = [
   'chatgpt',
   'canva',
   'capcut',
   'netflix',
   'google-gemini',
-  'grok',
-  'cursor',
-  'adobe',
-  'spotify',
-  'youtube-premium',
   'nordvpn',
-  'coursera',
+];
+
+const comparisonSlugs = [
+  'chatgpt',
+  'canva',
+  'capcut',
+  'netflix',
+  'youtube-premium',
+  'google-gemini',
+  'nordvpn',
+  'cursor',
 ];
 
 export default async function HomePage() {
@@ -73,22 +87,26 @@ export default async function HomePage() {
   const hubMap = new Map(hubs.map((hub) => [hub.slug, hub]));
 
   const counts = new Map<string, number>();
-  for (const product of products) {
-    counts.set(product.category, (counts.get(product.category) ?? 0) + 1);
-  }
-
   const minByCat = new Map<string, number | null>();
   for (const cat of CATEGORIES) {
-    const prices = products
-      .filter((product) => product.category === cat.slug && product.price_pkr !== null)
-      .map((product) => product.price_pkr as number);
-    minByCat.set(cat.slug, prices.length ? Math.min(...prices) : null);
+    const items = products.filter((product) => product.category === cat.slug);
+    counts.set(cat.slug, items.length);
+    minByCat.set(cat.slug, minPriceOf(items));
   }
 
-  const popular = popularSlugs
+  const checked = products.map((product) => product.last_updated).sort().at(-1) ?? '';
+  const hubCountByCat = new Map<string, number>();
+  for (const hub of hubs) {
+    hubCountByCat.set(hub.category, (hubCountByCat.get(hub.category) ?? 0) + 1);
+  }
+
+  const heroPrices = heroPriceSlugs
     .map((slug) => hubMap.get(slug))
     .filter((hub): hub is Hub => Boolean(hub));
-  const checked = products.map((product) => product.last_updated).sort().at(-1) ?? '';
+
+  const comparisonProducts = comparisonSlugs
+    .map((slug) => hubMap.get(slug)?.products.find((product) => product.price_pkr !== null))
+    .filter((product): product is NonNullable<typeof product> => Boolean(product));
 
   const schema = serialise([
     organizationNode(),
@@ -114,179 +132,218 @@ export default async function HomePage() {
       <section className="hero">
         <div className="wrap hero__grid">
           <div className="hero__text">
-            <p className="eyebrow">Independent digital reseller · Pakistan</p>
+            <p className="hero__eyebrow">Fixed PKR pricing · WhatsApp delivery</p>
             <h1>Premium AI Tools &amp; Subscriptions in Pakistan — Pay in PKR</h1>
             <p className="lead">
               ChatGPT Plus, Canva Pro, CapCut Pro, Netflix, VPNs and 260+ tools. Pay with JazzCash or
               EasyPaisa, get it on WhatsApp — no international card needed.
             </p>
-            <div className="hero__cta">
-              <a className="btn btn--brand" href="/tools/">
-                Browse all tools
-              </a>
-              <a className="btn btn--ghost" href={waGeneric()} rel="noopener">
-                <WaIcon size={18} />
-                Chat on WhatsApp
-              </a>
-            </div>
             <button
               type="button"
-              className="hero__search"
+              className="hero-search"
               data-search-open
               aria-label="Search all tools"
             >
-              <svg
-                viewBox="0 0 24 24"
-                width="18"
-                height="18"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.9"
-                aria-hidden="true"
-              >
-                <circle cx="11" cy="11" r="6.5" />
-                <path d="m16 16 4.5 4.5" />
-              </svg>
-              <span>Search 266 tools — ChatGPT, Canva, Netflix…</span>
+              <Icon name="search" size={18} />
+              <span>Search ChatGPT, Canva, Netflix, VPN…</span>
             </button>
-          </div>
-
-          <div className="hero__panel">
-            <img
-              src="/logo-source.webp"
-              alt="AI Digital Tools logo"
-              width="360"
-              height="360"
-              loading="eager"
-              decoding="async"
-            />
-            <dl className="hero__stats">
-              <div>
-                <dt>Plans</dt>
-                <dd>{products.length}</dd>
-              </div>
-              <div>
-                <dt>Brands</dt>
-                <dd>{hubs.length}</dd>
-              </div>
-              <div>
-                <dt>Categories</dt>
-                <dd>{CATEGORIES.length}</dd>
-              </div>
-            </dl>
-            <p className="small muted">
-              Prices checked {shortDate(checked)} · {monthYear()}
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="section surface" aria-labelledby="categories-heading">
-        <div className="wrap">
-          <div className="section-head">
-            <h2 id="categories-heading">Shop by category</h2>
-            <a href="/tools/">All tools A–Z</a>
-          </div>
-          <div className="grid grid--hubs">
-            {CATEGORIES.map((cat) => (
-              <a className="cat-tile" href={categoryPath(cat.slug)} key={cat.slug}>
-                <span className="cat-tile__name">{cat.label}</span>
-                <span className="small muted">{counts.get(cat.slug) ?? 0} plans</span>
-                <PriceBlock price={minByCat.get(cat.slug) ?? null} compact />
+            <div className="hero__cta">
+              <a className="btn btn--brand" href="/price-list/">
+                Browse Full Price List
+                <Icon name="arrow-right" size={17} />
               </a>
-            ))}
+              <a className="btn btn--cta" href={waGeneric()} rel="noopener noreferrer">
+                <WaIcon size={17} />
+                Ask on WhatsApp
+              </a>
+            </div>
+            <ul className="trust-line">
+              <li>
+                <Icon name="card" size={16} />
+                Pay in PKR locally
+              </li>
+              <li>
+                <Icon name="clock" size={16} />
+                Delivery on WhatsApp
+              </li>
+              <li>
+                <Icon name="shield" size={16} />
+                Warranty shown upfront
+              </li>
+            </ul>
           </div>
-        </div>
-      </section>
 
-      <section className="section" aria-labelledby="popular-heading">
-        <div className="wrap">
-          <div className="section-head">
-            <h2 id="popular-heading">Most-searched in Pakistan</h2>
-            <a href="/tools/">See every brand</a>
-          </div>
-          <div className="grid grid--hubs">
-            {popular.map((hub) => (
-              <a className="pop" href={hubPath(hub.slug)} key={hub.slug}>
-                <span className="pop__name">{hub.name}</span>
-                <span className="small muted">{hub.products.length} plans</span>
+          <aside className="hero-prices" aria-labelledby="starting-prices">
+            <p className="hero-prices__label" id="starting-prices">
+              Today&apos;s starting prices
+            </p>
+            {heroPrices.map((hub) => (
+              <a className="price-row" href={hubPath(hub.slug)} key={hub.slug}>
+                <span>{hub.name}</span>
+                <span className="leader" />
                 <PriceBlock price={hub.minPrice} compact />
               </a>
             ))}
-          </div>
+            <p className="small muted" style={{ marginTop: 'var(--s-3)' }}>
+              {products.length} {plural(products.length, 'plan')} · {hubs.length}{' '}
+              {plural(hubs.length, 'brand')} · {CATEGORIES.length}{' '}
+              {plural(CATEGORIES.length, 'category', 'categories')}
+            </p>
+          </aside>
         </div>
       </section>
 
-      <section className="section surface" aria-labelledby="how-heading">
+      <div className="wrap">
+        <div className="verified-bar">
+          <span className="verified-bar__status">
+            <span className="verified-bar__dot" />
+            Prices verified &amp; updated: {shortDate(checked)} · {monthYear()}
+          </span>
+          <span>
+            Independent reseller — not affiliated with or endorsed by the brands listed.
+          </span>
+        </div>
+      </div>
+
+      {CATEGORIES.map((cat, index) => {
+        const catHubs = hubs
+          .filter((hub) => hub.category === cat.slug)
+          .sort((a, b) => b.products.length - a.products.length || a.name.localeCompare(b.name));
+        const visible = catHubs.slice(0, 9);
+        const hidden = catHubs.slice(9);
+
+        return (
+          <section className="cat-section" key={cat.slug} aria-labelledby={`cat-${cat.slug}`}>
+            <div className="wrap">
+              <div className="cat-section__head">
+                <span className="index-num">{String(index + 1).padStart(2, '0')}</span>
+                <h2 id={`cat-${cat.slug}`}>{cat.label}</h2>
+                <span className="cat-count">
+                  {counts.get(cat.slug) ?? 0} {plural(counts.get(cat.slug) ?? 0, 'plan')} ·{' '}
+                  {hubCountByCat.get(cat.slug) ?? 0}{' '}
+                  {plural(hubCountByCat.get(cat.slug) ?? 0, 'brand')}
+                </span>
+              </div>
+              <div className="cat-section__intro">
+                <p>{cat.blurb}</p>
+                <a className="view-all" href={categoryPath(cat.slug)}>
+                  View all {cat.label} →
+                </a>
+              </div>
+
+              <div className="brand-index">
+                {visible.map((hub) => (
+                  <a className="brand-row" href={hubPath(hub.slug)} key={hub.slug}>
+                    <span className="brand-row__name">{hub.name}</span>
+                    <span className="brand-row__meta">
+                      {hub.products.length} {plural(hub.products.length, 'plan')}
+                      {minByCat.get(cat.slug) !== null && hub.minPrice !== null
+                        ? ` · from Rs. ${hub.minPrice.toLocaleString('en-PK')}`
+                        : ' · live quote'}
+                    </span>
+                    <span className="brand-row__arrow" aria-hidden="true">
+                      <Icon name="arrow-right" size={16} />
+                    </span>
+                  </a>
+                ))}
+              </div>
+
+              {hidden.length > 0 && (
+                <details className="brand-more">
+                  <summary>
+                    Show all {catHubs.length} {plural(catHubs.length, 'brand')}
+                  </summary>
+                  <div className="brand-index">
+                    {hidden.map((hub) => (
+                      <a className="brand-row" href={hubPath(hub.slug)} key={hub.slug}>
+                        <span className="brand-row__name">{hub.name}</span>
+                        <span className="brand-row__meta">
+                          {hub.products.length} {plural(hub.products.length, 'plan')}
+                          {hub.minPrice !== null
+                            ? ` · from Rs. ${hub.minPrice.toLocaleString('en-PK')}`
+                            : ' · live quote'}
+                        </span>
+                        <span className="brand-row__arrow" aria-hidden="true">
+                          <Icon name="arrow-right" size={16} />
+                        </span>
+                      </a>
+                    ))}
+                  </div>
+                </details>
+              )}
+            </div>
+          </section>
+        );
+      })}
+
+      <section className="section" aria-labelledby="compare-heading">
+        <div className="wrap">
+          <div className="section-head">
+            <h2 id="compare-heading">Popular tool comparisons</h2>
+            <a className="view-all" href="/price-list/">
+              See the full price list →
+            </a>
+          </div>
+          <PriceTable
+            products={comparisonProducts}
+            caption="Popular plans compared by price, duration and warranty"
+          />
+        </div>
+      </section>
+
+      <section className="section" aria-labelledby="how-heading">
         <div className="wrap">
           <h2 id="how-heading">How ordering works</h2>
-          <ol className="steps">
+          <ol className="how-steps">
             <li>
-              <h3>Choose your plan</h3>
-              <p>
-                Open the brand page, compare durations and warranty, and pick the plan that fits the
-                job.
-              </p>
+              <div>
+                <strong>Choose your plan</strong>
+                <p>Open the brand page, compare durations and warranty, and pick the plan that fits the job.</p>
+              </div>
             </li>
             <li>
-              <h3>Pay in PKR</h3>
-              <p>
-                Send the order on WhatsApp. We confirm the total, then you pay with{' '}
-                {SITE.payments.join(', ')}.
-              </p>
+              <div>
+                <strong>Pay in PKR</strong>
+                <p>
+                  Send the order on WhatsApp. We confirm the total, then you pay with{' '}
+                  {SITE.payments.join(', ')}.
+                </p>
+              </div>
             </li>
             <li>
-              <h3>Receive on WhatsApp</h3>
-              <p>
-                Once payment is confirmed, we deliver your account details, key or access
-                instructions on WhatsApp.
-              </p>
+              <div>
+                <strong>Receive it on WhatsApp</strong>
+                <p>
+                  Once payment is confirmed, we deliver your account details, key or access
+                  instructions on WhatsApp.
+                </p>
+              </div>
             </li>
           </ol>
         </div>
       </section>
 
       <section className="section" aria-labelledby="why-heading">
-        <div className="wrap why">
-          <div>
-            <h2 id="why-heading">Why buyers in Pakistan use AI Digital Tools</h2>
-            <p className="muted">
-              Built around how people actually pay here — not around a foreign checkout page.
-            </p>
-          </div>
-          <ul className="why__list">
-            <li>
-              <strong>No dollar card.</strong> Every plan is priced and paid in PKR.
-            </li>
-            <li>
-              <strong>Local wallets.</strong> {SITE.payments.join(', ')} — the methods already on
-              your phone.
-            </li>
-            <li>
-              <strong>Warranty in writing.</strong> The warranty for each plan is stated on its
-              product page.
-            </li>
-            <li>
-              <strong>Human support.</strong> Questions, setup help and replacements are handled on
-              WhatsApp.
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section className="section surface" aria-labelledby="payments-heading">
         <div className="wrap">
-          <h2 id="payments-heading">Payment methods we accept</h2>
-          <ul className="chip-row">
-            {SITE.payments.map((method) => (
-              <li className="chip" key={method}>
-                {method}
-              </li>
-            ))}
-          </ul>
-          <p className="mt-6">
-            <a href="/how-to-pay/">See how to pay with each method →</a>
-          </p>
+          <h2 id="why-heading">Why buyers in Pakistan use AI Digital Tools</h2>
+          <div className="why-grid">
+            <div>
+              <strong>No dollar card needed.</strong>
+              <p>Every plan is priced and paid in PKR, with no foreign checkout page.</p>
+            </div>
+            <div>
+              <strong>Local wallets.</strong>
+              <p>{SITE.payments.join(', ')} — the methods already on your phone.</p>
+            </div>
+            <div>
+              <strong>Warranty in writing.</strong>
+              <p>The warranty for each plan is stated on its product page before you pay.</p>
+            </div>
+            <div>
+              <strong>Human support.</strong>
+              <p>Questions, setup help and replacements are handled on WhatsApp.</p>
+            </div>
+          </div>
         </div>
       </section>
 

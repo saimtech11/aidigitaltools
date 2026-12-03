@@ -1,16 +1,8 @@
 import { CATEGORIES } from '@/config/categories';
 import { SITE } from '@/config/site';
-import type { Hub } from '@/lib/catalog';
 import { waGeneric } from '@/lib/wa';
 
-type FooterProps = {
-  hubs: Hub[];
-};
-
-export default function Footer({ hubs }: FooterProps) {
-  const topHubs = [...hubs]
-    .sort((a, b) => b.products.length - a.products.length || a.name.localeCompare(b.name))
-    .slice(0, 20);
+export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
@@ -18,7 +10,7 @@ export default function Footer({ hubs }: FooterProps) {
       <div className="wrap">
         <div className="site-footer__grid">
           <div>
-            <h2>Shop by category</h2>
+            <h2>Categories</h2>
             <ul>
               {CATEGORIES.map((cat) => (
                 <li key={cat.slug}>
@@ -29,18 +21,31 @@ export default function Footer({ hubs }: FooterProps) {
           </div>
 
           <div>
-            <h2>Popular brands</h2>
+            <h2>Explore</h2>
             <ul>
-              {topHubs.map((hub) => (
-                <li key={hub.slug}>
-                  <a href={`/${hub.slug}/`}>{hub.name} price in Pakistan</a>
-                </li>
-              ))}
+              <li>
+                <a href="/price-list/">Full price list</a>
+              </li>
+              <li>
+                <a href="/compare/">Compare plans</a>
+              </li>
+              <li>
+                <a href="/category/ai-chat-assistants/">All categories</a>
+              </li>
+              <li>
+                <a href="/blog/">Blog &amp; guides</a>
+              </li>
+              <li>
+                <a href="/tools/">All tools A–Z</a>
+              </li>
+              <li>
+                <a href="/tools/#hubs">All brands</a>
+              </li>
             </ul>
           </div>
 
           <div>
-            <h2>Help &amp; policies</h2>
+            <h2>Trust &amp; support</h2>
             <ul>
               <li>
                 <a href="/how-to-pay/">How to pay</a>
@@ -49,10 +54,10 @@ export default function Footer({ hubs }: FooterProps) {
                 <a href="/warranty-policy/">Warranty &amp; replacement</a>
               </li>
               <li>
-                <a href="/faq/">FAQ</a>
+                <a href="/faq/">FAQs</a>
               </li>
               <li>
-                <a href="/about/">About us</a>
+                <a href="/about/">About</a>
               </li>
               <li>
                 <a href="/contact/">Contact</a>
@@ -67,14 +72,14 @@ export default function Footer({ hubs }: FooterProps) {
           </div>
 
           <div>
-            <h2>Order on WhatsApp</h2>
+            <h2>About AI Digital Tools</h2>
             <p className="small muted">
-              Message us with the plan you want. We confirm the price, share payment details and deliver on
-              WhatsApp.
+              An independent reseller of AI tools and digital subscriptions in Pakistan. Fixed PKR
+              prices, local wallets, and delivery on WhatsApp.
             </p>
             <p className="small">
-              <a href={waGeneric()} rel="noopener">
-                {SITE.whatsappDisplay}
+              <a href={waGeneric()} rel="noopener noreferrer">
+                WhatsApp: {SITE.whatsappDisplay}
               </a>
             </p>
             <p className="small muted">Pay with {SITE.payments.join(' · ')}.</p>
@@ -85,7 +90,11 @@ export default function Footer({ hubs }: FooterProps) {
           <span>
             © {year} {SITE.name}. Prices in PKR; USD figures are approximate.
           </span>
-          <span>Independent reseller — brand names belong to their respective owners.</span>
+          <span>
+            AI Digital Tools is an independent reseller and is not affiliated with or endorsed by
+            OpenAI, Google, Anthropic, xAI, Adobe, Netflix or any other brand owner. All trademarks
+            belong to their owners.
+          </span>
         </div>
       </div>
     </footer>

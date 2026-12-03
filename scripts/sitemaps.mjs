@@ -47,6 +47,9 @@ const hubEntries = [...hubs.values()].map((h) => ({ loc: `/${h.slug}/`, lastmod:
 const categoryEntries = [...categories.values()].map((c) => ({ loc: `/category/${c.slug}/`, lastmod: c.last }));
 const pageEntries = [
   { loc: '/', lastmod: today },
+  { loc: '/price-list/', lastmod: today },
+  { loc: '/compare/', lastmod: today },
+  { loc: '/blog/', lastmod: today },
   { loc: '/tools/', lastmod: today },
   { loc: '/how-to-pay/', lastmod: today },
   { loc: '/warranty-policy/', lastmod: today },

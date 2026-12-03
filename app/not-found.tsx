@@ -41,17 +41,15 @@ export default function NotFound() {
           <button type="button" className="btn btn--brand" data-search-open>
             Search all tools
           </button>
-          <a className="btn btn--ghost" href="/tools/">
+          <a className="btn btn--line" href="/tools/">
             Browse A–Z
           </a>
         </p>
         <h2>Top categories</h2>
-        <ul className="chip-row">
+        <ul className="related-list">
           {CATEGORIES.slice(0, 8).map((cat) => (
             <li key={cat.slug}>
-              <a className="chip" href={categoryPath(cat.slug)}>
-                {cat.label}
-              </a>
+              <a href={categoryPath(cat.slug)}>{cat.label}</a>
             </li>
           ))}
         </ul>

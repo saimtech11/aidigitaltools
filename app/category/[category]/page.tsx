@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SITE } from '@/config/site';
 import { CATEGORIES, type Category } from '@/config/categories';
-import { allProducts, categoryPath, getHubs, hubPath, minPriceOf, type Hub } from '@/lib/catalog';
+import { allProducts, categoryPath, getHubs, minPriceOf } from '@/lib/catalog';
 import { categoryCrumbs } from '@/lib/crumbs';
 import {
   breadcrumbNode,
@@ -13,12 +13,12 @@ import {
   webPageNode,
   websiteNode,
 } from '@/lib/schema';
-import { formatPKR, fitTitle, shortDate, truncate } from '@/lib/format';
+import { formatPKR, fitTitle, plural, shortDate, truncate } from '@/lib/format';
 import { pageMetadata } from '@/lib/metadata';
+import { toPlanRow } from '@/lib/plans';
 import Breadcrumbs from '@/components/Breadcrumbs';
-import ProductCard from '@/components/ProductCard';
+import PlanExplorer from '@/components/PlanExplorer';
 import Faq from '@/components/Faq';
-import PriceBlock from '@/components/PriceBlock';
 
 type CategoryPageProps = {
   params: Promise<{ category: string }>;
@@ -83,7 +83,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       a:
         min === null
           ? `Plans in this category are quote-priced in PKR. Message on WhatsApp with the tool you need and we will confirm today's price.`
-          : `Prices in this category start at ${formatPKR(min)} across ${items.length} plans. USD figures are approximate; the amount you pay is always in PKR.`,
+          : `Prices in this category start at ${formatPKR(min)} across ${items.length} ${plural(items.length, 'plan')}. USD figures are approximate; the amount you pay is always in PKR.`,
     },
     {
       q: `Which brands are available in this category?`,
@@ -120,60 +120,42 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
     faqNode(faqs, url),
   ]);
 
-  const related = CATEGORIES.filter((item) => item.slug !== category.slug).slice(0, 3);
+  const related = CATEGORIES.filter((item) => item.slug !== category.slug).slice(0, 4);
 
   return (
     <>
-      <div className="wrap category">
+      <div className="wrap">
         <Breadcrumbs items={crumbs} />
 
-        <header className="category__head">
+        <header className="category-head">
           <h1>{category.h1}</h1>
           <p className="lede">{category.blurb}</p>
-          <p className="small muted">
-            {items.length} plans across {categoryHubs.length} brands
+          <p className="muted small">
+            {items.length} {plural(items.length, 'plan')} across{' '}
+            {categoryHubs.length} {plural(categoryHubs.length, 'brand')}
             {min !== null && ` · From ${formatPKR(min)}`} · Prices checked {shortDate(checked)}
           </p>
         </header>
 
-        <section aria-labelledby="brands">
-          <h2 id="brands">Brands in {category.label}</h2>
-          <div className="grid grid--hubs">
-            {categoryHubs.map((hub: Hub) => (
-              <a className="hub-tile" href={hubPath(hub.slug)} key={hub.slug}>
-                <span className="hub-tile__name">{hub.name}</span>
-                <span className="small muted">{hub.products.length} plans</span>
-                <PriceBlock price={hub.minPrice} compact />
-              </a>
-            ))}
-          </div>
-        </section>
-
-        <section className="all" aria-labelledby="all-products">
-          <h2 id="all-products">All {category.label.toLowerCase()} plans</h2>
-          <div className="grid grid--cards">
-            {items.map((product) => (
-              <ProductCard product={product} key={product.id} />
-            ))}
-          </div>
-        </section>
+        <PlanExplorer rows={items.map(toPlanRow)} mode="category" />
 
         <Faq heading={`${category.label} buying questions`} faqs={faqs} id="category-faq" />
 
-        <section aria-labelledby="related-cats">
-          <h2 id="related-cats">Related categories</h2>
-          <ul className="chip-row">
+        <section className="section section--tight" aria-labelledby="related-cats">
+          <div className="section-head">
+            <h2 id="related-cats">Related categories</h2>
+          </div>
+          <ul className="related-list">
             {related.map((item) => (
               <li key={item.slug}>
-                <a className="chip" href={categoryPath(item.slug)}>
-                  {item.label}
-                </a>
+                <a href={categoryPath(item.slug)}>{item.label}</a>
               </li>
             ))}
             <li>
-              <a className="chip" href="/tools/">
-                All tools A–Z
-              </a>
+              <a href="/price-list/">Full price list</a>
+            </li>
+            <li>
+              <a href="/tools/">All tools A–Z</a>
             </li>
           </ul>
         </section>

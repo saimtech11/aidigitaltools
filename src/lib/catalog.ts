@@ -38,6 +38,10 @@ export function maxPriceOf(products: CatalogProduct[]): number | null {
   return prices.length ? Math.max(...prices) : null;
 }
 
+export function isOrderable(availability: string): boolean {
+  return availability !== 'OutOfStock' && availability !== 'SoldOut';
+}
+
 let hubsCache: Hub[] | null = null;
 
 export async function getHubs(): Promise<Hub[]> {

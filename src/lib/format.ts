@@ -47,6 +47,11 @@ export function fitTitle(candidates: string[], max = 62): string {
   return (space > max * 0.6 ? cut.slice(0, space) : cut).trim() + '…';
 }
 
+/** Picks the singular or plural word for a count, without repeating the number. */
+export function plural(count: number, singular: string, pluralForm = `${singular}s`): string {
+  return count === 1 ? singular : pluralForm;
+}
+
 export function truncate(text: string, max: number): string {
   if (text.length <= max) return text;
   const cut = text.slice(0, max - 1);

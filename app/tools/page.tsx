@@ -72,6 +72,10 @@ export default async function ToolsPage() {
           Every plan on AI Digital Tools, in one list. Filter by tool or brand name, then open the
           plan for prices, warranty and payment details. All prices are in PKR.
         </p>
+        <p className="ledger-note">
+          Looking for one table? Open the <a href="/price-list/">full price list</a> or{' '}
+          <a href="/compare/">compare plans side by side</a>.
+        </p>
 
         <ToolsFilter total={products.length} />
 
@@ -110,10 +114,10 @@ export default async function ToolsPage() {
 
         <section id="hubs" className="hubs-index">
           <h2>All {hubs.length} brands</h2>
-          <ul className="chip-row">
+          <ul className="related-list">
             {hubs.map((hub) => (
               <li key={hub.slug}>
-                <a className="chip" href={hubPath(hub.slug)}>
+                <a href={hubPath(hub.slug)}>
                   {hub.name} ({hub.products.length})
                 </a>
               </li>

@@ -6,10 +6,11 @@ export default function FloatingWa() {
     <a
       className="wa-float"
       href={waGeneric()}
-      rel="noopener"
+      rel="noopener noreferrer"
       aria-label="Chat with AI Digital Tools on WhatsApp"
     >
-      <WaIcon size={24} />
+      <WaIcon size={22} />
+      <span>Chat with us</span>
     </a>
   );
 }
