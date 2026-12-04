@@ -463,5 +463,10 @@
     "webp": "/logos/pakistan-esim.webp",
     "png": "/logos/pakistan-esim.png",
     "small": "/logos/pakistan-esim-48.webp"
+  },
+  "whatsapp-channel-followers": {
+    "webp": "/logos/whatsapp-channel-followers.webp",
+    "png": "/logos/whatsapp-channel-followers.png",
+    "small": "/logos/whatsapp-channel-followers-48.webp"
   }
 }

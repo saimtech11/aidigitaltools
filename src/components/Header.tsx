@@ -137,6 +137,15 @@ export default function Header({
             <kbd>Ctrl K</kbd>
           </button>
 
+          <a
+            className="icon-btn home-icon-mobile"
+            href="/"
+            aria-label="Home"
+            aria-current={current === '/' ? 'page' : undefined}
+          >
+            <Icon name="home" size={18} />
+          </a>
+
           <button
             type="button"
             className="icon-btn search-icon-mobile"

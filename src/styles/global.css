@@ -535,6 +535,14 @@ select {
   display: inline-flex;
 }
 
+.home-icon-mobile {
+  display: inline-flex;
+}
+
+.home-icon-mobile[aria-current='page'] {
+  color: var(--brand);
+}
+
 .currency-switch {
   display: inline-flex;
   border: 1px solid var(--line-2);
@@ -708,6 +716,7 @@ select {
   }
 
   .search-icon-mobile,
+  .home-icon-mobile,
   .menu-btn {
     display: none;
   }

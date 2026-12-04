@@ -103,7 +103,7 @@ Edit `USD_PKR_RATE` in `.env` and rebuild. USD values are display-only; all sche
 
 ### Brand logos
 
-`reference/logo-sheet.png` is the source for the brand tiles. `npm run logos` crops each tile, composites it on a clean white square and writes 128px WebP/PNG plus a 96px WebP to `public/logos/`. It also rewrites `src/data/logos.json`, which maps every hub slug to its files. `src/lib/logos.ts` supplies monograms for hubs that have no tile, and the four PakAITools-branded tiles in the sheet are intentionally skipped. Brand marks that are not on the sheet (TikTok, Bigo Live, the travel-SIM tile and the shared Claude mark) are downloaded into `reference/brand-logos/` and listed in the `MANUAL` map inside `scripts/slice-logos.mjs`. Re-run the script only when the sheet or those sources change; the normal build uses the committed files.
+`reference/logo-sheet.png` is the source for the brand tiles. `npm run logos` crops each tile, composites it on a clean white square and writes 128px WebP/PNG plus a 96px WebP to `public/logos/`. It also rewrites `src/data/logos.json`, which maps every hub slug to its files. `src/lib/logos.ts` supplies monograms for hubs that have no tile, and the four PakAITools-branded tiles in the sheet are intentionally skipped. Brand marks that are not on the sheet (TikTok, WhatsApp, Bigo Live, the travel-SIM tile and the shared Claude mark) are downloaded into `reference/brand-logos/` and listed in the `MANUAL` map inside `scripts/slice-logos.mjs`. Re-run the script only when the sheet or those sources change; the normal build uses the committed files.
 
 ---
 

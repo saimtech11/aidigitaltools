@@ -6,7 +6,6 @@ const LOGOS = manifest as Record<string, LogoEntry>;
 
 /** Our own monograms for hubs that have no brand tile in the supplied sheet. */
 const MONOGRAMS: Record<string, string> = {
-  'whatsapp-channel-followers': 'WC',
   'multi-model-api-gateway': 'MM',
 };
 

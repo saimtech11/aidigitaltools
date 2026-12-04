@@ -129,6 +129,11 @@ const MANUAL = [
   },
   { slugs: ['bigo-live'], file: 'reference/brand-logos/bigo-live.png', padding: 12 },
   { slugs: ['pakistan-esim'], file: 'reference/brand-logos/travel-sim.svg', padding: 8 },
+  {
+    slugs: ['whatsapp-channel-followers'],
+    file: 'reference/brand-logos/whatsapp.svg',
+    padding: 14,
+  },
 ];
 
 const slugFor = (tile) => (Array.isArray(tile) ? tile : [tile]);
@@ -353,7 +358,7 @@ async function main() {
     }
   }
 
-  const MONOGRAM_HUBS = ['whatsapp-channel-followers', 'multi-model-api-gateway'];
+  const MONOGRAM_HUBS = ['multi-model-api-gateway'];
 
   for (const slug of MONOGRAM_HUBS) {
     if (!manifest[slug]) missingTiles.push(slug);
