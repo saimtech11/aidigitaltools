@@ -1,0 +1,172 @@
+{
+  "id": 271,
+  "name": "Claude Pro – 1 Month (Private Account)",
+  "brand": "Claude",
+  "brand_owner": "Anthropic",
+  "group": "claude",
+  "category": "ai-chat-assistants",
+  "hub_name": "Claude",
+  "hub_slug": "claude",
+  "price_pkr": 2300,
+  "availability": "InStock",
+  "sku": "CL-PRO-1M",
+  "slug": "claude-pro-one-month-private-account",
+  "seo_title": "Claude Pro 1 Month – Rs. 2,300 | Private Account",
+  "meta_description": "Claude Pro for one month on a private account with Opus and Sonnet, Projects and higher limits. Rs. 2,300 in Pakistan with a 25-day warranty.",
+  "h1": "Claude Pro for One Month on a Private Account",
+  "subheadline": "Anthropic's assistant with Opus, Sonnet, Projects and file uploads — paid in PKR, delivered on WhatsApp.",
+  "one_line_answer": "Claude Pro for 1 month costs Rs. 2,300 at AI Digital Tools. It is a private single-user account with Claude Opus and Sonnet, Projects, file uploads and higher usage limits, delivered on WhatsApp with a 25-day replacement warranty.",
+  "spec": {
+    "Price": "Rs. 2,300",
+    "Duration": "30 days",
+    "Warranty": "25-day replacement",
+    "Type": "Private account (single user)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "What Claude Pro Adds",
+      "paragraphs": [
+        "The free Claude tier is fine for short questions. Pro raises the usage ceiling, unlocks the strongest Opus model and adds Projects so long documents, notes and instructions stay together instead of being pasted again for every chat.",
+        "It suits students writing literature reviews, developers debugging a codebase, and freelancers drafting proposals or client emails in English or Roman Urdu."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Included in the Account",
+      "intro": "You get a working login, not a shared browser session.",
+      "items": [
+        "Claude Opus and Sonnet model access",
+        "Projects with saved files and custom instructions",
+        "Document, PDF and image uploads",
+        "Longer conversations before you hit the usage limit",
+        "Early access to new Claude features as Anthropic ships them"
+      ],
+      "note": "Model names and limits follow Anthropic's current plans and can change during the month."
+    },
+    {
+      "type": "timeline",
+      "heading": "How Ordering Works",
+      "intro": "",
+      "items": [
+        {
+          "when": "Message — Send the plan name and SKU CL-PRO-1M on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Send Rs. 2,300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Receive — We send the private login details on the same WhatsApp thread, usually within minutes during working hours.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Account Rules",
+      "intro": "",
+      "items": [
+        "One person only. Sharing the login with friends or family voids the warranty.",
+        "Do not change the email address, password or recovery settings.",
+        "Keep the conversation history you want to reuse by copying it or moving it into a Project.",
+        "If the login stops working, send a screenshot on WhatsApp and we replace the account inside the warranty window."
+      ],
+      "note": ""
+    },
+    {
+      "type": "text",
+      "heading": "Replacement Warranty",
+      "paragraphs": [
+        "The plan carries a 25-day replacement warranty. If Claude Pro access is lost through no fault of yours, message us with a screenshot and we restore or replace the account. The warranty covers access problems, not changes you make to the login details."
+      ]
+    }
+  ],
+  "faq_heading": "Claude Pro Monthly FAQ",
+  "faqs": [
+    {
+      "q": "How much is Claude Pro in Pakistan?",
+      "a": "Rs. 2,300 for one month on a private account at AI Digital Tools."
+    },
+    {
+      "q": "Is this an official Claude subscription?",
+      "a": "It is a private Claude Pro account supplied by our reseller team. You use the official Claude website and app with the login we send."
+    },
+    {
+      "q": "Does Claude Pro work on my phone?",
+      "a": "Yes. Claude works in a browser and in the official iOS and Android apps. Log in with the details we send."
+    },
+    {
+      "q": "Can I use it on more than one device?",
+      "a": "One person may use the account, but sharing it with another person voids the warranty."
+    },
+    {
+      "q": "Claude Pro ki price kya hai?",
+      "a": "Rs. 2,300 ek mahine ke liye, private account, WhatsApp par delivery."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "claude pro price pakistan",
+      "claude pro 1 month"
+    ],
+    "Compare": [
+      "claude pro vs chatgpt plus",
+      "claude opus vs sonnet"
+    ],
+    "How-to": [
+      "how to use claude projects",
+      "claude pro login"
+    ],
+    "Local / Roman Urdu": [
+      "claude sasta",
+      "claude account pakistan"
+    ]
+  },
+  "entities": [
+    "Claude",
+    "Claude Pro",
+    "Anthropic",
+    "Claude Opus",
+    "Claude Sonnet",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "claude-pro-one-month-private-account.webp",
+      "alt": "Claude Pro – 1 Month (Private Account), Rs 2,300"
+    }
+  ],
+  "share": {
+    "title": "Claude Pro 1 month – Rs. 2,300",
+    "description": "Private Claude Pro account in PKR.",
+    "type": "product"
+  },
+  "schema_description": "One-month private Claude Pro account with Opus and Sonnet access, Projects and file uploads, 25-day replacement warranty.",
+  "last_updated": "2026-12-04",
+  "blog_ideas": [
+    "Claude Pro vs ChatGPT Plus in Pakistan",
+    "Using Claude Projects for University Work",
+    "Claude Opus vs Sonnet: Which Model to Pick"
+  ],
+  "howto": {
+    "name": "How Ordering Works",
+    "steps": [
+      {
+        "name": "Message",
+        "text": "Send the plan name and SKU CL-PRO-1M on WhatsApp."
+      },
+      {
+        "name": "Pay",
+        "text": "Send Rs. 2,300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Receive",
+        "text": "We send the private login details on the same WhatsApp thread."
+      }
+    ]
+  }
+}

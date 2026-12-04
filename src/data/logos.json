@@ -423,5 +423,45 @@
     "webp": "/logos/grok-api.webp",
     "png": "/logos/grok-api.png",
     "small": "/logos/grok-api-48.webp"
+  },
+  "claude": {
+    "webp": "/logos/claude.webp",
+    "png": "/logos/claude.png",
+    "small": "/logos/claude-48.webp"
+  },
+  "all-in-one-ai-extension": {
+    "webp": "/logos/all-in-one-ai-extension.webp",
+    "png": "/logos/all-in-one-ai-extension.png",
+    "small": "/logos/all-in-one-ai-extension-48.webp"
+  },
+  "tiktok-views": {
+    "webp": "/logos/tiktok-views.webp",
+    "png": "/logos/tiktok-views.png",
+    "small": "/logos/tiktok-views-48.webp"
+  },
+  "tiktok-likes": {
+    "webp": "/logos/tiktok-likes.webp",
+    "png": "/logos/tiktok-likes.png",
+    "small": "/logos/tiktok-likes-48.webp"
+  },
+  "tiktok-followers": {
+    "webp": "/logos/tiktok-followers.webp",
+    "png": "/logos/tiktok-followers.png",
+    "small": "/logos/tiktok-followers-48.webp"
+  },
+  "tiktok-coins": {
+    "webp": "/logos/tiktok-coins.webp",
+    "png": "/logos/tiktok-coins.png",
+    "small": "/logos/tiktok-coins-48.webp"
+  },
+  "bigo-live": {
+    "webp": "/logos/bigo-live.webp",
+    "png": "/logos/bigo-live.png",
+    "small": "/logos/bigo-live-48.webp"
+  },
+  "pakistan-esim": {
+    "webp": "/logos/pakistan-esim.webp",
+    "png": "/logos/pakistan-esim.png",
+    "small": "/logos/pakistan-esim-48.webp"
   }
 }

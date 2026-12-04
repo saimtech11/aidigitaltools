@@ -115,6 +115,22 @@ const SIZE = 128;
 const SMALL = 96;
 const PADDING = 10; // keeps the logo away from the tile edge, like the sheet
 
+/**
+ * Brand marks that are not on the supplied sheet. `from` copies an existing
+ * generated tile (the Claude mark already exists for claude-api); `file` is an
+ * SVG/PNG downloaded into reference/brand-logos.
+ */
+const MANUAL = [
+  { slugs: ['claude', 'all-in-one-ai-extension'], from: 'claude-api' },
+  {
+    slugs: ['tiktok-views', 'tiktok-likes', 'tiktok-followers', 'tiktok-coins'],
+    file: 'reference/brand-logos/tiktok.svg',
+    padding: 14,
+  },
+  { slugs: ['bigo-live'], file: 'reference/brand-logos/bigo-live.png', padding: 12 },
+  { slugs: ['pakistan-esim'], file: 'reference/brand-logos/travel-sim.svg', padding: 8 },
+];
+
 const slugFor = (tile) => (Array.isArray(tile) ? tile : [tile]);
 
 function clusters(flags, maxGap) {
@@ -272,17 +288,72 @@ async function main() {
     process.exit(1);
   }
 
-  const MONOGRAM_HUBS = [
-    'tiktok-views',
-    'tiktok-likes',
-    'tiktok-followers',
-    'tiktok-coins',
-    'whatsapp-channel-followers',
-    'bigo-live',
-    'pakistan-esim',
-    'multi-model-api-gateway',
-    'all-in-one-ai-extension',
-  ];
+  // Manual brand marks that are not on the sheet.
+  const manualSlugs = [];
+  for (const entry of MANUAL) {
+    if (entry.from) {
+      const source = path.join(outDir, `${entry.from}.png`);
+      if (!fs.existsSync(source)) {
+        console.error(`Manual logo source tile missing: ${source}`);
+        process.exit(1);
+      }
+      const buffer = fs.readFileSync(source);
+      for (const slug of entry.slugs) {
+        await sharp(buffer).webp({ quality: 92 }).toFile(path.join(outDir, `${slug}.webp`));
+        await sharp(buffer).png().toFile(path.join(outDir, `${slug}.png`));
+        await sharp(buffer)
+          .resize(SMALL, SMALL)
+          .webp({ quality: 92 })
+          .toFile(path.join(outDir, `${slug}-48.webp`));
+        manifest[slug] = {
+          webp: `/logos/${slug}.webp`,
+          png: `/logos/${slug}.png`,
+          small: `/logos/${slug}-48.webp`,
+        };
+        manualSlugs.push(slug);
+      }
+      continue;
+    }
+
+    const sourcePath = path.join(root, entry.file);
+    if (!fs.existsSync(sourcePath)) {
+      console.error(`Manual logo file missing: ${sourcePath}`);
+      process.exit(1);
+    }
+    const pad = entry.padding ?? PADDING;
+    const logo = await sharp(sourcePath)
+      .resize({ width: SIZE - pad * 2, height: SIZE - pad * 2, fit: 'inside' })
+      .png()
+      .toBuffer();
+    const tileBuffer = await sharp({
+      create: {
+        width: SIZE,
+        height: SIZE,
+        channels: 4,
+        background: { r: 255, g: 255, b: 255, alpha: 1 },
+      },
+    })
+      .composite([{ input: logo, gravity: 'center' }])
+      .png()
+      .toBuffer();
+
+    for (const slug of entry.slugs) {
+      await sharp(tileBuffer).webp({ quality: 92 }).toFile(path.join(outDir, `${slug}.webp`));
+      await sharp(tileBuffer).png().toFile(path.join(outDir, `${slug}.png`));
+      await sharp(tileBuffer)
+        .resize(SMALL, SMALL)
+        .webp({ quality: 92 })
+        .toFile(path.join(outDir, `${slug}-48.webp`));
+      manifest[slug] = {
+        webp: `/logos/${slug}.webp`,
+        png: `/logos/${slug}.png`,
+        small: `/logos/${slug}-48.webp`,
+      };
+      manualSlugs.push(slug);
+    }
+  }
+
+  const MONOGRAM_HUBS = ['whatsapp-channel-followers', 'multi-model-api-gateway'];
 
   for (const slug of MONOGRAM_HUBS) {
     if (!manifest[slug]) missingTiles.push(slug);
@@ -291,6 +362,7 @@ async function main() {
   fs.writeFileSync(dataFile, JSON.stringify(manifest, null, 2) + '\n');
 
   console.log(`Sliced ${usedTiles.length} usable tiles into ${Object.keys(manifest).length} logo files.`);
+  console.log(`Added ${manualSlugs.length} manual tiles: ${manualSlugs.join(', ')}.`);
   console.log(`Skipped ${TILES.filter((tile) => tile === null).length} PakAITools tiles.`);
   console.log(`Monogram fallbacks (${missingTiles.length}): ${missingTiles.join(', ')}`);
   if (usedTiles.length !== 81) {

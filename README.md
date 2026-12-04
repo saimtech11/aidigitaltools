@@ -87,6 +87,8 @@ The source of truth is the catalogue export in `data_raw/`:
 
 Each JSON record is validated by Zod in `src/lib/content.ts`. A malformed record fails the build with a readable error instead of rendering broken pages.
 
+Plans that are not in the catalogue export yet live in `data/extra/`. `npm run data` merges them after parsing `data_raw/`, so they survive regeneration. Add the file there, not directly in `data/products/`.
+
 ### Product data rules
 
 - Never rewrite product copy, prices, warranty or plan type. The templates render the supplied copy verbatim.
@@ -101,7 +103,7 @@ Edit `USD_PKR_RATE` in `.env` and rebuild. USD values are display-only; all sche
 
 ### Brand logos
 
-`reference/logo-sheet.png` is the source for the brand tiles. `npm run logos` crops each tile, composites it on a clean white square and writes 128px WebP/PNG plus a 96px WebP to `public/logos/`. It also rewrites `src/data/logos.json`, which maps every hub slug to its files. `src/lib/logos.ts` supplies monograms for hubs that have no tile, and the four PakAITools-branded tiles in the sheet are intentionally skipped. Re-run the script only when the sheet changes; the normal build uses the committed files.
+`reference/logo-sheet.png` is the source for the brand tiles. `npm run logos` crops each tile, composites it on a clean white square and writes 128px WebP/PNG plus a 96px WebP to `public/logos/`. It also rewrites `src/data/logos.json`, which maps every hub slug to its files. `src/lib/logos.ts` supplies monograms for hubs that have no tile, and the four PakAITools-branded tiles in the sheet are intentionally skipped. Brand marks that are not on the sheet (TikTok, Bigo Live, the travel-SIM tile and the shared Claude mark) are downloaded into `reference/brand-logos/` and listed in the `MANUAL` map inside `scripts/slice-logos.mjs`. Re-run the script only when the sheet or those sources change; the normal build uses the committed files.
 
 ---
 

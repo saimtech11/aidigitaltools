@@ -472,6 +472,29 @@ for (const part of parts) {
   n++;
 }
 
+/**
+ * Curated products that are not in the source catalogue yet. They live in
+ * data/extra/ so regenerating from data_raw/ never overwrites them.
+ */
+const EXTRA = path.join(ROOT, 'data/extra');
+let extraCount = 0;
+if (fs.existsSync(EXTRA)) {
+  for (const file of fs.readdirSync(EXTRA).filter((name) => name.endsWith('.json')).sort()) {
+    const extra = JSON.parse(fs.readFileSync(path.join(EXTRA, file), 'utf8'));
+    if (!extra.id || !extra.slug || !extra.hub_slug || !extra.category) {
+      throw new Error(`data/extra/${file} is missing id, slug, hub_slug or category`);
+    }
+    const target = path.join(OUT, String(extra.id).padStart(3, '0') + '.json');
+    if (fs.existsSync(target)) {
+      throw new Error(`data/extra/${file} uses id ${extra.id}, which already exists in the catalogue`);
+    }
+    fs.writeFileSync(target, JSON.stringify(extra, null, 2) + '\n');
+    n++;
+    extraCount++;
+  }
+}
+if (extraCount) console.log(`Merged ${extraCount} curated products from data/extra.`);
+
 fs.writeFileSync(path.join(ROOT, 'data/build-report.json'), JSON.stringify(report, null, 2));
 console.log(`Wrote ${n} products.`);
 console.log(`Bad: ${report.bad.length}`, report.bad.slice(0, 5));

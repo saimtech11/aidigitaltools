@@ -267,12 +267,6 @@ export default async function HomePage() {
                 </span>
               </div>
               <p className="cat-block__intro">{cat.blurb}</p>
-              <div className="cat-block__actions">
-                <a className="view-all view-all--btn" href={categoryPath(cat.slug)}>
-                  View all {cat.label}
-                  <Icon name="arrow-right" size={15} />
-                </a>
-              </div>
 
               <div className="cat-grid">
                 {visible.map((hub) => (
@@ -308,6 +302,13 @@ export default async function HomePage() {
                   </div>
                 </details>
               )}
+
+              <div className="cat-block__actions">
+                <a className="view-all view-all--btn" href={categoryPath(cat.slug)}>
+                  View all {cat.label}
+                  <Icon name="arrow-right" size={15} />
+                </a>
+              </div>
             </div>
           </section>
         );

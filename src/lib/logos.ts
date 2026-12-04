@@ -6,15 +6,8 @@ const LOGOS = manifest as Record<string, LogoEntry>;
 
 /** Our own monograms for hubs that have no brand tile in the supplied sheet. */
 const MONOGRAMS: Record<string, string> = {
-  'tiktok-views': 'TV',
-  'tiktok-likes': 'TL',
-  'tiktok-followers': 'TF',
-  'tiktok-coins': 'TC',
   'whatsapp-channel-followers': 'WC',
-  'bigo-live': 'BL',
-  'pakistan-esim': 'eS',
   'multi-model-api-gateway': 'MM',
-  'all-in-one-ai-extension': 'AI',
 };
 
 export function logoFor(slug: string): LogoEntry | null {

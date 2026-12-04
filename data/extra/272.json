@@ -1,0 +1,172 @@
+{
+  "id": 272,
+  "name": "Claude Pro – 3 Months (Private Account)",
+  "brand": "Claude",
+  "brand_owner": "Anthropic",
+  "group": "claude",
+  "category": "ai-chat-assistants",
+  "hub_name": "Claude",
+  "hub_slug": "claude",
+  "price_pkr": 6300,
+  "availability": "InStock",
+  "sku": "CL-PRO-3M",
+  "slug": "claude-pro-three-months-private-account",
+  "seo_title": "Claude Pro 3 Months – Rs. 6,300 | Private Account",
+  "meta_description": "Three months of Claude Pro on a private account: Opus and Sonnet, Projects and higher limits. Rs. 6,300 in Pakistan with an 80-day warranty.",
+  "h1": "Three Months of Claude Pro, Paid Once",
+  "subheadline": "A semester or a freelance quarter on one private Claude account, with the price fixed in PKR.",
+  "one_line_answer": "Claude Pro for 3 months costs Rs. 6,300 at AI Digital Tools. It is a private single-user account with Claude Opus and Sonnet, Projects, file uploads and higher usage limits, delivered on WhatsApp with an 80-day replacement warranty.",
+  "spec": {
+    "Price": "Rs. 6,300",
+    "Duration": "90 days",
+    "Warranty": "80-day replacement",
+    "Type": "Private account (single user)",
+    "Pay With": "JazzCash, EasyPaisa, SadaPay, NayaPay, Raast",
+    "Help Desk": "WhatsApp +92 304 3140460"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "One Payment, a Full Quarter",
+      "paragraphs": [
+        "A three-month plan costs Rs. 6,300, about Rs. 2,100 a month. It saves you two renewals and keeps the same private account for a full semester, a freelance quarter or a long writing project.",
+        "Nothing changes in the middle of the term: the same login keeps Claude Opus, Sonnet, Projects and file uploads for the full 90 days."
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Included in the Account",
+      "intro": "",
+      "items": [
+        "Claude Opus and Sonnet model access",
+        "Projects with saved files and custom instructions",
+        "Document, PDF and image uploads",
+        "Higher usage limits than the free tier",
+        "Early access to new Claude features during the term"
+      ],
+      "note": "Model names and limits follow Anthropic's current plans and can change during the term."
+    },
+    {
+      "type": "timeline",
+      "heading": "How Ordering Works",
+      "intro": "",
+      "items": [
+        {
+          "when": "Message — Send the plan name and SKU CL-PRO-3M on WhatsApp.",
+          "what": ""
+        },
+        {
+          "when": "Pay — Send Rs. 6,300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt.",
+          "what": ""
+        },
+        {
+          "when": "Receive — We send the private login details and confirm the 90-day term on WhatsApp.",
+          "what": ""
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "heading": "Account Rules",
+      "intro": "",
+      "items": [
+        "One person only. Sharing the login voids the warranty.",
+        "Do not change the email address, password or recovery settings.",
+        "Copy any important chats before the term ends.",
+        "For access problems, send a screenshot on WhatsApp and we replace the account inside the warranty window."
+      ],
+      "note": ""
+    },
+    {
+      "type": "text",
+      "heading": "Replacement Warranty",
+      "paragraphs": [
+        "The plan carries an 80-day replacement warranty, so most of the term is covered. If Claude Pro access is lost through no fault of yours, message us with a screenshot and we restore or replace the account. Login changes made by the buyer are not covered."
+      ]
+    }
+  ],
+  "faq_heading": "Claude Pro 3-Month FAQ",
+  "faqs": [
+    {
+      "q": "How much is Claude Pro for 3 months?",
+      "a": "Rs. 6,300 at AI Digital Tools, which works out to about Rs. 2,100 a month."
+    },
+    {
+      "q": "Is the account private for the whole term?",
+      "a": "Yes. It is a single-user private account for all 90 days."
+    },
+    {
+      "q": "Can I renew the same account after 90 days?",
+      "a": "Message us before the term ends and we will check renewal or migration options on WhatsApp."
+    },
+    {
+      "q": "What does the warranty cover?",
+      "a": "Access loss that is not caused by changing the login details. The cover runs for 80 days."
+    },
+    {
+      "q": "3 mahine ka Claude plan?",
+      "a": "Rs. 6,300, 90 din, private account, 80 din warranty."
+    }
+  ],
+  "intent_map": {
+    "Buy": [
+      "claude pro 3 months price",
+      "claude pro quarterly pakistan"
+    ],
+    "Compare": [
+      "claude pro 1 month vs 3 months",
+      "claude pro vs claude max"
+    ],
+    "How-to": [
+      "claude projects setup",
+      "claude for semester work"
+    ],
+    "Local / Roman Urdu": [
+      "claude teen mahine",
+      "claude long term plan"
+    ]
+  },
+  "entities": [
+    "Claude",
+    "Claude Pro",
+    "Anthropic",
+    "Claude Opus",
+    "Claude Sonnet",
+    "Pakistan"
+  ],
+  "images": [
+    {
+      "file": "claude-pro-three-months-private-account.webp",
+      "alt": "Claude Pro – 3 Months (Private Account), Rs 6,300"
+    }
+  ],
+  "share": {
+    "title": "Claude Pro 3 months – Rs. 6,300",
+    "description": "A full quarter of private Claude Pro.",
+    "type": "product"
+  },
+  "schema_description": "Three-month private Claude Pro account with Opus and Sonnet access, Projects and file uploads, 80-day replacement warranty.",
+  "last_updated": "2026-12-04",
+  "blog_ideas": [
+    "Claude Pro Monthly vs Quarterly: Which Saves More",
+    "Running a Semester of Research in Claude Projects",
+    "Claude for Freelance Writing in Pakistan"
+  ],
+  "howto": {
+    "name": "How Ordering Works",
+    "steps": [
+      {
+        "name": "Message",
+        "text": "Send the plan name and SKU CL-PRO-3M on WhatsApp."
+      },
+      {
+        "name": "Pay",
+        "text": "Send Rs. 6,300 by JazzCash, EasyPaisa, SadaPay, NayaPay or Raast and share the receipt."
+      },
+      {
+        "name": "Receive",
+        "text": "We send the private login details and confirm the 90-day term on WhatsApp."
+      }
+    ]
+  }
+}

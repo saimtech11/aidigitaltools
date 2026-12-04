@@ -15,7 +15,7 @@ export const CATEGORIES: Category[] = [
     h1: 'AI Chatbot Subscriptions in Pakistan — ChatGPT, Gemini, Grok & More',
     title: 'AI Chatbot Subscriptions in Pakistan | AI Digital Tools',
     blurb:
-      'ChatGPT, Claude, Gemini, Grok and Kimi plans with local payment. Pick a plan, pay with JazzCash or EasyPaisa, and get your login details on WhatsApp.',
+      'ChatGPT, Claude, Gemini, Grok and Kimi, paid in PKR with delivery on WhatsApp.',
   },
   {
     slug: 'ai-video-image',
@@ -24,7 +24,7 @@ export const CATEGORIES: Category[] = [
     h1: 'AI Video & Image Generators — Pay in PKR',
     title: 'AI Video & Image Generators in Pakistan | AI Digital Tools',
     blurb:
-      'Kling, Runway, Dreamina, OpenArt and other creative AI studios, priced in rupees. No international card is needed for any plan in this category.',
+      'Kling, Runway, Dreamina and OpenArt video and image studios, priced in rupees.',
   },
   {
     slug: 'ai-voice-music',
@@ -33,7 +33,7 @@ export const CATEGORIES: Category[] = [
     h1: 'AI Voice, Dubbing & Music Tools in Pakistan',
     title: 'AI Voice & Music Tools in Pakistan | AI Digital Tools',
     blurb:
-      'ElevenLabs voice credits, Suno music plans and MiniMax voice packs for creators in Pakistan. Pay in PKR and receive access on WhatsApp.',
+      'ElevenLabs, Suno and MiniMax voice and music plans for Pakistani creators.',
   },
   {
     slug: 'ai-productivity',
@@ -42,7 +42,7 @@ export const CATEGORIES: Category[] = [
     h1: 'AI Productivity Tools — Notion, Gamma, Manus & More',
     title: 'AI Productivity Tools in Pakistan | AI Digital Tools',
     blurb:
-      'Notion, Gamma, Manus, Zoom and writing assistants that save hours every week. Local wallet payments, delivery on WhatsApp, warranty as listed per plan.',
+      'Notion, Gamma, Manus and Zoom plans that save hours every week.',
   },
   {
     slug: 'ai-api-credits',
@@ -51,7 +51,7 @@ export const CATEGORIES: Category[] = [
     h1: 'AI API Credits in PKR — Claude, Grok, DeepSeek & More',
     title: 'AI API Credits in Pakistan | AI Digital Tools',
     blurb:
-      'Prepaid API access for Claude, Grok, DeepSeek and multi-model gateways. Pay in rupees instead of topping up a foreign card, and get keys or access on WhatsApp.',
+      'Prepaid Claude, Grok and DeepSeek API credits without a foreign card.',
   },
   {
     slug: 'developer-tools',
@@ -60,7 +60,7 @@ export const CATEGORIES: Category[] = [
     h1: 'Developer Tools & AI Code Editors in Pakistan',
     title: 'Developer Tools in Pakistan | AI Digital Tools',
     blurb:
-      'Cursor, JetBrains, Replit, GPM Login and proxy credits for developers who bill in rupees. Order on WhatsApp and pay with a local wallet.',
+      'Cursor, JetBrains, Replit and proxy credits for developers in Pakistan.',
   },
   {
     slug: 'design-editing',
@@ -69,7 +69,7 @@ export const CATEGORIES: Category[] = [
     h1: 'Canva, Adobe, CapCut & Figma Subscriptions in Pakistan',
     title: 'Canva, Adobe & Figma in Pakistan | AI Digital Tools',
     blurb:
-      'Canva Pro, Adobe Creative Cloud, CapCut Pro, Figma and mobile editors for Pakistani designers and editors. Pick a duration that fits the job, pay in PKR.',
+      'Canva Pro, Adobe, CapCut and Figma for Pakistani designers and editors.',
   },
   {
     slug: 'streaming-entertainment',
@@ -78,7 +78,7 @@ export const CATEGORIES: Category[] = [
     h1: 'Netflix, Spotify, YouTube Premium & Streaming in Pakistan',
     title: 'Netflix, Spotify & Streaming in Pakistan | AI Digital Tools',
     blurb:
-      'Netflix, Spotify, YouTube Premium, Prime Video and regional streaming packs with local payment. Choose a plan and get set up over WhatsApp.',
+      'Netflix, Spotify, YouTube Premium and Prime Video with local payment.',
   },
   {
     slug: 'vpn-security',
@@ -87,7 +87,7 @@ export const CATEGORIES: Category[] = [
     h1: 'Premium VPN & Antivirus Subscriptions in Pakistan',
     title: 'VPN & Antivirus in Pakistan | AI Digital Tools',
     blurb:
-      'ExpressVPN, NordVPN, Surfshark, Proton and antivirus keys for stable, private connections in Pakistan. Short passes and yearly keys, all priced in rupees.',
+      'ExpressVPN, NordVPN, Surfshark and antivirus keys priced in rupees.',
   },
   {
     slug: 'online-learning',
@@ -96,7 +96,7 @@ export const CATEGORIES: Category[] = [
     h1: 'Coursera, Udemy, Duolingo & Learning Subscriptions',
     title: 'Online Learning Subscriptions in Pakistan | AI Digital Tools',
     blurb:
-      'Coursera Plus, Udemy, Duolingo Super, Skillshare and study helpers for students and professionals. Pay in PKR with JazzCash or EasyPaisa.',
+      'Coursera, Udemy, Duolingo and Skillshare for students and professionals.',
   },
   {
     slug: 'software-cloud',
@@ -105,7 +105,7 @@ export const CATEGORIES: Category[] = [
     h1: 'Windows, Microsoft 365, iCloud & Software Keys',
     title: 'Windows & Microsoft 365 Keys in Pakistan | AI Digital Tools',
     blurb:
-      'Windows activation keys, Microsoft 365 and iCloud+ storage for everyday machines and phones. Genuine key delivery or account setup on WhatsApp.',
+      'Windows, Microsoft 365 and iCloud keys delivered on WhatsApp.',
   },
   {
     slug: 'social-growth',
@@ -114,7 +114,7 @@ export const CATEGORIES: Category[] = [
     h1: 'TikTok, YouTube & WhatsApp Channel Growth Packs',
     title: 'TikTok & YouTube Growth Packs | AI Digital Tools',
     blurb:
-      'Followers, views, likes, coins and channel boosts for TikTok, YouTube, WhatsApp and Bigo Live. Link-only delivery, paid in rupees.',
+      'TikTok, YouTube, WhatsApp and Bigo Live followers, views and boosts.',
   },
   {
     slug: 'esim-travel',
@@ -123,7 +123,7 @@ export const CATEGORIES: Category[] = [
     h1: 'Pakistan Travel eSIMs — Data on Arrival',
     title: 'Pakistan eSIM & Travel Data | AI Digital Tools',
     blurb:
-      'Travel eSIM data plans that activate on arrival in Pakistan. Buy in PKR, receive the QR code on WhatsApp, and connect without a local SIM shop.',
+      'Pakistan travel eSIM data plans with the QR code sent on WhatsApp.',
   },
 ];
 
