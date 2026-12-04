@@ -58,6 +58,7 @@ Set these in `.env`. Next.js loads them for the app, and the Node scripts load t
 |---|---|
 | `npm run data` | Parses `data_raw/AI_Digital_Tools_Catalogue.txt` + `.csv` into `data/products/NNN.json`. |
 | `npm run media` | Generates product tiles (`public/images/*.webp|avif`), OG images (`public/og/*.png`), logo, icons, favicon, manifest. Existing files are skipped; use `node scripts/media.mjs --force` to rebuild all. |
+| `npm run logos` | Slices `reference/logo-sheet.png` into `public/logos/` tiles and rewrites `src/data/logos.json`. Hubs without a supplied tile fall back to a monogram. |
 | `npm run build` | data → media → `next build` → Pagefind → sitemaps/headers → SEO audit. |
 | `npm run build:site` | `next build` → Pagefind → sitemaps (skips data/media regeneration). |
 | `npm run preview` | Serves `out/` through `wrangler dev` on port 4321. |
@@ -97,6 +98,10 @@ Each JSON record is validated by Zod in `src/lib/content.ts`. A malformed record
 ### Changing the USD rate
 
 Edit `USD_PKR_RATE` in `.env` and rebuild. USD values are display-only; all schema, canonical pricing and WhatsApp messages use PKR.
+
+### Brand logos
+
+`reference/logo-sheet.png` is the source for the brand tiles. `npm run logos` crops each tile, composites it on a clean white square and writes 128px WebP/PNG plus a 96px WebP to `public/logos/`. It also rewrites `src/data/logos.json`, which maps every hub slug to its files. `src/lib/logos.ts` supplies monograms for hubs that have no tile, and the four PakAITools-branded tiles in the sheet are intentionally skipped. Re-run the script only when the sheet changes; the normal build uses the committed files.
 
 ---
 

@@ -10,6 +10,7 @@
     "dev": "npm run data && next dev -p 4321",
     "data": "node scripts/build-data.mjs",
     "media": "node scripts/media.mjs",
+    "logos": "node scripts/slice-logos.mjs",
     "build": "npm run data && node scripts/media.mjs && next build && pagefind --site out && node scripts/sitemaps.mjs && node scripts/seo-audit.mjs",
     "build:site": "next build && pagefind --site out && node scripts/sitemaps.mjs",
     "preview": "wrangler dev --port 4321",

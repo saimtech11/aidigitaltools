@@ -6,6 +6,7 @@ import ThemeToggle from './ThemeToggle';
 import CurrencyToggle from './CurrencyToggle';
 import SearchBox from './SearchBox';
 import Icon from './Icon';
+import Logo from './Logo';
 import WaIcon from './WaIcon';
 import { waGeneric } from '@/lib/wa';
 
@@ -47,7 +48,7 @@ export default function Header({
     brands
       .filter((brand) => brand.category === slug)
       .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
-      .slice(0, 3);
+      .slice(0, 4);
 
   return (
     <header className="site-header">
@@ -88,7 +89,10 @@ export default function Header({
                     <ul>
                       {brandsFor(cat.slug).map((brand) => (
                         <li key={brand.slug}>
-                          <a href={`/${brand.slug}/`}>{brand.name}</a>
+                          <a href={`/${brand.slug}/`}>
+                            <Logo slug={brand.slug} name={brand.name} size={24} />
+                            {brand.name}
+                          </a>
                         </li>
                       ))}
                     </ul>

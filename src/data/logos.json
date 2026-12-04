@@ -1,0 +1,427 @@
+{
+  "altt": {
+    "webp": "/logos/altt.webp",
+    "png": "/logos/altt.png",
+    "small": "/logos/altt-48.webp"
+  },
+  "adguard-vpn": {
+    "webp": "/logos/adguard-vpn.webp",
+    "png": "/logos/adguard-vpn.png",
+    "small": "/logos/adguard-vpn-48.webp"
+  },
+  "adobe": {
+    "webp": "/logos/adobe.webp",
+    "png": "/logos/adobe.png",
+    "small": "/logos/adobe-48.webp"
+  },
+  "alight-motion": {
+    "webp": "/logos/alight-motion.webp",
+    "png": "/logos/alight-motion.png",
+    "small": "/logos/alight-motion-48.webp"
+  },
+  "prime-video": {
+    "webp": "/logos/prime-video.webp",
+    "png": "/logos/prime-video.png",
+    "small": "/logos/prime-video-48.webp"
+  },
+  "claude-api": {
+    "webp": "/logos/claude-api.webp",
+    "png": "/logos/claude-api.png",
+    "small": "/logos/claude-api-48.webp"
+  },
+  "apple-icloud": {
+    "webp": "/logos/apple-icloud.webp",
+    "png": "/logos/apple-icloud.png",
+    "small": "/logos/apple-icloud-48.webp"
+  },
+  "apple-music": {
+    "webp": "/logos/apple-music.webp",
+    "png": "/logos/apple-music.png",
+    "small": "/logos/apple-music-48.webp"
+  },
+  "autodesk": {
+    "webp": "/logos/autodesk.webp",
+    "png": "/logos/autodesk.png",
+    "small": "/logos/autodesk-48.webp"
+  },
+  "avira-phantom-vpn": {
+    "webp": "/logos/avira-phantom-vpn.webp",
+    "png": "/logos/avira-phantom-vpn.png",
+    "small": "/logos/avira-phantom-vpn-48.webp"
+  },
+  "brain-fm": {
+    "webp": "/logos/brain-fm.webp",
+    "png": "/logos/brain-fm.png",
+    "small": "/logos/brain-fm-48.webp"
+  },
+  "canva": {
+    "webp": "/logos/canva.webp",
+    "png": "/logos/canva.png",
+    "small": "/logos/canva-48.webp"
+  },
+  "capcut": {
+    "webp": "/logos/capcut.webp",
+    "png": "/logos/capcut.png",
+    "small": "/logos/capcut-48.webp"
+  },
+  "chaupal": {
+    "webp": "/logos/chaupal.webp",
+    "png": "/logos/chaupal.png",
+    "small": "/logos/chaupal-48.webp"
+  },
+  "coursera": {
+    "webp": "/logos/coursera.webp",
+    "png": "/logos/coursera.png",
+    "small": "/logos/coursera-48.webp"
+  },
+  "crunchyroll": {
+    "webp": "/logos/crunchyroll.webp",
+    "png": "/logos/crunchyroll.png",
+    "small": "/logos/crunchyroll-48.webp"
+  },
+  "cursor": {
+    "webp": "/logos/cursor.webp",
+    "png": "/logos/cursor.png",
+    "small": "/logos/cursor-48.webp"
+  },
+  "deepseek-api": {
+    "webp": "/logos/deepseek-api.webp",
+    "png": "/logos/deepseek-api.png",
+    "small": "/logos/deepseek-api-48.webp"
+  },
+  "dreamina": {
+    "webp": "/logos/dreamina.webp",
+    "png": "/logos/dreamina.png",
+    "small": "/logos/dreamina-48.webp"
+  },
+  "duolingo": {
+    "webp": "/logos/duolingo.webp",
+    "png": "/logos/duolingo.png",
+    "small": "/logos/duolingo-48.webp"
+  },
+  "elevenlabs": {
+    "webp": "/logos/elevenlabs.webp",
+    "png": "/logos/elevenlabs.png",
+    "small": "/logos/elevenlabs-48.webp"
+  },
+  "expressvpn": {
+    "webp": "/logos/expressvpn.webp",
+    "png": "/logos/expressvpn.png",
+    "small": "/logos/expressvpn-48.webp"
+  },
+  "fpt-play": {
+    "webp": "/logos/fpt-play.webp",
+    "png": "/logos/fpt-play.png",
+    "small": "/logos/fpt-play-48.webp"
+  },
+  "figma": {
+    "webp": "/logos/figma.webp",
+    "png": "/logos/figma.png",
+    "small": "/logos/figma-48.webp"
+  },
+  "gpm-login": {
+    "webp": "/logos/gpm-login.webp",
+    "png": "/logos/gpm-login.png",
+    "small": "/logos/gpm-login-48.webp"
+  },
+  "galaxy-play": {
+    "webp": "/logos/galaxy-play.webp",
+    "png": "/logos/galaxy-play.png",
+    "small": "/logos/galaxy-play-48.webp"
+  },
+  "gamma-app": {
+    "webp": "/logos/gamma-app.webp",
+    "png": "/logos/gamma-app.png",
+    "small": "/logos/gamma-app-48.webp"
+  },
+  "google-gemini": {
+    "webp": "/logos/google-gemini.webp",
+    "png": "/logos/google-gemini.png",
+    "small": "/logos/google-gemini-48.webp"
+  },
+  "google-veo": {
+    "webp": "/logos/google-veo.webp",
+    "png": "/logos/google-veo.png",
+    "small": "/logos/google-veo-48.webp"
+  },
+  "hbo-max": {
+    "webp": "/logos/hbo-max.webp",
+    "png": "/logos/hbo-max.png",
+    "small": "/logos/hbo-max-48.webp"
+  },
+  "hma-vpn": {
+    "webp": "/logos/hma-vpn.webp",
+    "png": "/logos/hma-vpn.png",
+    "small": "/logos/hma-vpn-48.webp"
+  },
+  "higgsfield": {
+    "webp": "/logos/higgsfield.webp",
+    "png": "/logos/higgsfield.png",
+    "small": "/logos/higgsfield-48.webp"
+  },
+  "hotspot-shield": {
+    "webp": "/logos/hotspot-shield.webp",
+    "png": "/logos/hotspot-shield.png",
+    "small": "/logos/hotspot-shield-48.webp"
+  },
+  "jetbrains": {
+    "webp": "/logos/jetbrains.webp",
+    "png": "/logos/jetbrains.png",
+    "small": "/logos/jetbrains-48.webp"
+  },
+  "kahoot": {
+    "webp": "/logos/kahoot.webp",
+    "png": "/logos/kahoot.png",
+    "small": "/logos/kahoot-48.webp"
+  },
+  "kaspersky": {
+    "webp": "/logos/kaspersky.webp",
+    "png": "/logos/kaspersky.png",
+    "small": "/logos/kaspersky-48.webp"
+  },
+  "kimi-ai": {
+    "webp": "/logos/kimi-ai.webp",
+    "png": "/logos/kimi-ai.png",
+    "small": "/logos/kimi-ai-48.webp"
+  },
+  "kling-ai": {
+    "webp": "/logos/kling-ai.webp",
+    "png": "/logos/kling-ai.png",
+    "small": "/logos/kling-ai-48.webp"
+  },
+  "linkedin-premium": {
+    "webp": "/logos/linkedin-premium.webp",
+    "png": "/logos/linkedin-premium.png",
+    "small": "/logos/linkedin-premium-48.webp"
+  },
+  "manus-ai": {
+    "webp": "/logos/manus-ai.webp",
+    "png": "/logos/manus-ai.png",
+    "small": "/logos/manus-ai-48.webp"
+  },
+  "meitu": {
+    "webp": "/logos/meitu.webp",
+    "png": "/logos/meitu.png",
+    "small": "/logos/meitu-48.webp"
+  },
+  "meshy-ai": {
+    "webp": "/logos/meshy-ai.webp",
+    "png": "/logos/meshy-ai.png",
+    "small": "/logos/meshy-ai-48.webp"
+  },
+  "meta-muse-ai": {
+    "webp": "/logos/meta-muse-ai.webp",
+    "png": "/logos/meta-muse-ai.png",
+    "small": "/logos/meta-muse-ai-48.webp"
+  },
+  "microsoft-365": {
+    "webp": "/logos/microsoft-365.webp",
+    "png": "/logos/microsoft-365.png",
+    "small": "/logos/microsoft-365-48.webp"
+  },
+  "windows": {
+    "webp": "/logos/windows.webp",
+    "png": "/logos/windows.png",
+    "small": "/logos/windows-48.webp"
+  },
+  "minimax": {
+    "webp": "/logos/minimax.webp",
+    "png": "/logos/minimax.png",
+    "small": "/logos/minimax-48.webp"
+  },
+  "minimax-voice": {
+    "webp": "/logos/minimax-voice.webp",
+    "png": "/logos/minimax-voice.png",
+    "small": "/logos/minimax-voice-48.webp"
+  },
+  "muse-video-api": {
+    "webp": "/logos/muse-video-api.webp",
+    "png": "/logos/muse-video-api.png",
+    "small": "/logos/muse-video-api-48.webp"
+  },
+  "netflix": {
+    "webp": "/logos/netflix.webp",
+    "png": "/logos/netflix.png",
+    "small": "/logos/netflix-48.webp"
+  },
+  "nordvpn": {
+    "webp": "/logos/nordvpn.webp",
+    "png": "/logos/nordvpn.png",
+    "small": "/logos/nordvpn-48.webp"
+  },
+  "norton-vpn": {
+    "webp": "/logos/norton-vpn.webp",
+    "png": "/logos/norton-vpn.png",
+    "small": "/logos/norton-vpn-48.webp"
+  },
+  "notion": {
+    "webp": "/logos/notion.webp",
+    "png": "/logos/notion.png",
+    "small": "/logos/notion-48.webp"
+  },
+  "chatgpt": {
+    "webp": "/logos/chatgpt.webp",
+    "png": "/logos/chatgpt.png",
+    "small": "/logos/chatgpt-48.webp"
+  },
+  "openart": {
+    "webp": "/logos/openart.webp",
+    "png": "/logos/openart.png",
+    "small": "/logos/openart-48.webp"
+  },
+  "paramount-plus": {
+    "webp": "/logos/paramount-plus.webp",
+    "png": "/logos/paramount-plus.png",
+    "small": "/logos/paramount-plus-48.webp"
+  },
+  "pia-vpn": {
+    "webp": "/logos/pia-vpn.webp",
+    "png": "/logos/pia-vpn.png",
+    "small": "/logos/pia-vpn-48.webp"
+  },
+  "proton": {
+    "webp": "/logos/proton.webp",
+    "png": "/logos/proton.png",
+    "small": "/logos/proton-48.webp"
+  },
+  "proxyscrape": {
+    "webp": "/logos/proxyscrape.webp",
+    "png": "/logos/proxyscrape.png",
+    "small": "/logos/proxyscrape-48.webp"
+  },
+  "purevpn": {
+    "webp": "/logos/purevpn.webp",
+    "png": "/logos/purevpn.png",
+    "small": "/logos/purevpn-48.webp"
+  },
+  "quizlet": {
+    "webp": "/logos/quizlet.webp",
+    "png": "/logos/quizlet.png",
+    "small": "/logos/quizlet-48.webp"
+  },
+  "chinese-ai-models-api": {
+    "webp": "/logos/chinese-ai-models-api.webp",
+    "png": "/logos/chinese-ai-models-api.png",
+    "small": "/logos/chinese-ai-models-api-48.webp"
+  },
+  "replit": {
+    "webp": "/logos/replit.webp",
+    "png": "/logos/replit.png",
+    "small": "/logos/replit-48.webp"
+  },
+  "runway": {
+    "webp": "/logos/runway.webp",
+    "png": "/logos/runway.png",
+    "small": "/logos/runway-48.webp"
+  },
+  "scribd": {
+    "webp": "/logos/scribd.webp",
+    "png": "/logos/scribd.png",
+    "small": "/logos/scribd-48.webp"
+  },
+  "skillshare": {
+    "webp": "/logos/skillshare.webp",
+    "png": "/logos/skillshare.png",
+    "small": "/logos/skillshare-48.webp"
+  },
+  "spotify": {
+    "webp": "/logos/spotify.webp",
+    "png": "/logos/spotify.png",
+    "small": "/logos/spotify-48.webp"
+  },
+  "studocu": {
+    "webp": "/logos/studocu.webp",
+    "png": "/logos/studocu.png",
+    "small": "/logos/studocu-48.webp"
+  },
+  "suno-ai": {
+    "webp": "/logos/suno-ai.webp",
+    "png": "/logos/suno-ai.png",
+    "small": "/logos/suno-ai-48.webp"
+  },
+  "surfshark": {
+    "webp": "/logos/surfshark.webp",
+    "png": "/logos/surfshark.png",
+    "small": "/logos/surfshark-48.webp"
+  },
+  "tv360": {
+    "webp": "/logos/tv360.webp",
+    "png": "/logos/tv360.png",
+    "small": "/logos/tv360-48.webp"
+  },
+  "udemy": {
+    "webp": "/logos/udemy.webp",
+    "png": "/logos/udemy.png",
+    "small": "/logos/udemy-48.webp"
+  },
+  "vtv-prime": {
+    "webp": "/logos/vtv-prime.webp",
+    "png": "/logos/vtv-prime.png",
+    "small": "/logos/vtv-prime-48.webp"
+  },
+  "vieon": {
+    "webp": "/logos/vieon.webp",
+    "png": "/logos/vieon.png",
+    "small": "/logos/vieon-48.webp"
+  },
+  "wink": {
+    "webp": "/logos/wink.webp",
+    "png": "/logos/wink.png",
+    "small": "/logos/wink-48.webp"
+  },
+  "wispr-flow": {
+    "webp": "/logos/wispr-flow.webp",
+    "png": "/logos/wispr-flow.png",
+    "small": "/logos/wispr-flow-48.webp"
+  },
+  "xbox-game-pass": {
+    "webp": "/logos/xbox-game-pass.webp",
+    "png": "/logos/xbox-game-pass.png",
+    "small": "/logos/xbox-game-pass-48.webp"
+  },
+  "xingtu": {
+    "webp": "/logos/xingtu.webp",
+    "png": "/logos/xingtu.png",
+    "small": "/logos/xingtu-48.webp"
+  },
+  "youtube-premium": {
+    "webp": "/logos/youtube-premium.webp",
+    "png": "/logos/youtube-premium.png",
+    "small": "/logos/youtube-premium-48.webp"
+  },
+  "youtube-subscribers": {
+    "webp": "/logos/youtube-subscribers.webp",
+    "png": "/logos/youtube-subscribers.png",
+    "small": "/logos/youtube-subscribers-48.webp"
+  },
+  "youku": {
+    "webp": "/logos/youku.webp",
+    "png": "/logos/youku.png",
+    "small": "/logos/youku-48.webp"
+  },
+  "zoom": {
+    "webp": "/logos/zoom.webp",
+    "png": "/logos/zoom.png",
+    "small": "/logos/zoom-48.webp"
+  },
+  "ilovepdf": {
+    "webp": "/logos/ilovepdf.webp",
+    "png": "/logos/ilovepdf.png",
+    "small": "/logos/ilovepdf-48.webp"
+  },
+  "iqiyi": {
+    "webp": "/logos/iqiyi.webp",
+    "png": "/logos/iqiyi.png",
+    "small": "/logos/iqiyi-48.webp"
+  },
+  "grok": {
+    "webp": "/logos/grok.webp",
+    "png": "/logos/grok.png",
+    "small": "/logos/grok-48.webp"
+  },
+  "grok-api": {
+    "webp": "/logos/grok-api.webp",
+    "png": "/logos/grok-api.png",
+    "small": "/logos/grok-api-48.webp"
+  }
+}

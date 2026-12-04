@@ -2,14 +2,16 @@ import type { Product } from '@/lib/content';
 import { isOrderable, productPath } from '@/lib/catalog';
 import { SITE } from '@/config/site';
 import { waLink } from '@/lib/wa';
+import Logo from './Logo';
 import PriceBlock from './PriceBlock';
 
 type PriceTableProps = {
   products: Product[];
   caption: string;
+  showLogo?: boolean;
 };
 
-export default function PriceTable({ products, caption }: PriceTableProps) {
+export default function PriceTable({ products, caption, showLogo = true }: PriceTableProps) {
   return (
     <div className="table-wrap">
       <table className="price-table">
@@ -39,7 +41,12 @@ export default function PriceTable({ products, caption }: PriceTableProps) {
             return (
               <tr key={product.id}>
                 <th scope="row" className="price-table__plan">
-                  <a href={productPath(product)}>{product.name}</a>
+                  <span className="plan-name">
+                    {showLogo && (
+                      <Logo slug={product.hub_slug} name={product.hub_name} size={28} />
+                    )}
+                    <a href={productPath(product)}>{product.name}</a>
+                  </span>
                 </th>
                 <td className="price-table__price num">
                   <PriceBlock price={product.price_pkr} compact />

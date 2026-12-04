@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import '@/styles/tokens.css';
 import '@/styles/global.css';
 import '@/styles/components.css';
+import '@/styles/reference.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FloatingWa from '@/components/FloatingWa';

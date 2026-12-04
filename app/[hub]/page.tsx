@@ -17,6 +17,8 @@ import { formatPKR, fitTitle, monthYear, plural, shortDate, truncate } from '@/l
 import { pageMetadata } from '@/lib/metadata';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import AnswerBox from '@/components/AnswerBox';
+import BrandCard from '@/components/BrandCard';
+import Logo from '@/components/Logo';
 import PriceTable from '@/components/PriceTable';
 import Faq from '@/components/Faq';
 import Icon from '@/components/Icon';
@@ -85,7 +87,7 @@ export default async function HubPage({ params }: HubPageProps) {
   const checked = hub.products.map((product) => product.last_updated).sort().at(-1) ?? '';
   const siblings = hubs
     .filter((item) => item.category === hub.category && item.slug !== hub.slug)
-    .slice(0, 8);
+    .slice(0, 4);
   const compareIds = hub.products.slice(0, 3).map((product) => product.id);
 
   const { description } = hubSeo(hub);
@@ -153,12 +155,17 @@ export default async function HubPage({ params }: HubPageProps) {
       <div className="wrap" data-pagefind-body data-pagefind-meta={`brand:${hub.name}`}>
         <Breadcrumbs items={crumbs} />
 
-        <header className="hub-head">
-          <p className="eyebrow">{category.label}</p>
-          <h1>
-            {hub.name} Price in Pakistan{' '}
-            <span className="h1-note">(Updated {monthYear()})</span>
-          </h1>
+        <header className="hub-head hub-head--logo">
+          <div className="hub-head__title">
+            <Logo slug={hub.slug} name={hub.name} size={56} />
+            <div>
+              <p className="eyebrow">{category.label}</p>
+              <h1>
+                {hub.name} Price in Pakistan{' '}
+                <span className="h1-note">(Updated {monthYear()})</span>
+              </h1>
+            </div>
+          </div>
           <AnswerBox answer={oneLine} />
           <ul className="trust-line">
             <li>
@@ -183,7 +190,9 @@ export default async function HubPage({ params }: HubPageProps) {
 
         <section className="hub-section" aria-labelledby="plans-heading">
           <h2 id="plans-heading">Available Plans &amp; Pricing</h2>
-          <PriceTable products={hub.products} caption={`${hub.name} plans compared by price`} />
+          <div className="price-card">
+            <PriceTable products={hub.products} caption={`${hub.name} plans compared by price`} />
+          </div>
         </section>
 
         <section className="hub-section" aria-labelledby="how-to-buy">
@@ -233,20 +242,19 @@ export default async function HubPage({ params }: HubPageProps) {
         {siblings.length > 0 && (
           <section className="hub-section" aria-labelledby="siblings">
             <h2 id="siblings">Other brands in {category.label}</h2>
-            <ul className="related-list">
+            <div className="cat-grid cat-grid--brands">
               {siblings.map((sibling) => (
-                <li key={sibling.slug}>
-                  <a href={hubPath(sibling.slug)}>{sibling.name}</a>{' '}
-                  <span className="muted small">
-                    ({sibling.products.length} {plural(sibling.products.length, 'plan')}
-                    {sibling.minPrice !== null
-                      ? `, from Rs. ${sibling.minPrice.toLocaleString('en-PK')}`
-                      : ', live quote'}
-                    )
-                  </span>
-                </li>
+                <BrandCard
+                  hub={{
+                    slug: sibling.slug,
+                    name: sibling.name,
+                    count: sibling.products.length,
+                    minPrice: sibling.minPrice,
+                  }}
+                  key={sibling.slug}
+                />
               ))}
-            </ul>
+            </div>
           </section>
         )}
       </div>

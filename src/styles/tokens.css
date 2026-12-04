@@ -32,36 +32,46 @@
   --radius-lg: 21px;
   --header-h: 55px;
 
-  /* Light palette — the ledger at daylight */
+  /* Light palette — the reference storefront */
   --bg: #ffffff;
-  --bg-2: #f6f4f4;
-  --line: #e8e3e3;
-  --line-2: #d6cfcf;
-  --text: #121212;
-  --muted: #5c5656;
+  --bg-2: #f6f6f7;
+  --card: #ffffff;
+  --card-soft: #f4f6f4;
+  --tile: #ffffff;
+  --line: #e6e6e8;
+  --line-2: #d3d3d8;
+  --text: #101012;
+  --muted: #62626b;
   --brand: #c8102e;
+  --brand-soft: #fdecef;
   --brand-ink: #ffffff;
-  --cta: #128c4a;
+  --cta: #16a34a;
   --cta-ink: #ffffff;
-  --focus: #121212;
+  --focus: #101012;
   --ok: #0f7b3f;
   --warn: #9a5b00;
+  --shadow: 0 1px 2px rgb(16 16 18 / 6%), 0 8px 24px rgb(16 16 18 / 4%);
 
   color-scheme: light;
 }
 
 [data-theme='dark'] {
-  --bg: #0b0b0c;
-  --bg-2: #111113;
-  --line: #242427;
-  --line-2: #33333a;
-  --text: #f4f1f1;
-  --muted: #a39d9d;
-  --brand: #ff4545;
-  --brand-ink: #0b0b0c;
-  --cta: #25d366;
+  --bg: #0c0c0e;
+  --bg-2: #121215;
+  --card: #141417;
+  --card-soft: #17171a;
+  --tile: #ffffff;
+  --line: #26262b;
+  --line-2: #34343b;
+  --text: #f4f4f5;
+  --muted: #a1a1aa;
+  --brand: #ff4d5e;
+  --brand-soft: #2a1216;
+  --brand-ink: #0c0c0e;
+  --cta: #22c55e;
   --cta-ink: #04210f;
   --focus: #ffffff;
+  --shadow: none;
 
   color-scheme: dark;
 }

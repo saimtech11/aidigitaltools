@@ -16,7 +16,10 @@ import {
 import { formatPKR, fitTitle, plural, shortDate, truncate } from '@/lib/format';
 import { pageMetadata } from '@/lib/metadata';
 import { toPlanRow } from '@/lib/plans';
+import { categoryIcon } from '@/lib/category-icons';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import BrandCard from '@/components/BrandCard';
+import Icon from '@/components/Icon';
 import PlanExplorer from '@/components/PlanExplorer';
 import Faq from '@/components/Faq';
 
@@ -128,6 +131,9 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         <Breadcrumbs items={crumbs} />
 
         <header className="category-head">
+          <span className="cat-icon cat-icon--lg" aria-hidden="true">
+            <Icon name={categoryIcon(category.slug)} size={24} />
+          </span>
           <h1>{category.h1}</h1>
           <p className="lede">{category.blurb}</p>
           <p className="muted small">
@@ -137,6 +143,26 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
           </p>
         </header>
 
+        <section aria-labelledby="brands-heading">
+          <h2 id="brands-heading" className="explorer-heading">
+            Brands in {category.label}
+          </h2>
+          <div className="cat-grid cat-grid--brands">
+            {categoryHubs.map((hub) => (
+              <BrandCard
+                hub={{
+                  slug: hub.slug,
+                  name: hub.name,
+                  count: hub.products.length,
+                  minPrice: hub.minPrice,
+                }}
+                key={hub.slug}
+              />
+            ))}
+          </div>
+        </section>
+
+        <h2 className="explorer-heading mt-7">All {category.label} plans</h2>
         <PlanExplorer rows={items.map(toPlanRow)} mode="category" />
 
         <Faq heading={`${category.label} buying questions`} faqs={faqs} id="category-faq" />
