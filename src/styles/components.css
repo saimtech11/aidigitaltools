@@ -584,25 +584,31 @@
 }
 
 @media (width < 720px) {
-  .price-table {
+  .price-table:not(.compare-table) {
     min-width: 0;
     font-size: 0.9rem;
   }
 
-  .price-table thead {
+  .price-table:not(.compare-table) thead {
     display: none;
   }
 
-  .price-table,
-  .price-table tbody,
-  .price-table tr,
-  .price-table th,
-  .price-table td {
+  .price-table:not(.compare-table) caption {
+    display: block;
+    width: 100%;
+    text-align: left;
+  }
+
+  .price-table:not(.compare-table),
+  .price-table:not(.compare-table) tbody,
+  .price-table:not(.compare-table) tr,
+  .price-table:not(.compare-table) th,
+  .price-table:not(.compare-table) td {
     display: block;
     width: 100%;
   }
 
-  .price-table tr {
+  .price-table:not(.compare-table) tr {
     display: grid;
     grid-template-columns: 1fr auto;
     gap: 2px var(--s-4);
@@ -610,35 +616,35 @@
     border-bottom: 1px solid var(--line);
   }
 
-  .price-table tr:last-child {
+  .price-table:not(.compare-table) tr:last-child {
     border-bottom: 0;
   }
 
-  .price-table tbody tr:hover {
+  .price-table:not(.compare-table) tbody tr:hover {
     background: transparent;
   }
 
-  .price-table th,
-  .price-table td {
+  .price-table:not(.compare-table) th,
+  .price-table:not(.compare-table) td {
     padding: 0;
     border: 0;
   }
 
-  .price-table th.price-table__plan {
+  .price-table:not(.compare-table) th.price-table__plan {
     grid-column: 1 / -1;
     font-weight: 600;
     margin-bottom: var(--s-1);
   }
 
-  .price-table td.price-table__price {
+  .price-table:not(.compare-table) td.price-table__price {
     grid-column: 1;
     justify-self: start;
     padding-left: 0;
     text-align: left;
   }
 
-  .price-table td.price-table__duration,
-  .price-table td.price-table__warranty {
+  .price-table:not(.compare-table) td.price-table__duration,
+  .price-table:not(.compare-table) td.price-table__warranty {
     grid-column: 1 / -1;
     font-size: var(--fs--1);
     color: var(--muted);
@@ -647,17 +653,87 @@
     padding-left: 0;
   }
 
-  .price-table td.price-table__duration::before {
+  .price-table:not(.compare-table) td.price-table__duration::before {
     content: 'Duration · ';
   }
 
-  .price-table td.price-table__warranty::before {
+  .price-table:not(.compare-table) td.price-table__warranty::before {
     content: 'Warranty · ';
   }
 
-  .price-table td.price-table__order {
+  .price-table:not(.compare-table) td.price-table__order {
     grid-column: 1 / -1;
     margin-top: var(--s-2);
+  }
+}
+
+/* Compare tables become one labelled block per plan on phones. */
+@media (width < 720px) {
+  .compare-table {
+    min-width: 0;
+    display: block;
+    font-size: 0.9rem;
+  }
+
+  .compare-table caption {
+    display: block;
+    width: 100%;
+    text-align: left;
+  }
+
+  .compare-table thead {
+    display: none;
+  }
+
+  .compare-table tbody,
+  .compare-table tr,
+  .compare-table th,
+  .compare-table td {
+    display: block;
+    width: auto;
+  }
+
+  .compare-table tr {
+    padding-block: var(--s-4);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .compare-table tr:last-child {
+    border-bottom: 0;
+  }
+
+  .compare-table th[scope='row'] {
+    width: auto;
+    margin-bottom: var(--s-2);
+  }
+
+  .compare-table td {
+    margin-top: var(--s-3);
+  }
+
+  .compare-table td::before {
+    content: attr(data-plan);
+    display: block;
+    margin-bottom: 2px;
+    font-size: 0.66rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .compare-table td.num {
+    text-align: left;
+  }
+
+  .compare-table .warranty-cell {
+    max-width: none;
+    max-height: none;
+  }
+
+  .compare-table .lowest-tag {
+    display: inline-block;
+    margin-top: 0;
+    margin-left: var(--s-2);
   }
 }
 
@@ -1692,6 +1768,8 @@
   display: inline-flex;
   align-items: center;
   gap: var(--s-2);
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .selected-plans button {
@@ -1742,7 +1820,7 @@
 }
 
 .lowest-tag {
-  display: inline-block;
+  display: block;
   margin-top: var(--s-1);
   font-size: 0.64rem;
   letter-spacing: 0.06em;
@@ -1751,7 +1829,7 @@
 }
 
 .compare-curated {
-  margin-top: var(--s-7);
+  margin-top: var(--s-5);
 }
 
 .compare-curated h2 {

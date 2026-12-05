@@ -134,6 +134,11 @@ const MANUAL = [
     file: 'reference/brand-logos/whatsapp.svg',
     padding: 14,
   },
+  {
+    slugs: ['multi-model-api-gateway'],
+    file: 'reference/brand-logos/multi-model-gateway.svg',
+    padding: 12,
+  },
 ];
 
 const slugFor = (tile) => (Array.isArray(tile) ? tile : [tile]);
@@ -358,7 +363,7 @@ async function main() {
     }
   }
 
-  const MONOGRAM_HUBS = ['multi-model-api-gateway'];
+  const MONOGRAM_HUBS = [];
 
   for (const slug of MONOGRAM_HUBS) {
     if (!manifest[slug]) missingTiles.push(slug);

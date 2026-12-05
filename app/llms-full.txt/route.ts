@@ -9,6 +9,7 @@ export async function GET() {
   const out: string[] = [];
   out.push(`# ${SITE.name} — full catalogue`);
   out.push('');
+  out.push(`Site: ${SITE.url}`);
   out.push(`Contact: WhatsApp https://wa.me/${SITE.whatsappNumber}`);
   out.push(`Payments: ${SITE.payments.join(', ')}`);
   out.push('');
@@ -37,6 +38,10 @@ export async function GET() {
     }
     out.push('');
   }
+
+  out.push(`Sitemap: ${SITE.url}/sitemap-index.xml`);
+  out.push(`Summary index: ${SITE.url}/llms.txt`);
+  out.push('');
 
   return new Response(out.join('\n'), {
     headers: { 'Content-Type': 'text/plain; charset=utf-8' },

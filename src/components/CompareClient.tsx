@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { SITE } from '@/config/site';
-import { formatPKR, plural, usdValue } from '@/lib/format';
+import { formatPKR, plural } from '@/lib/format';
 import type { PlanRow } from '@/lib/plans-shared';
 import { waLink } from '@/lib/wa';
 import PriceBlock from './PriceBlock';
@@ -158,7 +158,7 @@ export default function CompareClient({ rows }: CompareClientProps) {
         </p>
       ) : (
         <div className="compare-output">
-          <table className="price-table">
+          <table className="price-table compare-table">
             <caption>Selected plans compared</caption>
             <thead>
               <tr>
@@ -179,35 +179,15 @@ export default function CompareClient({ rows }: CompareClientProps) {
               <tr>
                 <th scope="row">Price</th>
                 {chosen.map((row) => (
-                  <td className="num" key={row.id}>
+                  <td className="num" key={row.id} data-plan={row.name}>
                     <PriceBlock price={row.price} compact />
-                  </td>
-                ))}
-              </tr>
-              <tr>
-                <th scope="row">≈ USD</th>
-                {chosen.map((row) => (
-                  <td className="num" key={row.id}>
-                    {row.price === null ? '—' : `≈ $${usdValue(row.price)}`}
                   </td>
                 ))}
               </tr>
               <tr>
                 <th scope="row">Duration</th>
                 {chosen.map((row) => (
-                  <td key={row.id}>{row.duration}</td>
-                ))}
-              </tr>
-              <tr>
-                <th scope="row">Warranty</th>
-                {chosen.map((row) => (
-                  <td key={row.id}>{row.warranty}</td>
-                ))}
-              </tr>
-              <tr>
-                <th scope="row">Account type</th>
-                {chosen.map((row) => (
-                  <td key={row.id}>{row.type}</td>
+                  <td key={row.id} data-plan={row.name}>{row.duration}</td>
                 ))}
               </tr>
               <tr>
@@ -215,7 +195,7 @@ export default function CompareClient({ rows }: CompareClientProps) {
                 {chosen.map((row) => {
                   const value = monthly(row);
                   return (
-                    <td className="num" key={row.id}>
+                    <td className="num" key={row.id} data-plan={row.name}>
                       {value === null ? '—' : formatPKR(Math.round(value))}
                       {value !== null && value === lowestMonthly && (
                         <span className="lowest-tag">Lowest per month</span>
@@ -225,15 +205,27 @@ export default function CompareClient({ rows }: CompareClientProps) {
                 })}
               </tr>
               <tr>
+                <th scope="row">Warranty</th>
+                {chosen.map((row) => (
+                  <td key={row.id} data-plan={row.name}>{row.warranty}</td>
+                ))}
+              </tr>
+              <tr>
+                <th scope="row">Account type</th>
+                {chosen.map((row) => (
+                  <td key={row.id} data-plan={row.name}>{row.type}</td>
+                ))}
+              </tr>
+              <tr>
                 <th scope="row">Delivery</th>
                 {chosen.map((row) => (
-                  <td key={row.id}>On WhatsApp</td>
+                  <td key={row.id} data-plan={row.name}>On WhatsApp</td>
                 ))}
               </tr>
               <tr>
                 <th scope="row">Order</th>
                 {chosen.map((row) => (
-                  <td key={row.id}>{orderCell(row)}</td>
+                  <td key={row.id} data-plan={row.name}>{orderCell(row)}</td>
                 ))}
               </tr>
             </tbody>

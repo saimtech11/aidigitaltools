@@ -468,5 +468,10 @@
     "webp": "/logos/whatsapp-channel-followers.webp",
     "png": "/logos/whatsapp-channel-followers.png",
     "small": "/logos/whatsapp-channel-followers-48.webp"
+  },
+  "multi-model-api-gateway": {
+    "webp": "/logos/multi-model-api-gateway.webp",
+    "png": "/logos/multi-model-api-gateway.png",
+    "small": "/logos/multi-model-api-gateway-48.webp"
   }
 }

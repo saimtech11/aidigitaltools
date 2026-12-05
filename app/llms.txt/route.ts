@@ -44,13 +44,19 @@ export async function GET() {
   }
   lines.push('');
   lines.push('## Pages');
+  lines.push(`- [Full price list](${SITE.url}/price-list/)`);
+  lines.push(`- [Compare plans](${SITE.url}/compare/)`);
   lines.push(`- [All tools A–Z](${SITE.url}/tools/)`);
+  lines.push(`- [Buying guides](${SITE.url}/blog/)`);
   lines.push(`- [How to pay](${SITE.url}/how-to-pay/)`);
   lines.push(`- [Warranty & replacement](${SITE.url}/warranty-policy/)`);
   lines.push(`- [FAQ](${SITE.url}/faq/)`);
   lines.push(`- [About](${SITE.url}/about/)`);
   lines.push(`- [Contact](${SITE.url}/contact/)`);
+  lines.push(`- [Privacy policy](${SITE.url}/privacy-policy/)`);
+  lines.push(`- [Terms](${SITE.url}/terms/)`);
   lines.push('');
+  lines.push(`Full catalogue (${products.length} plans with specs and FAQs): ${SITE.url}/llms-full.txt`);
   lines.push(`Sitemap: ${SITE.url}/sitemap-index.xml`);
   lines.push('');
 

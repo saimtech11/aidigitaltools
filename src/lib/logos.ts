@@ -5,9 +5,7 @@ export type LogoEntry = { webp: string; png: string; small: string };
 const LOGOS = manifest as Record<string, LogoEntry>;
 
 /** Our own monograms for hubs that have no brand tile in the supplied sheet. */
-const MONOGRAMS: Record<string, string> = {
-  'multi-model-api-gateway': 'MM',
-};
+const MONOGRAMS: Record<string, string> = {};
 
 export function logoFor(slug: string): LogoEntry | null {
   return LOGOS[slug] ?? null;

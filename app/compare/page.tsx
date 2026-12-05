@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { SITE } from '@/config/site';
-import { allProducts, getHubs, isOrderable, type Hub } from '@/lib/catalog';
+import { allProducts, durationDays, getHubs, isOrderable, type CatalogProduct, type Hub } from '@/lib/catalog';
 import { pageCrumbs } from '@/lib/crumbs';
 import {
   breadcrumbNode,
@@ -9,7 +9,7 @@ import {
   webPageNode,
   websiteNode,
 } from '@/lib/schema';
-import { shortDate, usdValue, formatPKR } from '@/lib/format';
+import { shortDate, formatPKR } from '@/lib/format';
 import { pageMetadata } from '@/lib/metadata';
 import { toPlanRow } from '@/lib/plans';
 import { waLink } from '@/lib/wa';
@@ -47,6 +47,13 @@ function pickPlan(hub: Hub | undefined) {
   return hub.products.find((product) => product.price_pkr !== null) ?? hub.products[0] ?? null;
 }
 
+function monthlyCost(plan: CatalogProduct): number | null {
+  if (plan.price_pkr === null) return null;
+  const days = durationDays(plan);
+  if (days <= 0) return null;
+  return Math.round((plan.price_pkr / days) * 30);
+}
+
 function CuratedTable({ a, b }: { a: NonNullable<ReturnType<typeof pickPlan>>; b: NonNullable<ReturnType<typeof pickPlan>> }) {
   const order = (plan: typeof a) => {
     const external = isOrderable(plan.availability);
@@ -63,10 +70,14 @@ function CuratedTable({ a, b }: { a: NonNullable<ReturnType<typeof pickPlan>>; b
   };
   const linkA = order(a);
   const linkB = order(b);
+  const monthlyA = monthlyCost(a);
+  const monthlyB = monthlyCost(b);
+  const lowestMonthly =
+    monthlyA !== null && monthlyB !== null ? Math.min(monthlyA, monthlyB) : null;
 
   return (
     <div className="table-wrap">
-      <table className="price-table">
+      <table className="price-table compare-table">
         <caption>
           {a.brand} vs {b.brand} — cheapest listed plan from each
         </caption>
@@ -92,36 +103,51 @@ function CuratedTable({ a, b }: { a: NonNullable<ReturnType<typeof pickPlan>>; b
         <tbody>
           <tr>
             <th scope="row">Price</th>
-            <td className="num">
+            <td className="num" data-plan={a.name}>
               <PriceBlock price={a.price_pkr} compact />
             </td>
-            <td className="num">
+            <td className="num" data-plan={b.name}>
               <PriceBlock price={b.price_pkr} compact />
             </td>
           </tr>
           <tr>
-            <th scope="row">≈ USD</th>
-            <td className="num">{a.price_pkr === null ? '—' : `≈ $${usdValue(a.price_pkr)}`}</td>
-            <td className="num">{b.price_pkr === null ? '—' : `≈ $${usdValue(b.price_pkr)}`}</td>
+            <th scope="row">Duration</th>
+            <td data-plan={a.name}>{a.spec.Duration ?? '—'}</td>
+            <td data-plan={b.name}>{b.spec.Duration ?? '—'}</td>
           </tr>
           <tr>
-            <th scope="row">Duration</th>
-            <td>{a.spec.Duration ?? '—'}</td>
-            <td>{b.spec.Duration ?? '—'}</td>
+            <th scope="row">Cost per month</th>
+            <td className="num" data-plan={a.name}>
+              {monthlyA === null ? '—' : formatPKR(monthlyA)}
+              {monthlyA !== null && monthlyA === lowestMonthly && (
+                <span className="lowest-tag">Lowest per month</span>
+              )}
+            </td>
+            <td className="num" data-plan={b.name}>
+              {monthlyB === null ? '—' : formatPKR(monthlyB)}
+              {monthlyB !== null && monthlyB === lowestMonthly && (
+                <span className="lowest-tag">Lowest per month</span>
+              )}
+            </td>
           </tr>
           <tr>
             <th scope="row">Warranty</th>
-            <td className="warranty-cell">{a.spec.Warranty ?? '—'}</td>
-            <td className="warranty-cell">{b.spec.Warranty ?? '—'}</td>
+            <td className="warranty-cell" data-plan={a.name}>{a.spec.Warranty ?? '—'}</td>
+            <td className="warranty-cell" data-plan={b.name}>{b.spec.Warranty ?? '—'}</td>
           </tr>
           <tr>
             <th scope="row">Account type</th>
-            <td>{a.spec.Type ?? '—'}</td>
-            <td>{b.spec.Type ?? '—'}</td>
+            <td data-plan={a.name}>{a.spec.Type ?? '—'}</td>
+            <td data-plan={b.name}>{b.spec.Type ?? '—'}</td>
+          </tr>
+          <tr>
+            <th scope="row">Delivery</th>
+            <td data-plan={a.name}>On WhatsApp</td>
+            <td data-plan={b.name}>On WhatsApp</td>
           </tr>
           <tr>
             <th scope="row">Order</th>
-            <td>
+            <td data-plan={a.name}>
               <a
                 className="order-link"
                 href={linkA.href}
@@ -130,7 +156,7 @@ function CuratedTable({ a, b }: { a: NonNullable<ReturnType<typeof pickPlan>>; b
                 {linkA.external ? 'Order on WhatsApp' : 'View plan'}
               </a>
             </td>
-            <td>
+            <td data-plan={b.name}>
               <a
                 className="order-link"
                 href={linkB.href}
