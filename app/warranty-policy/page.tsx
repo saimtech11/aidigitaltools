@@ -14,7 +14,7 @@ import PageLayout from '@/components/PageLayout';
 
 const path = '/warranty-policy/';
 const url = `${SITE.url}${path}`;
-const title = 'Warranty & Replacement Policy';
+const title = 'Warranty & Replacement | AI Digital Tools Pakistan';
 const description =
   'How the warranty works on AI Digital Tools purchases: what is covered, what is not, and how to request a fix or replacement on WhatsApp.';
 const crumbs = pageCrumbs('Warranty & replacement', path);
