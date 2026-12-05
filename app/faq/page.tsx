@@ -16,7 +16,7 @@ import Faq from '@/components/Faq';
 
 const path = '/faq/';
 const url = `${SITE.url}${path}`;
-const title = 'Frequently Asked Questions';
+const title = 'AI Tools FAQ in Pakistan | JazzCash & Warranty';
 const description =
   'Answers about ordering, payment in PKR, warranty, delivery on WhatsApp and how AI Digital Tools works in Pakistan.';
 const crumbs = pageCrumbs('FAQ', path);
