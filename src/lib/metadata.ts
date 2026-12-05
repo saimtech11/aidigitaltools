@@ -9,7 +9,43 @@ type PageMetaOptions = {
   ogType?: 'website' | 'product' | 'article';
   noindex?: boolean;
   pricePkr?: number | null;
+  keywords?: string[];
 };
+
+/**
+ * Pakistani search style: make sure the title says "in Pakistan" when it
+ * fits the 62-char title budget, without dropping the plan's own suffix.
+ */
+export function pakistaniTitle(title: string): string {
+  if (/pakistan/i.test(title)) return title;
+  const candidate = title.includes(' | ')
+    ? title.replace(' | ', ' in Pakistan | ')
+    : `${title} in Pakistan`;
+  return candidate.length <= 62 ? candidate : title;
+}
+
+/**
+ * Pakistani deal style: end the snippet with the local payment + WhatsApp
+ * order hook when complete sentences leave room inside 160 chars. Curated
+ * descriptions that would have to be cut mid-sentence are left untouched.
+ */
+export function pakistaniDescription(description: string): string {
+  if (/jazzcash/i.test(description)) return description;
+  const tail = ' Order in Pakistan via JazzCash/EasyPaisa on WhatsApp.';
+  const budget = 160 - tail.length;
+  // Protect "Rs." from the sentence splitter.
+  const sentences = description.replaceAll('Rs. ', 'Rs\u0000').split(/(?<=[.!?])\s+/);
+  let keep = '';
+  for (const sentence of sentences) {
+    const candidate = keep ? `${keep} ${sentence}` : sentence;
+    // Restoring each protected "Rs." adds one character back.
+    const restoredLength = candidate.length + candidate.split('Rs\u0000').length - 1;
+    if (restoredLength > budget) break;
+    keep = candidate;
+  }
+  if (keep.length < 70) return description;
+  return keep.replaceAll('Rs\u0000', 'Rs. ') + tail;
+}
 
 export function pageMetadata({
   title,
@@ -18,6 +54,7 @@ export function pageMetadata({
   ogImage = '/og/home.png',
   ogType = 'website',
   noindex = false,
+  keywords,
 }: PageMetaOptions): Metadata {
   const url = `${SITE.url}${path}`;
 
@@ -36,6 +73,7 @@ export function pageMetadata({
   return {
     title,
     description,
+    ...(keywords?.length ? { keywords } : {}),
     alternates: { canonical: path },
     robots: noindex
       ? { index: false, follow: true }
@@ -56,6 +94,7 @@ export function pageMetadata({
     },
     other: {
       'geo.region': 'PK',
+      'geo.placename': 'Pakistan',
     },
   };
 }
