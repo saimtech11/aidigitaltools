@@ -10,7 +10,7 @@ import {
   relatedProducts,
 } from '@/lib/catalog';
 import { productCrumbs } from '@/lib/crumbs';
-import { pageMetadata } from '@/lib/metadata';
+import { pageMetadata, pakistaniDescription, pakistaniTitle } from '@/lib/metadata';
 import { productGraph, serialise } from '@/lib/schema';
 import { waLink } from '@/lib/wa';
 import { formatPKR } from '@/lib/format';
@@ -46,12 +46,21 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
   if (!product) return {};
 
   return pageMetadata({
-    title: product.seo_title,
-    description: product.meta_description,
+    title: pakistaniTitle(product.seo_title),
+    description: pakistaniDescription(product.meta_description),
     path: productPath(product),
     ogImage: `/og/product-${product.id}.png`,
     ogType: 'product',
     pricePkr: product.price_pkr,
+    keywords: [
+      `${product.brand} price in Pakistan`,
+      `${product.brand} Pakistan`,
+      'JazzCash',
+      'EasyPaisa',
+      'pay in PKR',
+      'WhatsApp delivery',
+      ...(product.intent_map['Local / Roman Urdu'] ?? []),
+    ],
   });
 }
 
