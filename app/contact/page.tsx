@@ -14,9 +14,9 @@ import PageLayout from '@/components/PageLayout';
 
 const path = '/contact/';
 const url = `${SITE.url}${path}`;
-const title = 'Contact AI Digital Tools';
+const title = 'Contact AI Digital Tools Pakistan | WhatsApp';
 const description =
-  'Contact AI Digital Tools on WhatsApp for orders, plan questions and warranty support. Phone +92 304 3140460.';
+  'Order AI tools in Pakistan on WhatsApp: plan questions, JazzCash/EasyPaisa payment and warranty support. Phone +92 304 3140460.';
 const crumbs = pageCrumbs('Contact', path);
 
 const schema = serialise([
