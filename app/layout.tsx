@@ -17,8 +17,18 @@ export const metadata: Metadata = {
     template: '%s',
   },
   description:
-    'Buy ChatGPT Plus, Canva Pro, CapCut Pro, Netflix and 260+ AI tools in Pakistan. Pay in PKR with JazzCash or EasyPaisa. Delivery on WhatsApp.',
+    'ChatGPT Plus, Canva Pro, CapCut, Netflix & 260+ tools in Pakistan. Pay in PKR via JazzCash/EasyPaisa, no card needed. WhatsApp delivery.',
   applicationName: SITE.name,
+  keywords: [
+    'AI tools Pakistan',
+    'ChatGPT price in Pakistan',
+    'Canva Pro Pakistan',
+    'Netflix Pakistan',
+    'JazzCash',
+    'EasyPaisa',
+    'pay in PKR',
+    'WhatsApp delivery',
+  ],
   manifest: '/site.webmanifest',
   icons: {
     icon: [
@@ -33,7 +43,7 @@ export const metadata: Metadata = {
     locale: 'en_PK',
     title: 'AI Digital Tools – ChatGPT, Canva, Netflix & More in Pakistan',
     description:
-      'Buy ChatGPT Plus, Canva Pro, CapCut Pro, Netflix and 260+ AI tools in Pakistan. Pay in PKR with JazzCash or EasyPaisa. Delivery on WhatsApp.',
+      'ChatGPT Plus, Canva Pro, CapCut, Netflix & 260+ tools in Pakistan. Pay in PKR via JazzCash/EasyPaisa, no card needed. WhatsApp delivery.',
     url: `${SITE.url}/`,
     images: [{ url: '/og/home.png', width: 1200, height: 630, alt: SITE.name }],
   },
@@ -41,11 +51,12 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'AI Digital Tools – ChatGPT, Canva, Netflix & More in Pakistan',
     description:
-      'Buy ChatGPT Plus, Canva Pro, CapCut Pro, Netflix and 260+ AI tools in Pakistan. Pay in PKR with JazzCash or EasyPaisa. Delivery on WhatsApp.',
+      'ChatGPT Plus, Canva Pro, CapCut, Netflix & 260+ tools in Pakistan. Pay in PKR via JazzCash/EasyPaisa, no card needed. WhatsApp delivery.',
     images: ['/og/home.png'],
   },
   other: {
     'geo.region': 'PK',
+    'geo.placename': 'Pakistan',
   },
 };
 

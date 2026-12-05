@@ -30,7 +30,7 @@ import WaIcon from '@/components/WaIcon';
 export const metadata: Metadata = pageMetadata({
   title: 'AI Digital Tools – ChatGPT, Canva, Netflix & More in Pakistan',
   description:
-    'Buy ChatGPT Plus, Canva Pro, CapCut Pro, Netflix and 260+ AI tools in Pakistan. Pay in PKR with JazzCash or EasyPaisa. Delivery on WhatsApp.',
+    'ChatGPT Plus, Canva Pro, CapCut, Netflix & 260+ tools in Pakistan. Pay in PKR via JazzCash/EasyPaisa, no card needed. WhatsApp delivery.',
   path: '/',
   ogImage: '/og/home.png',
 });
