@@ -14,7 +14,7 @@ import PageLayout from '@/components/PageLayout';
 
 const path = '/about/';
 const url = `${SITE.url}${path}`;
-const title = 'About AI Digital Tools';
+const title = 'About AI Digital Tools Pakistan';
 const description =
   'Who runs AI Digital Tools, how orders are delivered, how warranty works, and how to reach us. An independent digital reseller for Pakistan.';
 const crumbs = pageCrumbs('About', path);
