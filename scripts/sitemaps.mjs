@@ -96,6 +96,21 @@ const headers = `/*
 
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+
+/*.txt
+  Content-Type: text/plain; charset=utf-8
+
+/*.xml
+  Content-Type: application/xml; charset=utf-8
 `;
 fs.writeFileSync(path.join(dist, '_headers'), headers);
 
