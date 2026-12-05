@@ -20,7 +20,7 @@ import PlanExplorer from '@/components/PlanExplorer';
 const path = '/price-list/';
 const title = 'AI Tools Price List in Pakistan | AI Digital Tools';
 const description =
-  'The full AI Digital Tools price list for Pakistan: ChatGPT, Canva, CapCut, Netflix, VPNs and 260+ plans with fixed PKR prices, durations and warranty.';
+  'Full price list for Pakistan: ChatGPT, Canva, CapCut, Netflix, VPNs & 260+ plans in PKR. Pay via JazzCash/EasyPaisa, WhatsApp delivery.';
 
 export const metadata: Metadata = pageMetadata({
   title,
