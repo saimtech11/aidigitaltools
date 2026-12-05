@@ -272,7 +272,7 @@
 
 @media (width >= 640px) {
   .cat-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -282,7 +282,7 @@
   }
 
   .cat-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -468,7 +468,9 @@
   padding: 0 8px;
   color: var(--muted);
   background: var(--bg);
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: break-word;
+  max-width: 100%;
 }
 
 .badge--muted {
@@ -666,6 +668,8 @@
 
 .hub-head--logo h1 {
   margin: 0;
+  min-width: 0;
+  overflow-wrap: break-word;
 }
 
 .hub-head--logo .eyebrow {
@@ -681,6 +685,8 @@
 
 .product-title h1 {
   margin: 0;
+  min-width: 0;
+  overflow-wrap: break-word;
 }
 
 /* ---------- Price table card ---------- */
