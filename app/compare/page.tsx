@@ -20,7 +20,7 @@ import PriceBlock from '@/components/PriceBlock';
 const path = '/compare/';
 const title = 'Compare AI Tools & Plans in Pakistan | AI Digital Tools';
 const description =
-  'Compare AI tools, streaming and software plans side by side in Pakistan: price, duration, warranty, account type and cost per month. Fixed PKR prices.';
+  'Compare AI tools & streaming plans in Pakistan: PKR price, duration, warranty and cost per month. Pay via JazzCash/EasyPaisa on WhatsApp.';
 
 export const metadata: Metadata = pageMetadata({
   title,
