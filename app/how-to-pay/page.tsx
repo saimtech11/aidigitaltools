@@ -15,7 +15,7 @@ import PageLayout from '@/components/PageLayout';
 
 const path = '/how-to-pay/';
 const url = `${SITE.url}${path}`;
-const title = 'How to Pay for AI Tools in Pakistan';
+const title = 'How to Pay in Pakistan | JazzCash & EasyPaisa';
 const description =
   'Pay for AI tools and subscriptions in Pakistan with JazzCash, EasyPaisa, SadaPay, NayaPay, Raast or bank transfer. Step-by-step instructions.';
 const crumbs = pageCrumbs('How to pay', path);
