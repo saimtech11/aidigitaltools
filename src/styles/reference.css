@@ -13,12 +13,12 @@
 }
 
 .section {
-  padding-block: var(--s-6);
+  padding-block: var(--s-5);
 }
 
 @media (width >= 600px) {
   .section {
-    padding-block: var(--s-7);
+    padding-block: var(--s-6);
   }
 }
 
@@ -278,7 +278,7 @@
 
 @media (width >= 960px) {
   .cat-block {
-    padding-block: var(--s-6);
+    padding-block: var(--s-5);
   }
 
   .cat-grid {
@@ -819,15 +819,54 @@
 
 /* ---------- Tighter vertical rhythm ---------- */
 .product-layout {
-  padding-block: var(--s-5) var(--s-7);
+  gap: var(--s-5) var(--s-6);
+  padding-block: var(--s-4) var(--s-6);
+}
+
+.ps {
+  margin-block: var(--s-5);
 }
 
 .faq {
-  margin-block: var(--s-6);
+  margin-block: var(--s-5);
 }
 
-@media (width >= 960px) {
-  .product-layout {
-    padding-block: var(--s-6) var(--s-7);
-  }
+.section--tight {
+  padding-block: var(--s-5);
+}
+
+.section-head {
+  margin-bottom: var(--s-4);
+}
+
+.hub-section {
+  margin-top: var(--s-5);
+}
+
+.plan-explorer {
+  margin-top: var(--s-4);
+}
+
+.plan-controls {
+  margin-bottom: var(--s-4);
+}
+
+.plan-group {
+  margin-top: var(--s-5);
+}
+
+.explorer-heading.mt-7 {
+  margin-top: var(--s-6);
+}
+
+.prose h2 {
+  margin-top: var(--s-5);
+}
+
+.prose h3 {
+  margin-top: var(--s-4);
+}
+
+.site-footer {
+  padding-block: var(--s-6) calc(var(--s-6) + 55px);
 }
